@@ -1,9 +1,9 @@
 ---
 title: "DIY Mason Jar Herb Gardening ..."
-description: "Home; Inexpensive; Convenient; Flavor; More ..."
+description: "Home; Inexpensive; Convenient; Flavor"
 url: "https://gardening.allwomenstalk.com/diy-mason-jar-herb-gardening/"
 category: "gardening"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # DIY Mason Jar Herb Gardening ...
@@ -34,16 +34,16 @@ So, there you have it. DIY mason jar herb gardening 101!
 
 ## Related Posts
 
-- [horticulture for beginners](https://gardening.allwomenstalk.com/a-beginners-guide-to-horticulture/)
-- [Flowers 101: Daffodils ...](https://allwomenstalk.com/flowers-101-daffodils/)
-- [garden features ideas](https://gardening.allwomenstalk.com/top-design-ideas-to-create-a-cozy-garden-space/)
-- [gardens in a jar](https://gardening.allwomenstalk.com/ways-to-display-your-jar-herb-gardens/)
 - [site:allwomenstalk.com](https://allwomenstalk.com/humming-bird-feeders/)
+- [Flowers 101: Calla Lily ...](https://allwomenstalk.com/flowers-101-calla-lily/)
+- [gardens in a jar](https://gardening.allwomenstalk.com/ways-to-display-your-jar-herb-gardens/)
+- [Yes, You Can Grow Your Own Herbs ...](https://allwomenstalk.com/grow-your-own-herbs/)
+- [garden features ideas](https://gardening.allwomenstalk.com/top-design-ideas-to-create-a-cozy-garden-space/)
+- [Flowers 101: Daffodils ...](https://allwomenstalk.com/flowers-101-daffodils/)
+- [best lawn mowers for large yards](https://gardening.allwomenstalk.com/how-to-pick-the-best-lawn-mower-for-your-needs/)
 - [what's the difference between marjoram and oregano](https://food.allwomenstalk.com/everything-you-need-to-know-about-marjoram/)
 - [10 Flowers to Plant This Spring ...](https://allwomenstalk.com/10-flowers-to-plant-this-spring/)
-- [best lawn mowers for large yards](https://gardening.allwomenstalk.com/how-to-pick-the-best-lawn-mower-for-your-needs/)
-- [Yes, You Can Grow Your Own Herbs ...](https://allwomenstalk.com/grow-your-own-herbs/)
-- [Flowers 101: Calla Lily ...](https://allwomenstalk.com/flowers-101-calla-lily/)
+- [horticulture for beginners](https://gardening.allwomenstalk.com/a-beginners-guide-to-horticulture/)
 - [12 Delightful Mason Jar Lighting Ideas ...](https://lifestyle.allwomenstalk.com/delightful-mason-jar-lighting-ideas/)
 - [12 Terrific DIY Terrarium Ideas ...](https://lifestyle.allwomenstalk.com/terrific-diy-terrarium-ideas/)
 

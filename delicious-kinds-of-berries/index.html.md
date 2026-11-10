@@ -1,9 +1,9 @@
 ---
 title: "5 Delicious Kinds of Berries ..."
-description: "Blackberries; Honeyberries; Sunshine Blue Blueberries; Tayberries; Dewberries; More ..."
+description: "Blackberries; Honeyberries; Sunshine Blue Blueberries; Tayberries; Dewberries"
 url: "https://gardening.allwomenstalk.com/delicious-kinds-of-berries/"
 category: "gardening"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 5 Delicious Kinds of Berries ...

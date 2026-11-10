@@ -1,9 +1,9 @@
 ---
 title: "5 Excellent Plants for a Shade Garden ..."
-description: "Hardy Japanese Lily; Brilliance Autumn Fern; Perennial Sweet Pea; Pulmonaria Raspberry Splash; Red Wind Forest Grass; More ..."
+description: "Hardy Japanese Lily; Brilliance Autumn Fern; Perennial Sweet Pea; Pulmonaria Raspberry Splash; Red Wind Forest Grass"
 url: "https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/"
 category: "gardening"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 5 Excellent Plants for a Shade Garden ...
@@ -36,14 +36,14 @@ Top Photo Credit: [Sarah's Yard](https://www.flickr.com/photos/sarahsyard/560227
 
 ## Related Posts
 
+- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
 - [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
 - [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
 - [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
-- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
-- [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
 - [paris le stylo smoky rose nude](https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/)
-- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
+- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
 - [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
+- [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
 - [5 April Gardening Tips ...](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
 - [5 Reasons to Add Light to Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
 - [Best Plants for Patio Gardening ...](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
