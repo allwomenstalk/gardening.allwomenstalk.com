@@ -1,12 +1,12 @@
 ---
-title: "Undemanding Houseplants for Busy Girls ⏰ Who Still Want Foliage ..."
+title: "Undemanding Houseplants for Busy Girls Who Still Want Foliage ..."
 description: "Mother-in-Law's Tongue; Ivy; Succulents; Sympathizer; Aspidistra"
 url: "https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/"
 category: "gardening"
 last_updated: "2026-12-15"
 ---
 
-# Undemanding Houseplants for Busy Girls ⏰ Who Still Want Foliage ...
+# Undemanding Houseplants for Busy Girls Who Still Want Foliage ...
 
 If you're anything like me, you have a hard time keeping houseplants alive. I can't even tell you how many I've killed and had to throw away. So sad, right? However, there is lots of research showing that having live plants in your house can help keep in the air clear and make you happy. So if you have a semi-black thumb like mine, consider choosing these plants, which are easy to care for and look great in any room of the house.
 

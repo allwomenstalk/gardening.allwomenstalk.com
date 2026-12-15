@@ -1,12 +1,12 @@
 ---
-title: "Awesome Inspo to Make Your Yard More Inviting 🤗 ..."
+title: "Awesome Inspo to Make Your Yard More Inviting ..."
 description: "Mow the Lawn; Do a Small 15 Minute Project; Plant a Tomato; Plan for Some Seating; Get a Sun Shade"
 url: "https://gardening.allwomenstalk.com/ways-to-make-your-yard-more-inviting/"
 category: "gardening"
 last_updated: "2026-12-15"
 ---
 
-# Awesome Inspo to Make Your Yard More Inviting 🤗 ...
+# Awesome Inspo to Make Your Yard More Inviting ...
 
 Are you looking for some **ways to make your yard more inviting**? Creating an outdoor space that says “Hey come out and hang with me, I can be fun too” only takes a short afternoon. You'll love the results when you use these **ways to make your yard more inviting**.
 

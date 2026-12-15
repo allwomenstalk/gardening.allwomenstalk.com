@@ -1,12 +1,12 @@
 ---
-title: "Move over Man Cave 🚹. the She Shed is Here 🚺!"
+title: "Move over Man Cave. the She Shed is Here!"
 description: "All Windows; So Much Color!; The Lady Lodge; Bungalow-Styled; Rustic"
 url: "https://gardening.allwomenstalk.com/move-over-man-cave-the-she-shed-is-here/"
 category: "gardening"
 last_updated: "2026-12-15"
 ---
 
-# Move over Man Cave 🚹. the She Shed is Here 🚺!
+# Move over Man Cave. the She Shed is Here!
 
 If your hubs gets a man-cave, then you get a she-shed, a little spot in the garden just for you. Here are a few ideas for your own little zen spot, your garden shed turned into your own little spot of heaven.
 

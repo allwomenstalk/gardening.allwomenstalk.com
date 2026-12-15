@@ -1,12 +1,12 @@
 ---
-title: "Phenomenal Tips to Turn Veggie Waste 🥑 into New Food ..."
+title: "Phenomenal Tips to Turn Veggie Waste into New Food ..."
 description: "I'm going to tell you how to turn your vegetable waste into new food . When you cook with carrots, beets, radishes or other root vegetables, do not throw away…"
 url: "https://gardening.allwomenstalk.com/how-to-turn-your-vegetable-waste-into-new-food/"
 category: "gardening"
 last_updated: "2026-12-15"
 ---
 
-# Phenomenal Tips to Turn Veggie Waste 🥑 into New Food ...
+# Phenomenal Tips to Turn Veggie Waste into New Food ...
 
 I'm going to tell you **how to turn your vegetable waste into new food**. When you cook with carrots, beets, radishes or other root vegetables, do not throw away the top part after cleaning them. Cut the green part back at about half an inch and leave another half an inch (or less) of the original veggie. Then place it in a glass, small tea light holder or any other container with a quarter of an inch of water with the green side up. I prefer to put it in a clear container because not only can you see if it needs water, it also looks cute and doubles as decoration. After only one day you can see that the green leaves are growing back. Check the water level every other day so that the plant is never drying out. After three to five days you can see your mini water garden growing rapidly.
 
