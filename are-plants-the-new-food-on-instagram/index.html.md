@@ -3,7 +3,7 @@ title: "Are Plants the New Food on Instagram?"
 description: "#1; #2; #3; #4; #5"
 url: "https://gardening.allwomenstalk.com/are-plants-the-new-food-on-instagram/"
 category: "gardening"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Are Plants the New Food on Instagram?

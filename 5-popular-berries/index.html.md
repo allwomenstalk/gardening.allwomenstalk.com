@@ -3,7 +3,7 @@ title: "5 Most Popular Berries ..."
 description: "Cranberries; Raspberries; Blackberries; Strawberries; Blueberries"
 url: "https://gardening.allwomenstalk.com/5-popular-berries/"
 category: "gardening"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 5 Most Popular Berries ...
