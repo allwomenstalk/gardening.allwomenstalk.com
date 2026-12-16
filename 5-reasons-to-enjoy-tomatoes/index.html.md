@@ -36,16 +36,16 @@ Top Photo Credit: [Chiot's Run](https://www.flickr.com/photos/chiotsrun/49042611
 
 ## Related Posts
 
-- [5 Reasons Crop Rotation is Beneficial ...](https://gardening.allwomenstalk.com/reasons-crop-rotation-is-beneficial/)
-- [benefits of gardening](https://gardening.allwomenstalk.com/health-benefits-of-gardening/)
-- [Shea Butter Benefits ...](https://allwomenstalk.com/shea-butter-benefits/)
 - [7 Surprising Health Benefits of Almonds ...](https://health.allwomenstalk.com/surprising-health-benefits-of-almonds/)
-- [7 Remarkably Amazing Benefits of Running ...](https://health.allwomenstalk.com/remarkably-amazing-benefits-of-running/)
-- [7 Reasons Why a Glass of Wine is Good for You ...](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
-- [7 Surprising Uses for Lemon ...](https://lifestyle.allwomenstalk.com/surprising-uses-for-lemon/)
-- [8 Reasons to Switch to Organic Foods ...](https://health.allwomenstalk.com/reasons-to-switch-to-organic-foods/)
+- [benefits of gardening](https://gardening.allwomenstalk.com/health-benefits-of-gardening/)
 - [5 Benefits of Hydroponics ...](https://gardening.allwomenstalk.com/benefits-of-hydroponics/)
+- [5 Reasons Crop Rotation is Beneficial ...](https://gardening.allwomenstalk.com/reasons-crop-rotation-is-beneficial/)
 - [benefits of tap water](https://lifestyle.allwomenstalk.com/benefits-of-drinking-tap-water-you-did-not-know/)
+- [8 Reasons to Switch to Organic Foods ...](https://health.allwomenstalk.com/reasons-to-switch-to-organic-foods/)
+- [7 Surprising Uses for Lemon ...](https://lifestyle.allwomenstalk.com/surprising-uses-for-lemon/)
+- [7 Remarkably Amazing Benefits of Running ...](https://health.allwomenstalk.com/remarkably-amazing-benefits-of-running/)
+- [Shea Butter Benefits ...](https://allwomenstalk.com/shea-butter-benefits/)
+- [7 Reasons Why a Glass of Wine is Good for You ...](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
 - [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
 - [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
 

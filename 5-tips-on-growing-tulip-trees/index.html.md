@@ -37,15 +37,15 @@ Top Photo Credit: [Martin LaBar](https://www.flickr.com/photos/martinlabar/13407
 ## Related Posts
 
 - [5 Tips on Southern Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
-- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
-- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
-- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
-- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
-- [5 Tips on Growing Ageratum ...](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
 - [5 Plants That Need Shade …](https://gardening.allwomenstalk.com/plants-that-need-shade/)
 - [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
+- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
+- [5 Tips on Growing Ageratum ...](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
+- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
 - [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
+- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
 - [5 Water-loving Plants ...](https://gardening.allwomenstalk.com/water-loving-plants/)
+- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
 - [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
 - [5 Tips on Growing Daffodils ...](https://gardening.allwomenstalk.com/5-tips-on-growing-daffodils/)
 

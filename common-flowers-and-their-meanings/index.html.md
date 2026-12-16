@@ -56,16 +56,16 @@ Come to think of it, flowers have really insightful and keen associations in dif
 
 ## Related Posts
 
-- [what vegetables to put in a garden](https://gardening.allwomenstalk.com/vegetables-to-include-in-your-garden/)
 - [what blooms in the fall that causes allergies](https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/)
-- [garden investment](https://gardening.allwomenstalk.com/best-gardening-investments-to-make-that-make-a-world-of-difference/)
+- [what vegetables to put in a garden](https://gardening.allwomenstalk.com/vegetables-to-include-in-your-garden/)
+- [magazines about plants](https://gardening.allwomenstalk.com/top-gardening-magazines-to-read-for-inspiration/)
 - [plants heal](https://gardening.allwomenstalk.com/healing-plants-you-can-grow-in-your-garden-or-home/)
-- [easy to maintain](https://gardening.allwomenstalk.com/plants-that-are-easy-to-grow-and-maintain/)
 - [urban garden project](https://gardening.allwomenstalk.com/reasons-to-join-an-urban-gardening-project/)
 - [agave watering](https://gardening.allwomenstalk.com/tips-for-growing-blue-agave-indoors/)
+- [easy to maintain](https://gardening.allwomenstalk.com/plants-that-are-easy-to-grow-and-maintain/)
+- [garden investment](https://gardening.allwomenstalk.com/best-gardening-investments-to-make-that-make-a-world-of-difference/)
 - [gardening and depression](https://gardening.allwomenstalk.com/ways-gardening-helps-with-depression/)
 - [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
-- [magazines about plants](https://gardening.allwomenstalk.com/top-gardening-magazines-to-read-for-inspiration/)
 - [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
 - [7 Ways to Say 'I Love You' ...](https://allwomenstalk.com/7-ways-to-say-i-love-you/)
 

@@ -34,16 +34,16 @@ These tips will help you to show your garden just how much it is truly appreciat
 
 ## Related Posts
 
+- [how to decorate the garden](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
+- [backyard gardening tips](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
+- [weeding a garden](https://gardening.allwomenstalk.com/5-tips-on-weeding-a-garden/)
+- [orange mallow](https://gardening.allwomenstalk.com/5-tips-on-growing-rose-mallow/)
+- [can you overwater hydrangeas](https://gardening.allwomenstalk.com/5-tips-on-growing-hydrangeas/)
 - [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
 - [5 Tips on Caring for Your Garden during the Cold ....](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
-- [orange mallow](https://gardening.allwomenstalk.com/5-tips-on-growing-rose-mallow/)
 - [5 Reasons to Love Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-love-your-garden/)
-- [how to entice your husband](https://gardening.allwomenstalk.com/5-tips-on-getting-your-husband-to-garden-with-you/)
-- [can you overwater hydrangeas](https://gardening.allwomenstalk.com/5-tips-on-growing-hydrangeas/)
-- [backyard gardening tips](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
-- [how to decorate the garden](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
 - [paris eyeshadow mega timeless spark](https://gardening.allwomenstalk.com/5-tips-on-growing-a-kid-friendly-garden/)
-- [weeding a garden](https://gardening.allwomenstalk.com/5-tips-on-weeding-a-garden/)
+- [how to entice your husband](https://gardening.allwomenstalk.com/5-tips-on-getting-your-husband-to-garden-with-you/)
 - [5 Tips on Caring for Fish in the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-fish-in-the-garden/)
 - [5 Things Not to do in the Garden ...](https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/)
 

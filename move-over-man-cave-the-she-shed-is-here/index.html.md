@@ -128,14 +128,14 @@ If your hubs gets a man-cave, then you get a she-shed, a little spot in the gard
 
 ## Related Posts
 
-- [A Date? Thank You, but ...](https://love.allwomenstalk.com/a-date-thank-you-but/)
-- [These People Are Risking Lives over Pokemon Go!](https://gadgets.allwomenstalk.com/these-people-are-risking-lives-over-pokemon-go/)
-- [west wprld](https://food.allwomenstalk.com/the-black-ice-cream-stealing-our-hearts-has-hit-the-west-coast/)
 - [Ways to Amp up Your Fitness Device so It Motivates...](https://fitness.allwomenstalk.com/ways-to-amp-up-your-fitness-device-so-it-motivates-you-more/)
-- [Day-by-Day Calendar for the Spring 2017 Internship...](https://inspiration.allwomenstalk.com/day-by-day-calendar-for-the-spring-internship-with-awt/)
-- [20 Weird 🤔 but Wonderful 🤗 Hair Hacks for All Gi...](https://hair.allwomenstalk.com/weird-but-wonderful-hair-hacks-for-all-girls-pet-peeves/)
+- [These People Are Risking Lives over Pokemon Go!](https://gadgets.allwomenstalk.com/these-people-are-risking-lives-over-pokemon-go/)
 - [cave dont starve](https://inspiration.allwomenstalk.com/dont-give-up-cave-in-or-quit/)
+- [A Date? Thank You, but ...](https://love.allwomenstalk.com/a-date-thank-you-but/)
+- [Day-by-Day Calendar for the Spring 2017 Internship...](https://inspiration.allwomenstalk.com/day-by-day-calendar-for-the-spring-internship-with-awt/)
 - [You've NEVER Seen Avocado Look This Good!](https://food.allwomenstalk.com/youve-never-seen-avocado-look-this-good/)
+- [west wprld](https://food.allwomenstalk.com/the-black-ice-cream-stealing-our-hearts-has-hit-the-west-coast/)
+- [20 Weird 🤔 but Wonderful 🤗 Hair Hacks for All Gi...](https://hair.allwomenstalk.com/weird-but-wonderful-hair-hacks-for-all-girls-pet-peeves/)
 - [A Dingo's Deprive by Aaron Solomon ...](https://inspiration.allwomenstalk.com/a-dingos-deprive-by-aaron-solomon/)
 - [joycetotheworld_](https://money.allwomenstalk.com/our-write-earn-program-is-awesome-and-heres-how-you-can-be-a-part-of-it/)
 - [The Tents Are Here to Stay!](https://allwomenstalk.com/the-tents-are-here-to-stay-2/)

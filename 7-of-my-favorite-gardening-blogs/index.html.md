@@ -57,15 +57,15 @@ Top Photo Credit: [Darkroom Daze](https://www.flickr.com/photos/brize/4082136501
 ## Related Posts
 
 - [Bay Area Blog of the Week # 32](https://allwomenstalk.com/bay-area-blog-of-the-week-32/)
-- [type 2 diabetes blogs](https://health.allwomenstalk.com/incredibly-amazing-diabetes-blogs/)
 - [Bay Area Blog of the Week # 33](https://allwomenstalk.com/bay-area-blog-of-the-week-33/)
-- [dwight stroller gif](https://allwomenstalk.com/dwight-schrute-of-the-office-has-a-weblog-my/)
+- [type 2 diabetes blogs](https://health.allwomenstalk.com/incredibly-amazing-diabetes-blogs/)
 - [blogger relationships](https://lifestyle.allwomenstalk.com/best-relationship-advice-blogs/)
 - [My Blog, My Fri-enemy ...](https://allwomenstalk.com/my-blog-my-fri-enemy/)
-- [gardenbloggers](https://lifestyle.allwomenstalk.com/gorgeous-gardening-blogs/)
+- [dwight stroller gif](https://allwomenstalk.com/dwight-schrute-of-the-office-has-a-weblog-my/)
 - [tumblrs](https://lifestyle.allwomenstalk.com/best-tumblrs-to-check-out/)
 - [8 Amazingly Charming Craft Blogs to Stalk ...](https://lifestyle.allwomenstalk.com/amazingly-charming-craft-blogs-to-stalk/)
 - [Bay Area Blogger of the Week # 35 ...](https://allwomenstalk.com/bay-area-blogger-of-the-week-35/)
+- [gardenbloggers](https://lifestyle.allwomenstalk.com/gorgeous-gardening-blogs/)
 - [7 of My Favorite Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-of-my-favorite-paranormal-blogs/)
 - [5 Cool Gardening Blogs ...](https://gardening.allwomenstalk.com/5-cool-gardening-blogs/)
 

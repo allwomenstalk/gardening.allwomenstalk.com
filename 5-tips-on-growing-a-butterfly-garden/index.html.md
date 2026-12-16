@@ -37,15 +37,15 @@ Top Photo Credit: [Cuba Gallery - Now on Twitter!](https://www.flickr.com/photos
 ## Related Posts
 
 - [holiday plants](https://gardening.allwomenstalk.com/5-holiday-plants/)
-- [5 Plants to Grow for Medical Help ...](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
-- [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
-- [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
-- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
-- [5 Tips on Growing Sunflowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
 - [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Plants to Grow for Medical Help ...](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
 - [5 Reasons I Love My Garden ...](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
 - [5 edible flowers](https://gardening.allwomenstalk.com/5-edible-flowers/)
+- [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
+- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
+- [5 Tips on Growing Sunflowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
+- [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
 - [5 Tips on Keeping Bugs out of the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
 - [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
 
