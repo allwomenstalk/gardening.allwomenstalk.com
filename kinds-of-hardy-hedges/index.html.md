@@ -3,7 +3,7 @@ title: "5 Kinds of Hardy Hedges ..."
 description: "Purple Leaf Plum Hedge; Orderly Privet Hedge; Native Rosa Rugosa; Fast-Growing Pink Honeysuckle; Leyland Cypress"
 url: "https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/"
 category: "gardening"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 5 Kinds of Hardy Hedges ...
@@ -36,16 +36,16 @@ Top Photo Credit: _Doggie Luver_
 
 ## Related Posts
 
-- [5 Water-loving Plants ...](https://gardening.allwomenstalk.com/water-loving-plants/)
-- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
 - [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
+- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
+- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
+- [5 Water-loving Plants ...](https://gardening.allwomenstalk.com/water-loving-plants/)
+- [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
+- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
+- [5 Trees Perfect for Container Gardens ...](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
+- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
 - [5 Tips on Southern Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
 - [5 Reminders on Preparing the Garden for Spring ...](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
-- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
-- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
-- [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
-- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
-- [5 Trees Perfect for Container Gardens ...](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
 - [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
 - [5 Fragile Plants to Be Careful with ...](https://gardening.allwomenstalk.com/5-fragile-plants-to-be-careful-with/)
 

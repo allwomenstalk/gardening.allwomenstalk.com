@@ -3,7 +3,7 @@ title: "5 Cool Butterflies ..."
 description: "Graphium Agamemnon; Rhetus Periander; Papilio Palinurus; Callicore Cynosure; Morpho Menelaus"
 url: "https://gardening.allwomenstalk.com/5-cool-butterflies/"
 category: "gardening"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 5 Cool Butterflies ...
@@ -36,16 +36,16 @@ Top Photo Credit: [Tjflex2](https://www.flickr.com/photos/tjflex/1393126349/)
 
 ## Related Posts
 
-- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
-- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
-- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
-- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
-- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
-- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
 - [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
-- [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
+- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
+- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
+- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
+- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
 - [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
+- [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
+- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
+- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
 - [5 Beautiful Tulip Wedding Bouquets ...](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
 - [5 Cool Facts on Beetles ...](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
 

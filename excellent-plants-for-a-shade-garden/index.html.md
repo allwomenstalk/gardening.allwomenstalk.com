@@ -3,7 +3,7 @@ title: "5 Excellent Plants for a Shade Garden ..."
 description: "Hardy Japanese Lily; Brilliance Autumn Fern; Perennial Sweet Pea; Pulmonaria Raspberry Splash; Red Wind Forest Grass"
 url: "https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/"
 category: "gardening"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 5 Excellent Plants for a Shade Garden ...
@@ -36,16 +36,16 @@ Top Photo Credit: [Sarah's Yard](https://www.flickr.com/photos/sarahsyard/560227
 
 ## Related Posts
 
-- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
-- [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
-- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
-- [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
-- [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
-- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
 - [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
 - [5 April Gardening Tips ...](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
-- [paris le stylo smoky rose nude](https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/)
+- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
+- [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
 - [5 Reasons to Add Light to Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
+- [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
+- [paris le stylo smoky rose nude](https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/)
+- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
+- [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
+- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
 - [Best Plants for Patio Gardening ...](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
 - [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
 
