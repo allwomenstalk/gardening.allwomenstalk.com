@@ -3,7 +3,7 @@ title: "5 Cool Butterflies ..."
 description: "Graphium Agamemnon; Rhetus Periander; Papilio Palinurus; Callicore Cynosure; Morpho Menelaus"
 url: "https://gardening.allwomenstalk.com/5-cool-butterflies/"
 category: "gardening"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 5 Cool Butterflies ...
@@ -36,16 +36,16 @@ Top Photo Credit: [Tjflex2](https://www.flickr.com/photos/tjflex/1393126349/)
 
 ## Related Posts
 
-- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
-- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
-- [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
-- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
-- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
-- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
 - [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
-- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
+- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
+- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
+- [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
+- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
 - [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
+- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
+- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
+- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
 - [5 Beautiful Tulip Wedding Bouquets ...](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
 - [5 Cool Facts on Beetles ...](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
 

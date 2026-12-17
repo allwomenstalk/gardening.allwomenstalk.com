@@ -3,7 +3,7 @@ title: "Undemanding Houseplants for Busy Girls Who Still Want Foliage ..."
 description: "Mother-in-Law's Tongue; Ivy; Succulents; Sympathizer; Aspidistra"
 url: "https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/"
 category: "gardening"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Undemanding Houseplants for Busy Girls Who Still Want Foliage ...
@@ -76,16 +76,16 @@ What kind of houseplants do you want in your space? What else would you add to t
 
 ## Related Posts
 
+- [why grow your own vegetables](https://gardening.allwomenstalk.com/brilliant-reasons-to-grow-your-own-vegetables/)
+- [exotic expensive plants](https://allwomenstalk.com/plant-nurturing-exotic-plants/)
+- [gardening in small spaces](https://gardening.allwomenstalk.com/tips-for-gardening-in-small-spaces/)
+- [popular spring blooms](https://gardening.allwomenstalk.com/popular-spring-flowers/)
+- [michele tremblay](https://wedding.allwomenstalk.com/guest-blogger-michele-tremblay-flower-expert/)
 - [southern home d��cor](https://gardening.allwomenstalk.com/exotic-plants-to-freshen-up-your-decor/)
 - [The Advantages of Growing Autoflowering Weed Seeds...](https://allwomenstalk.com/advantages-growing-autoflowering-weed-seeds/)
-- [gardening in small spaces](https://gardening.allwomenstalk.com/tips-for-gardening-in-small-spaces/)
 - [gardening in the city](https://gardening.allwomenstalk.com/great-tips-for-gardening-in-the-city/)
-- [popular spring blooms](https://gardening.allwomenstalk.com/popular-spring-flowers/)
 - [landscape projects](https://gardening.allwomenstalk.com/urban-garden-landscape-projects/)
-- [why grow your own vegetables](https://gardening.allwomenstalk.com/brilliant-reasons-to-grow-your-own-vegetables/)
-- [michele tremblay](https://wedding.allwomenstalk.com/guest-blogger-michele-tremblay-flower-expert/)
 - [22 Tips for Creating Flawless Flower Arrangements ...](https://gardening.allwomenstalk.com/flower-arrangements-home/)
-- [exotic expensive plants](https://allwomenstalk.com/plant-nurturing-exotic-plants/)
 - [Easy Ways for Busy Girls to Find Time for the Thin...](https://inspiration.allwomenstalk.com/ways-to-make-time-for-your-passion/)
 - [Green Thumb Gals Will Love These Epic Gardening Tr...](https://gardening.allwomenstalk.com/gardening-hacks-every-woman-needs-to-know/)
 
