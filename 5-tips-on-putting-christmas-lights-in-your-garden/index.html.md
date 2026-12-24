@@ -3,7 +3,7 @@ title: "5 Tips on Putting Christmas Lights in Your Garden"
 description: "I'd leave my Christmas lights up all year long if I could. My husband would probably frown upon this idea if I mentioned it."
 url: "https://gardening.allwomenstalk.com/5-tips-on-putting-christmas-lights-in-your-garden/"
 category: "gardening"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Tips on Putting Christmas Lights in Your Garden
@@ -31,8 +31,6 @@ The icicle lights are excellent for hanging from the garden fence or along the g
 Even though most Christmas lights sold today are safe for both indoors and outdoors, it's always good to check on the package they are purchased in. Using outdoor lights inside is usually fine, but the other way around doesn't always work out so well. Make sure you use an extension cord that is also made for the outdoors.
 
 I love adding Christmas lights to my garden. I hope you get the chance to at least wrap some around the trees this year. You might be surprised by how amazing a few twinkle lights can be. They really spruce up a wintry garden. Do you already have Christmas lights in your garden? Did you hang them to make the garden more festive or just because you wanted to?
-
-Top image source: [tumblr.com](https://www.tumblr.com/tagged/christmas+lights/page/4/2327137129,2326638832,2325747309)
 
 ## Related Posts
 
