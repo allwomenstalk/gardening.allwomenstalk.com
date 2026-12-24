@@ -3,7 +3,7 @@ title: "5 Plants to Grow in the Winter"
 description: "In most parts of the world, winter is the time of year when there is less light and color outside."
 url: "https://gardening.allwomenstalk.com/5-plants-to-grow-in-the-winter/"
 category: "gardening"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Plants to Grow in the Winter
