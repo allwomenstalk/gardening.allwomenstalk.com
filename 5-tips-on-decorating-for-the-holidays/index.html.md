@@ -3,7 +3,7 @@ title: "5 Tips on Decorating for the Holidays"
 description: "I think decorating for the holidays is loads of fun. Below are 5 tips on decorating for the holidays I thought I’d share."
 url: "https://gardening.allwomenstalk.com/5-tips-on-decorating-for-the-holidays/"
 category: "gardening"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Tips on Decorating for the Holidays
