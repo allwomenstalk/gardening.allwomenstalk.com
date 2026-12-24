@@ -3,7 +3,7 @@ title: "5 Tips on Decorating Your Garden for the Holidays"
 description: "I’m always looking for new ways to make things around the house more festive, including my garden."
 url: "https://gardening.allwomenstalk.com/5-tips-on-decorating-your-garden-for-the-holidays/"
 category: "gardening"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Tips on Decorating Your Garden for the Holidays
