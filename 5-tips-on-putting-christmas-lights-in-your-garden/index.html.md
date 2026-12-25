@@ -3,7 +3,7 @@ title: "5 Tips on Putting Christmas Lights in Your Garden"
 description: "I'd leave my Christmas lights up all year long if I could. My husband would probably frown upon this idea if I mentioned it."
 url: "https://gardening.allwomenstalk.com/5-tips-on-putting-christmas-lights-in-your-garden/"
 category: "gardening"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # 5 Tips on Putting Christmas Lights in Your Garden
