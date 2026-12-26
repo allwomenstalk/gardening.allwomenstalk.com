@@ -1,12 +1,12 @@
 ---
-title: "5 Benefits of Gardening ..."
-description: "Being Able to Share with Others; I’m Always Learning Something New; I Know Where My Family’s Food is Coming from; I Get at Least Some Exercise"
+title: "5 Benefits of Gardening"
+description: "I’ve always thought gardening to be a beneficial past time. There are at least 5 benefits of gardening I’ve listed below."
 url: "https://gardening.allwomenstalk.com/5-benefits-of-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Benefits of Gardening ...
+# 5 Benefits of Gardening
 
 I’ve always thought gardening to be a beneficial past time. There are at least 5 benefits of gardening I’ve listed below. I’m sure some of these will cause you to think of others that could easily be added to my list.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [ianmichaelthomas](https://www.flickr.com/photos/7533960@N02/1
 ## Related Posts
 
 - [winter gardening tips](https://gardening.allwomenstalk.com/5-winter-gardening-tips/)
-- [alternatives to soil](https://gardening.allwomenstalk.com/alternatives-to-needing-dirt-for-gardening/)
-- [7 Beautiful Flowers ...](https://gardening.allwomenstalk.com/7-beautiful-flowers/)
-- [what flowers only bloom at night](https://gardening.allwomenstalk.com/7-flowers-that-only-bloom-at-night/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
 - [why fertilize plants](https://gardening.allwomenstalk.com/5-reasons-to-fertilize-plants/)
-- [5 Tips on Mowing Your Grass ...](https://gardening.allwomenstalk.com/5-tips-on-mowing-your-grass/)
 - [turf slitter](https://gardening.allwomenstalk.com/5-tools-from-a-garden/)
-- [5 Reasons to Use a Calendar to Keep Track of Your ...](https://gardening.allwomenstalk.com/5-reasons-to-use-a-calendar-to-keep-track-of-your-vegetables/)
-- [5 Secrets to a More Productive Garden ...](https://gardening.allwomenstalk.com/5-secrets-to-a-more-productive-garden/)
-- [5 Benefits of Having a Garden ...](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
-- [5 Reasons to Start a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
+- [5 Reasons to Use a Calendar to Keep Track of Your Vegetables](https://gardening.allwomenstalk.com/5-reasons-to-use-a-calendar-to-keep-track-of-your-vegetables/)
+- [5 Secrets to a More Productive Garden](https://gardening.allwomenstalk.com/5-secrets-to-a-more-productive-garden/)
+- [7 Beautiful Flowers](https://gardening.allwomenstalk.com/7-beautiful-flowers/)
+- [what flowers only bloom at night](https://gardening.allwomenstalk.com/7-flowers-that-only-bloom-at-night/)
+- [5 Tips on Mowing Your Grass](https://gardening.allwomenstalk.com/5-tips-on-mowing-your-grass/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [alternatives to soil](https://gardening.allwomenstalk.com/alternatives-to-needing-dirt-for-gardening/)
+- [5 Benefits of Having a Garden](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
+- [5 Reasons to Start a Garden](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
 
 ## Site Information
 

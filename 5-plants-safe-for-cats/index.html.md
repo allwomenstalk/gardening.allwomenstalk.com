@@ -1,12 +1,12 @@
 ---
-title: "5 Plants Safe for Cats ..."
-description: "Baby Tears; Bamboo; Hen and Chicks; Grape Hyacinth; Rabbits Foot Fern"
+title: "5 Plants Safe for Cats"
+description: "I love my plants, but I love my cats more."
 url: "https://gardening.allwomenstalk.com/5-plants-safe-for-cats/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2024-04-23"
 ---
 
-# 5 Plants Safe for Cats ...
+# 5 Plants Safe for Cats
 
 I love my plants, but I love my cats more. I know it’s my duty to protect my little furry friends since they aren’t always aware of all the dangers around them. There are quite a few house plants that are potentially fatal to cats. There are also lots of plants that are perfectly safe too. Here are 5 plants safe for cats.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [nestmaker](https://www.flickr.com/photos/nestmaker/4771563908
 
 ## Related Posts
 
-- [photos of zinnias](https://gardening.allwomenstalk.com/5-tips-on-growing-zinnias/)
-- [going green gardening](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
-- [10 Most Deadly Plants ...](https://gardening.allwomenstalk.com/10-most-deadly-plants/)
-- [cactus facts](https://gardening.allwomenstalk.com/5-facts-on-taking-care-of-a-christmas-cactus/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 - [are amaryllis poisonous to cats](https://gardening.allwomenstalk.com/5-plants-poisonous-to-cats/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [cactus facts](https://gardening.allwomenstalk.com/5-facts-on-taking-care-of-a-christmas-cactus/)
+- [photos of zinnias](https://gardening.allwomenstalk.com/5-tips-on-growing-zinnias/)
 - [greenhouse tips and tricks](https://gardening.allwomenstalk.com/5-tips-on-having-a-greenhouse/)
+- [10 Most Deadly Plants](https://gardening.allwomenstalk.com/10-most-deadly-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [going green gardening](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 - [delicate pink flowers](https://gardening.allwomenstalk.com/5-fragile-plants-to-be-careful-with/)
-- [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
-- [7 Facts about Cats ...](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Ideas for the Perfect Garden](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
+- [7 Facts about Cats](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
 
 ## Site Information
 

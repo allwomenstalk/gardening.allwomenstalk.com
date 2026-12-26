@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Caring for Jasmine Bushes ..."
-description: "Pruning; Water; Food; Soil; Sunshine"
+title: "5 Tips on Caring for Jasmine Bushes"
+description: "Jasmine is used in teas, for perfumes, in beauty products, and the fragrance has been known to reduce stress in many people."
 url: "https://gardening.allwomenstalk.com/5-tips-on-caring-for-jasmine-bushes/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Tips on Caring for Jasmine Bushes ...
+# 5 Tips on Caring for Jasmine Bushes
 
 Jasmine is used in teas, for perfumes, in beauty products, and the fragrance has been known to reduce stress in many people. The flowers on these bushes are some of the most potent ones I’ve come across. I gave one of these bushes to my mom for Mother’s Day one year and it is still going strong. Here are 5 tips on caring for Jasmine bushes you might be able to use.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [jacquiscloset](https://www.flickr.com/photos/67723735@N00/122
 
 ## Related Posts
 
-- [greenhouse tips and tricks](https://gardening.allwomenstalk.com/5-tips-on-having-a-greenhouse/)
 - [sweet potatoes closet](https://gardening.allwomenstalk.com/5-tips-on-growing-sweet-potatoes/)
-- [10 Most Deadly Plants ...](https://gardening.allwomenstalk.com/10-most-deadly-plants/)
-- [are amaryllis poisonous to cats](https://gardening.allwomenstalk.com/5-plants-poisonous-to-cats/)
 - [relighting a pre lit christmas tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-christmas-tree/)
-- [photos of zinnias](https://gardening.allwomenstalk.com/5-tips-on-growing-zinnias/)
-- [cactus facts](https://gardening.allwomenstalk.com/5-facts-on-taking-care-of-a-christmas-cactus/)
 - [how to talk to squirrels](https://gardening.allwomenstalk.com/5-ways-to-attract-squirrels-to-the-garden/)
 - [coffee plant safe for cats](https://gardening.allwomenstalk.com/5-plants-safe-for-cats/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [are amaryllis poisonous to cats](https://gardening.allwomenstalk.com/5-plants-poisonous-to-cats/)
+- [cactus facts](https://gardening.allwomenstalk.com/5-facts-on-taking-care-of-a-christmas-cactus/)
+- [photos of zinnias](https://gardening.allwomenstalk.com/5-tips-on-growing-zinnias/)
+- [greenhouse tips and tricks](https://gardening.allwomenstalk.com/5-tips-on-having-a-greenhouse/)
+- [10 Most Deadly Plants](https://gardening.allwomenstalk.com/10-most-deadly-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

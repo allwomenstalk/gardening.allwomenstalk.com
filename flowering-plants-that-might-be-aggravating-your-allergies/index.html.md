@@ -1,12 +1,12 @@
 ---
-title: "7 Flowering Plants That Might Be Aggravating Your Allergies ..."
-description: "Roses; Gardenias; Mulberry Bush; Chrysanthemum; Chamomile"
+title: "7 Flowering Plants That Might Be Aggravating Your Allergies"
+description: "Whether you have pollen allergies, seasonal hay fever, or you just suffer from allergies in general, you are going to want to be sure you know about…"
 url: "https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 7 Flowering Plants That Might Be Aggravating Your Allergies ...
+# 7 Flowering Plants That Might Be Aggravating Your Allergies
 
 Whether you have pollen allergies, seasonal hay fever, or you just suffer from allergies in general, you are going to want to be sure you know about certain flowering plants that upset sensitive individuals. When spring arrives each year, everyone gets excited over all the gorgeous plants, full of life and bloom. Even if we don’t know a thing about them, we buy them with zest and zeal, just aching to enjoy their beauty all season long. In the meantime, with our abundance of new flowers to look at and care for, we also find ourselves sneezing away, sniffling about, and scratching our itchy eyes as a result. Sound familiar? Don’t worry, there are many plants that won’t upset your allergies at all, but certain flowering plants are known to cause issues for most people. Find out what those are so you don’t suffer this year out of excitement for a new season of beautiful flowers in your garden.
 
@@ -58,18 +58,18 @@ Most people aren’t as sensitive to flowers as they are trees and shrubs. Most 
 
 ## Related Posts
 
-- [classic gardens - ellerslie reviews](https://gardening.allwomenstalk.com/perfect-plants-for-a-water-garden/)
-- [best florist in honolulu](https://gardening.allwomenstalk.com/types-of-flowers-that-can-make-you-happier/)
 - [garden investment](https://gardening.allwomenstalk.com/best-gardening-investments-to-make-that-make-a-world-of-difference/)
 - [growflowers](https://gardening.allwomenstalk.com/easy-to-grow-flowers-for-your-garden-this-summer/)
-- [cool tropical fish](https://lifestyle.allwomenstalk.com/cool-tropical-fish-to-add-to-your-tank/)
 - [creative containers](https://gardening.allwomenstalk.com/creative-ways-to-reuse-containers-for-plants-and-herbs/)
-- [grow superfoods](https://gardening.allwomenstalk.com/superfoods-you-can-grow-in-your-own-garden/)
+- [best florist in honolulu](https://gardening.allwomenstalk.com/types-of-flowers-that-can-make-you-happier/)
+- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
+- [cool tropical fish](https://lifestyle.allwomenstalk.com/cool-tropical-fish-to-add-to-your-tank/)
 - [healthiest vegetables for you](https://gardening.allwomenstalk.com/of-the-healthiest-vegetables-that-are-easy-enough-for-any-gardener-to-grow/)
 - [spring with flowers](https://gardening.allwomenstalk.com/popular-spring-flowers-and-what-they-mean/)
-- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
-- [5 Holiday Plants ...](https://gardening.allwomenstalk.com/5-holiday-plants/)
-- [5 Good Fragrant Plants ...](https://gardening.allwomenstalk.com/5-good-fragrant-plants/)
+- [classic gardens - ellerslie reviews](https://gardening.allwomenstalk.com/perfect-plants-for-a-water-garden/)
+- [grow superfoods](https://gardening.allwomenstalk.com/superfoods-you-can-grow-in-your-own-garden/)
+- [5 Holiday Plants](https://gardening.allwomenstalk.com/5-holiday-plants/)
+- [5 Good Fragrant Plants](https://gardening.allwomenstalk.com/5-good-fragrant-plants/)
 
 ## Site Information
 

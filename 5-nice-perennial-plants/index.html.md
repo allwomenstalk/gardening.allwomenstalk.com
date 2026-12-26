@@ -1,12 +1,12 @@
 ---
-title: "5 Nice Perennial Plants ..."
-description: "Black Mondo Grass; Ground Cover Lilies; Cherokee Sunset Rudbeckia; Bi-color Daylily; Arkansas Amsonia"
+title: "5 Nice Perennial Plants"
+description: "I’d much rather spend my spring planting perennials than I would a flat of annuals."
 url: "https://gardening.allwomenstalk.com/5-nice-perennial-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Nice Perennial Plants ...
+# 5 Nice Perennial Plants
 
 I’d much rather spend my spring planting perennials than I would a flat of annuals. If I’m going to work hard to plant flowers, then I want them to work hard to come back the following year so I don’t have to go out and purchase new ones each spring. Here are 5 nice perennial plants that you might like if you are searching for plants that don’t have to be set in the ground each year.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Mick Bourke](https://www.flickr.com/photos/mickbourke/4763719
 
 ## Related Posts
 
-- [5 of My Favorite Plants ...](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
-- [5 Ways Gardening Relieves Stress ...](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
-- [5 Tips on Caring for an Indoor Tree ...](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
+- [The 5 Best Flowers for Dried Arrangements](https://gardening.allwomenstalk.com/the-best-flowers-for-dried-arrangements/)
+- [5 Ways to Protect Emerging Plants from Damage](https://gardening.allwomenstalk.com/ways-to-protect-emerging-plants-from-damage/)
+- [5 Fast Growing Trees](https://gardening.allwomenstalk.com/fast-growing-trees/)
+- [5 Tips on Caring for an Indoor Tree](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
+- [5 Ways Gardening Relieves Stress](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
+- [5 of My Favorite Plants](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
 - [best pitch fork for mulch](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
+- [5 Tips on Organic Gardening](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
+- [5 Gorgeous Annual Plants](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
 - [how to fertilize carrots](https://gardening.allwomenstalk.com/tips-on-growing-carrots/)
-- [5 Tips on Organic Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
-- [5 Fast Growing Trees ...](https://gardening.allwomenstalk.com/fast-growing-trees/)
-- [5 Gorgeous Annual Plants …](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
-- [5 Ways to Protect Emerging Plants from Damage ...](https://gardening.allwomenstalk.com/ways-to-protect-emerging-plants-from-damage/)
-- [The 5 Best Flowers for Dried Arrangements …](https://gardening.allwomenstalk.com/the-best-flowers-for-dried-arrangements/)
-- [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [5 Ideas for the Perfect Garden](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

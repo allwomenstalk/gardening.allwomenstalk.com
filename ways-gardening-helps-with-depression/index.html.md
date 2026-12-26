@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Gardening Helps with Depression ..."
-description: "Movement; Nature; Vitamin D; Accomplishment; Beauty"
+title: "7 Ways Gardening Helps with Depression"
+description: "Most of us are familiar with ways that exercise can prevent depression, but I’d also like to share with you some ways gardening helps with depression."
 url: "https://gardening.allwomenstalk.com/ways-gardening-helps-with-depression/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways Gardening Helps with Depression ...
+# 7 Ways Gardening Helps with Depression
 
 Most of us are familiar with ways that exercise can prevent depression, but I’d also like to share with you some ways gardening helps with depression. I’ll never forget I met one of my neighbors at the edge of her yard last year while I was taking a walk. She walked up to me and we started chatting. I commented on how nice her yard looked, and she told me it was her emotional “therapy” for depression. I joked that if I didn’t walk, I wouldn’t know what to do with myself and it was my personal form of therapy to beat depression. Since talking to her, I’ve noticed almost everyone who gardens tells me the same thing. I even notice my mom is happier when she has time to garden out in our yard, and personally, I even feel happier when being around plants and nature as well. There are many ways gardening helps with depression that you could be taking advantage of, even if you have no experience.
 
@@ -42,18 +42,18 @@ Gardening can come with so many benefits. Sure, you might get dirty or sweaty, b
 
 ## Related Posts
 
-- [plants heal](https://gardening.allwomenstalk.com/healing-plants-you-can-grow-in-your-garden-or-home/)
-- [creative containers](https://gardening.allwomenstalk.com/creative-ways-to-reuse-containers-for-plants-and-herbs/)
 - [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
+- [magazines about plants](https://gardening.allwomenstalk.com/top-gardening-magazines-to-read-for-inspiration/)
+- [easy to maintain](https://gardening.allwomenstalk.com/plants-that-are-easy-to-grow-and-maintain/)
+- [plants heal](https://gardening.allwomenstalk.com/healing-plants-you-can-grow-in-your-garden-or-home/)
+- [what blooms in the fall that causes allergies](https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/)
 - [garden investment](https://gardening.allwomenstalk.com/best-gardening-investments-to-make-that-make-a-world-of-difference/)
 - [growflowers](https://gardening.allwomenstalk.com/easy-to-grow-flowers-for-your-garden-this-summer/)
+- [creative containers](https://gardening.allwomenstalk.com/creative-ways-to-reuse-containers-for-plants-and-herbs/)
 - [best florist in honolulu](https://gardening.allwomenstalk.com/types-of-flowers-that-can-make-you-happier/)
-- [magazines about plants](https://gardening.allwomenstalk.com/top-gardening-magazines-to-read-for-inspiration/)
-- [what blooms in the fall that causes allergies](https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/)
 - [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
-- [easy to maintain](https://gardening.allwomenstalk.com/plants-that-are-easy-to-grow-and-maintain/)
-- [5 Reasons to Relax in Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-relax-in-your-garden/)
-- [8 Reasons I Love Gardening ...](https://gardening.allwomenstalk.com/8-reasons-i-love-gardening/)
+- [5 Reasons to Relax in Your Garden](https://gardening.allwomenstalk.com/5-reasons-to-relax-in-your-garden/)
+- [8 Reasons I Love Gardening](https://gardening.allwomenstalk.com/8-reasons-i-love-gardening/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Excellent Plants for a Shade Garden ..."
-description: "Hardy Japanese Lily; Brilliance Autumn Fern; Perennial Sweet Pea; Pulmonaria Raspberry Splash; Red Wind Forest Grass"
+title: "5 Excellent Plants for a Shade Garden"
+description: "I can think of hundreds of plants for a sunny garden spot, but it’s often difficult to get a sun-loving plant to give up its thirst for the sun and grow…"
 url: "https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 5 Excellent Plants for a Shade Garden ...
+# 5 Excellent Plants for a Shade Garden
 
 I can think of hundreds of plants for a sunny garden spot, but it’s often difficult to get a sun-loving plant to give up its thirst for the sun and grow well in a shady spot. Here is a list of 5 excellent plants for a shade garden you can read about. Who knows, you might find something that turns out to be exactly what you were looking for. See what you think and let me know!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Sarah's Yard](https://www.flickr.com/photos/sarahsyard/560227
 
 ## Related Posts
 
-- [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
-- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
-- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
-- [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
-- [paris le stylo smoky rose nude](https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/)
-- [5 Reasons to Add Light to Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
-- [5 April Gardening Tips ...](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
-- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
-- [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
+- [5 Tips on Making Raised Beds](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
 - [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
-- [Best Plants for Patio Gardening ...](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
-- [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
+- [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
+- [7 Tricks on Gardening](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
+- [5 April Gardening Tips](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
+- [5 Reasons to Add Light to Your Garden](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
+- [bougainvillea cuttings](https://gardening.allwomenstalk.com/5-tips-on-rooting-bougainvillea/)
+- [paris le stylo smoky rose nude](https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/)
+- [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
+- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
+- [Best Plants for Patio Gardening](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
+- [5 Ideas for the Perfect Garden](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
 
 ## Site Information
 

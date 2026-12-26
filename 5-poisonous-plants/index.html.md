@@ -1,12 +1,12 @@
 ---
-title: "5 Poisonous Plants ..."
-description: "Hyacinth; Holly; Caladium; Bleeding Heart; Azalea"
+title: "5 Poisonous Plants"
+description: "Not many people have a tendency to walk around their yard and eat random plants they find growing in it."
 url: "https://gardening.allwomenstalk.com/5-poisonous-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Poisonous Plants ...
+# 5 Poisonous Plants
 
 Not many people have a tendency to walk around their yard and eat random plants they find growing in it. However, if you have pets or small children playing in the yard, then it is a good idea to make sure you know if you have plants that are harmful if ingested. 5 poisonous plants are described below for you. These are plants commonly found in most yards.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Little♥Krawler](https://www.flickr.com/photos/little_krawle
 
 ## Related Posts
 
-- [5 Tips on Growing Citrus Trees ...](https://gardening.allwomenstalk.com/5-tips-on-growing-citrus-trees/)
-- [5 Reasons to Start a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
+- [5 Reasons to Start a Garden](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
 - [how to grow the best strawberries](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-strawberries/)
-- [5 Garden Tips on Ferns ...](https://gardening.allwomenstalk.com/5-garden-tips-on-ferns/)
-- [5 Benefits of Gardening ...](https://gardening.allwomenstalk.com/5-benefits-of-gardening/)
-- [growing cabbage tips](https://gardening.allwomenstalk.com/5-tips-on-planting-cabbage/)
-- [5 Rules to Planting Spring Plants ...](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
-- [why fertilize plants](https://gardening.allwomenstalk.com/5-reasons-to-fertilize-plants/)
-- [winter gardening tips](https://gardening.allwomenstalk.com/5-winter-gardening-tips/)
+- [5 Rules to Planting Spring Plants](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
 - [planting weeping willow cuttings](https://gardening.allwomenstalk.com/5-tips-on-growing-a-healthy-weeping-willow/)
-- [5 Plants to Keep Away from Pets ...](https://gardening.allwomenstalk.com/5-plants-to-keep-away-from-pets/)
-- [5 Smelly Plants to Grow ...](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
+- [5 Garden Tips on Ferns](https://gardening.allwomenstalk.com/5-garden-tips-on-ferns/)
+- [growing cabbage tips](https://gardening.allwomenstalk.com/5-tips-on-planting-cabbage/)
+- [5 Tips on Growing Citrus Trees](https://gardening.allwomenstalk.com/5-tips-on-growing-citrus-trees/)
+- [5 Benefits of Gardening](https://gardening.allwomenstalk.com/5-benefits-of-gardening/)
+- [winter gardening tips](https://gardening.allwomenstalk.com/5-winter-gardening-tips/)
+- [why fertilize plants](https://gardening.allwomenstalk.com/5-reasons-to-fertilize-plants/)
+- [5 Plants to Keep Away from Pets](https://gardening.allwomenstalk.com/5-plants-to-keep-away-from-pets/)
+- [5 Smelly Plants to Grow](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
 
 ## Site Information
 

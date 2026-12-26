@@ -1,12 +1,12 @@
 ---
-title: "5 Gorgeous Annual Plants …"
-description: "Zinnia Queen Red Lime; Burgundy Star Easy Wave Petunia; Monardo Bergamo; Amarantha Perfecta Tricolor; Plumed Celosia"
+title: "5 Gorgeous Annual Plants"
+description: "Although I prefer perennial plants over annuals most of the time, I have come across some truly beautiful annuals that I couldn’t resist purchasing."
 url: "https://gardening.allwomenstalk.com/gorgeous-annual-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Gorgeous Annual Plants …
+# 5 Gorgeous Annual Plants
 
 Although I prefer perennial plants over annuals most of the time, I have come across some truly beautiful annuals that I couldn’t resist purchasing. I’ve made a note of the annuals I liked best in a couple of my seed catalogs and posted them below. Here are 5 gorgeous annual plants you might enjoy seeing in your garden this year.
 
@@ -37,17 +37,17 @@ Top Photo Credit: _Vietnam Plants / Cây cỏ Vietnam_
 ## Related Posts
 
 - [how to fertilize carrots](https://gardening.allwomenstalk.com/tips-on-growing-carrots/)
+- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
+- [The 5 Best Plants for Cool Climates](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
+- [5 Tips on Raising Scented Geraniums](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
+- [5 Bugs That Are Good for Your Garden](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
+- [5 Easy Ways to Grow a Vegetable Garden](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
+- [5 Ways to Make Gardening Easier](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
 - [free gardening magazines](https://gardening.allwomenstalk.com/5-reasons-to-read-garden-magazines/)
 - [nursery employee responsibilities](https://gardening.allwomenstalk.com/5-tips-for-those-working-at-nurseries/)
-- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
-- [5 Easy Ways to Grow a Vegetable Garden ...](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
-- [The 5 Best Plants for Cool Climates …](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
-- [5 Ways to Make Gardening Easier ...](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
-- [5 Tips on Raising Scented Geraniums ...](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
 - [wildlife friendly garden](https://gardening.allwomenstalk.com/5-tips-on-creating-a-wildlife-friendly-garden/)
-- [5 Bugs That Are Good for Your Garden ...](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

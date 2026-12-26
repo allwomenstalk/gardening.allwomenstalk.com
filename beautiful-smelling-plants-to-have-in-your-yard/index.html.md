@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Smelling Plants to Have in Your Yard ..."
-description: "Hyacinth; Dianthus; Gardenia; Sweet Autumn Clematis; Sweet Pea"
+title: "7 Beautiful Smelling Plants to Have in Your Yard"
+description: "The very first thing that I think about whenever I am planting a garden is what type of beautiful smelling plants I can plant in my garden!"
 url: "https://gardening.allwomenstalk.com/beautiful-smelling-plants-to-have-in-your-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Beautiful Smelling Plants to Have in Your Yard ...
+# 7 Beautiful Smelling Plants to Have in Your Yard
 
 The very first thing that I think about whenever I am planting a garden is what type of beautiful smelling plants I can plant in my garden! I want my garden to smell amazing and I want it to really look beautiful too. If you are in the same boat as me, but have absolutely no idea what beautiful smelling plants are out there, you've got to take a look at my top great smelling plants that you can plant next year for your garden!
 
@@ -58,16 +58,16 @@ So girls, these are just a few of the flowers that are out there that smell oh-s
 
 - [easy herb to grow](https://food.allwomenstalk.com/luscious-herbs-you-can-grow-right-in-your-kitchen/)
 - [flowers work](https://lifestyle.allwomenstalk.com/simple-tricks-i-learned-from-working-at-a-flower-shop/)
+- [how to keep the rainforest safe when visiting it](https://lifestyle.allwomenstalk.com/ways-you-can-help-protect-the-rainforest/)
+- [flowers that symbolize forgiveness](https://gardening.allwomenstalk.com/common-flowers-and-their-meanings/)
 - [what vegetables to put in a garden](https://gardening.allwomenstalk.com/vegetables-to-include-in-your-garden/)
 - [urban garden project](https://gardening.allwomenstalk.com/reasons-to-join-an-urban-gardening-project/)
-- [how to keep the rainforest safe when visiting it](https://lifestyle.allwomenstalk.com/ways-you-can-help-protect-the-rainforest/)
-- [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
 - [agave watering](https://gardening.allwomenstalk.com/tips-for-growing-blue-agave-indoors/)
 - [gardening and depression](https://gardening.allwomenstalk.com/ways-gardening-helps-with-depression/)
+- [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
 - [magazines about plants](https://gardening.allwomenstalk.com/top-gardening-magazines-to-read-for-inspiration/)
-- [flowers that symbolize forgiveness](https://gardening.allwomenstalk.com/common-flowers-and-their-meanings/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

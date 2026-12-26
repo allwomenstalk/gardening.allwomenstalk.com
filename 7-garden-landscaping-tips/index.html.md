@@ -1,12 +1,12 @@
 ---
-title: "7 Garden Landscaping Tips ..."
-description: "Eliminate the Need for Weed Killer by Applying Mulch; Fences Aren’t Only for Surrounding a Garden; Set up a Water Garden in a Section of the Yard"
+title: "7 Garden Landscaping Tips"
+description: "I spend my winter dreaming about the gardens I will create in the spring. I look forward to putting my ideas into motion as soon as the ground thaws out."
 url: "https://gardening.allwomenstalk.com/7-garden-landscaping-tips/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Garden Landscaping Tips ...
+# 7 Garden Landscaping Tips
 
 I spend my winter dreaming about the gardens I will create in the spring. I look forward to putting my ideas into motion as soon as the ground thaws out. Some of the 7 garden landscaping tips listed below can be used even before it’s time to plant veggie seeds or flower bulbs. Take a look at the following list and see if there might be something useful for you and your gardening needs.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [jocelyndale](https://www.flickr.com/photos/jocelyndale/150089
 
 ## Related Posts
 
-- [5 Tips on Raising Dahlias ...](https://gardening.allwomenstalk.com/tips-on-raising-dahlias/)
-- [5 Tips on Growing Asparagus Fern ...](https://gardening.allwomenstalk.com/5-tips-on-growing-asparagus-fern/)
+- [bougainvillea vine colors](https://gardening.allwomenstalk.com/5-tips-on-caring-for-and-growing-colorful-bougainvillea/)
+- [5 Tips on Growing Asparagus Fern](https://gardening.allwomenstalk.com/5-tips-on-growing-asparagus-fern/)
 - [easiest plant to grow](https://gardening.allwomenstalk.com/easiest-plants-to-grow-in-your-garden/)
 - [best soil for yucca plant indoor](https://gardening.allwomenstalk.com/plants-that-will-grow-in-clay-soil/)
-- [loreal paris riche le stylo garde](https://gardening.allwomenstalk.com/plants-that-have-to-be-dug-up-in-cold-climates/)
-- [5 Tips for Designing a Garden ...](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
-- [bougainvillea vine colors](https://gardening.allwomenstalk.com/5-tips-on-caring-for-and-growing-colorful-bougainvillea/)
 - [best flowers for bouquet](https://gardening.allwomenstalk.com/the-best-flowers-to-use-for-fresh-cut-bouquets/)
-- [5 Interesting Plants for the Yard ...](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
-- [5 Tips on Starting Seeds inside ...](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
-- [5 Landscaping Ideas ...](https://gardening.allwomenstalk.com/5-landscaping-ideas/)
-- [5 Tips on Decorating a Garden ...](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
+- [5 Tips on Raising Dahlias](https://gardening.allwomenstalk.com/tips-on-raising-dahlias/)
+- [loreal paris riche le stylo garde](https://gardening.allwomenstalk.com/plants-that-have-to-be-dug-up-in-cold-climates/)
+- [5 Interesting Plants for the Yard](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
+- [5 Tips for Designing a Garden](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
+- [5 Tips on Starting Seeds inside](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
+- [5 Landscaping Ideas](https://gardening.allwomenstalk.com/5-landscaping-ideas/)
+- [5 Tips on Decorating a Garden](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
 
 ## Site Information
 

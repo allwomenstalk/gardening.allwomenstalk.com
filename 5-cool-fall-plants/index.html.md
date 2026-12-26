@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Fall Plants ..."
-description: "Sweet Potato Vine; Forest Grass; Heuchera; Coleus; Mums"
+title: "5 Cool Fall Plants"
+description: "Here are 5 cool fall plants that work great in the creation of an autumn display, whether you are making one in containers on the patio or in the yard."
 url: "https://gardening.allwomenstalk.com/5-cool-fall-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Cool Fall Plants ...
+# 5 Cool Fall Plants
 
 Here are 5 cool fall plants that work great in the creation of an autumn display, whether you are making one in containers on the patio or in the yard. Many of these can be planted directly in the ground and will do well.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Martin LaBar](https://www.flickr.com/photos/martinlabar/43000
 
 ## Related Posts
 
-- [5 Reasons Gardening Changes My Mood ...](https://gardening.allwomenstalk.com/5-reasons-gardening-changes-my-mood/)
-- [5 Tips on Container Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-container-gardening/)
-- [cow manure in vegetable garden](https://gardening.allwomenstalk.com/why-do-gardeners-use-cow-manure/)
-- [5 Amazing Ideas for a Backyard Garden ...](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
-- [5 Trees for Small Spaces ...](https://gardening.allwomenstalk.com/5-trees-for-small-spaces/)
-- [watermelon gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-watermelon/)
-- [shrubs care](https://gardening.allwomenstalk.com/5-tips-on-caring-for-shrubs/)
-- [5 Tips on Growing Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
-- [growing orange trees](https://gardening.allwomenstalk.com/5-tips-on-growing-orange-trees/)
+- [5 Tips on Growing Herbs](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
+- [5 Amazing Ideas for a Backyard Garden](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
 - [lettuce planting tips](https://gardening.allwomenstalk.com/5-tips-on-growing-lettuce/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [growing orange trees](https://gardening.allwomenstalk.com/5-tips-on-growing-orange-trees/)
+- [5 Reasons Gardening Changes My Mood](https://gardening.allwomenstalk.com/5-reasons-gardening-changes-my-mood/)
+- [shrubs care](https://gardening.allwomenstalk.com/5-tips-on-caring-for-shrubs/)
+- [5 Trees for Small Spaces](https://gardening.allwomenstalk.com/5-trees-for-small-spaces/)
+- [5 Tips on Container Gardening](https://gardening.allwomenstalk.com/5-tips-on-container-gardening/)
+- [watermelon gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-watermelon/)
+- [cow manure in vegetable garden](https://gardening.allwomenstalk.com/why-do-gardeners-use-cow-manure/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
 
 ## Site Information
 

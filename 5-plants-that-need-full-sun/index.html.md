@@ -1,12 +1,12 @@
 ---
-title: "5 Plants That Need Full Sun ..."
-description: "Golden Drop Potentilla; Spirea; Butterfly Bush; Northern Sun Forsythia; Blue Dwarf Lilac"
+title: "5 Plants That Need Full Sun"
+description: "I have plenty of sunny locations around my property that are always in need of livening up."
 url: "https://gardening.allwomenstalk.com/5-plants-that-need-full-sun/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Plants That Need Full Sun ...
+# 5 Plants That Need Full Sun
 
 I have plenty of sunny locations around my property that are always in need of livening up. I like to find plants that thrive in sunlight and that will offer lots of color during the summer months. Here are 5 plants that need full sun that you might like for your brightly lit spaces as well.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Glenn! of Dundas](https://www.flickr.com/photos/bellemorgan/3
 
 ## Related Posts
 
-- [cheap gardening supplies](https://gardening.allwomenstalk.com/5-tips-on-having-a-cheap-garden/)
-- [roses like flowers](https://gardening.allwomenstalk.com/rose-look-alikes-for-your-garden/)
-- [5 Flowers for an Edible Garden ...](https://gardening.allwomenstalk.com/flowers-for-an-edible-garden/)
-- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
-- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
-- [9 Tips for Growing Window Box Flowers ...](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
-- [5 Tips on Growing Bamboo …](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
-- [daylily rust](https://gardening.allwomenstalk.com/5-tips-on-growing-daylilys/)
 - [crepe myrtle water](https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/)
-- [5 Basic Herbs to Grow ...](https://gardening.allwomenstalk.com/5-basic-herbs-to-grow/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
+- [roses like flowers](https://gardening.allwomenstalk.com/rose-look-alikes-for-your-garden/)
+- [5 Flowers for an Edible Garden](https://gardening.allwomenstalk.com/flowers-for-an-edible-garden/)
+- [daylily rust](https://gardening.allwomenstalk.com/5-tips-on-growing-daylilys/)
+- [5 Basic Herbs to Grow](https://gardening.allwomenstalk.com/5-basic-herbs-to-grow/)
+- [cheap gardening supplies](https://gardening.allwomenstalk.com/5-tips-on-having-a-cheap-garden/)
+- [9 Tips for Growing Window Box Flowers](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
+- [5 Tips on Growing Bamboo](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
+- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 

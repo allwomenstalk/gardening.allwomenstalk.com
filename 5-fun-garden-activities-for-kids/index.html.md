@@ -1,12 +1,12 @@
 ---
-title: "5 Fun Garden Activities for Kids ..."
-description: "Make a Sunflower Fort; Pressing Flowers; Painting Flower Pots; Sprouting Seeds; Watching Carrots Grow in an Aquarium"
+title: "5 Fun Garden Activities for Kids"
+description: "Here are 5 fun garden activities for kids. I’ve done all sorts of things with my kids, to teach them about gardening and to get them out in the yard."
 url: "https://gardening.allwomenstalk.com/5-fun-garden-activities-for-kids/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 5 Fun Garden Activities for Kids ...
+# 5 Fun Garden Activities for Kids
 
 Here are 5 fun garden activities for kids. I’ve done all sorts of things with my kids, to teach them about gardening and to get them out in the yard. I would much rather have them out and digging in the dirt than sitting inside, complaining about being bored!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [etgeek (Eric)](https://www.flickr.com/photos/tofsrud/28945200
 
 ## Related Posts
 
-- [8 Delightful and Fun Ways to Pamper Yourself ...](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
-- [7 Things to do While You Are Sick ...](https://health.allwomenstalk.com/7-things-to-do-while-you-are-sick/)
-- [sportsyou](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
-- [party guests](https://lifestyle.allwomenstalk.com/sure-ways-to-keep-your-party-guests-happy/)
-- [10 fun things to do at home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
+- [8 Delightful and Fun Ways to Pamper Yourself](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
 - [what to do in a sauna to pass time](https://health.allwomenstalk.com/great-things-to-do-in-a-sauna/)
+- [7 Things to do While You Are Sick](https://health.allwomenstalk.com/7-things-to-do-while-you-are-sick/)
+- [sportsyou](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
+- [10 fun things to do at home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
 - [things to do on break at work](https://lifestyle.allwomenstalk.com/fun-things-to-do-on-your-lunch-break/)
-- [picnic friendly food](https://lifestyle.allwomenstalk.com/great-picnic-basket-ideas-for-a-great-day-out/)
-- [9 Ways to Throw an Awesome Holiday Party ...](https://lifestyle.allwomenstalk.com/ways-to-throw-an-awesome-holiday-party/)
 - [oh, what a lovely tea party](https://lifestyle.allwomenstalk.com/tea-party-ideas/)
-- [7 Summer Activities for Bored Preschoolers ...](https://parenting.allwomenstalk.com/summer-activities-for-bored-preschoolers/)
-- [5 Things Kids Can do in a Garden ...](https://gardening.allwomenstalk.com/5-things-kids-can-do-in-a-garden/)
+- [party guests](https://lifestyle.allwomenstalk.com/sure-ways-to-keep-your-party-guests-happy/)
+- [picnic friendly food](https://lifestyle.allwomenstalk.com/great-picnic-basket-ideas-for-a-great-day-out/)
+- [9 Ways to Throw an Awesome Holiday Party](https://lifestyle.allwomenstalk.com/ways-to-throw-an-awesome-holiday-party/)
+- [7 Summer Activities for Bored Preschoolers](https://parenting.allwomenstalk.com/summer-activities-for-bored-preschoolers/)
+- [5 Things Kids Can do in a Garden](https://gardening.allwomenstalk.com/5-things-kids-can-do-in-a-garden/)
 
 ## Site Information
 

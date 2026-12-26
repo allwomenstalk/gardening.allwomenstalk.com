@@ -1,12 +1,12 @@
 ---
-title: "8 Plants That Love the Shade ..."
-description: "Iris Foetidissima; Omphalodes Cappadocica; Ruscus; Bleeding Heart; Green and Blue-Leaved Hostas"
+title: "8 Plants That Love the Shade"
+description: "Plants that love shade are my biggest gardening challenge up to date and I’m sure I’m not the only one struggling to find nice-looking plants that won’t…"
 url: "https://gardening.allwomenstalk.com/plants-that-love-the-shade/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 8 Plants That Love the Shade ...
+# 8 Plants That Love the Shade
 
 Plants that love shade are my biggest gardening challenge up to date and I’m sure I’m not the only one struggling to find nice-looking plants that won’t turn pale, leggy or grow all crooked in search of light. Well, I have good news for all of you fellow gardeners – turns out the list of possible choices is much longer than we could have guessed! So many cool plants for shady areas to check out and no reason to postpone it any further. Don’t you agree? Well, time to check out these beautiful plants that love shade.
 
@@ -62,18 +62,18 @@ What do you say, lovelies? Will any of these plants find a place in your home? O
 
 ## Related Posts
 
-- [growing yourself back up](https://gardening.allwomenstalk.com/herbs-you-should-be-growing-yourself/)
-- [7 Indoor Plants That Are Low Maintenance for the B...](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
-- [8 Routes to a Low-Maintenance Garden ...](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
-- [first time garden tips](https://gardening.allwomenstalk.com/tips-for-your-first-vegetable-garden/)
-- [how to revive flowers with soda](https://gardening.allwomenstalk.com/must-know-tips-for-planting-a-flower-bed-late-in-the-year/)
-- [7 Amazing Gardening Tips for Caring for Roses ...](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-caring-for-roses/)
+- [8 Veggies That Are Easy to Grow](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
 - [easy fruits to grow in pots](https://gardening.allwomenstalk.com/fruits-to-grow-in-containers/)
-- [7 Ways to Make Sure You Have an Organic Garden Tha...](https://gardening.allwomenstalk.com/ways-to-make-sure-you-have-an-organic-garden-that-you-can-be-proud-of/)
-- [8 Veggies That Are Easy to Grow ...](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
-- [7 Types of Roses That Are Easy to Grow ...](https://gardening.allwomenstalk.com/types-of-roses-that-are-easy-to-grow/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [8 Routes to a Low-Maintenance Garden](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
+- [7 Indoor Plants That Are Low Maintenance for the Beginner Gardener](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
+- [7 Ways to Make Sure You Have an Organic Garden That You Can Be Proud of](https://gardening.allwomenstalk.com/ways-to-make-sure-you-have-an-organic-garden-that-you-can-be-proud-of/)
+- [7 Amazing Gardening Tips for Caring for Roses](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-caring-for-roses/)
+- [growing yourself back up](https://gardening.allwomenstalk.com/herbs-you-should-be-growing-yourself/)
+- [how to revive flowers with soda](https://gardening.allwomenstalk.com/must-know-tips-for-planting-a-flower-bed-late-in-the-year/)
+- [7 Types of Roses That Are Easy to Grow](https://gardening.allwomenstalk.com/types-of-roses-that-are-easy-to-grow/)
+- [first time garden tips](https://gardening.allwomenstalk.com/tips-for-your-first-vegetable-garden/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
 
 ## Site Information
 

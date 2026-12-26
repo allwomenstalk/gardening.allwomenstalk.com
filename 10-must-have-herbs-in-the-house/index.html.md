@@ -1,12 +1,12 @@
 ---
-title: "10 Must Have Herbs in the House ..."
-description: "Rosemary; Mint; Thyme; Basil; Chamomile"
+title: "10 Must Have Herbs in the House"
+description: "Almost every magazine or online resource you turn to will advocate the goodness of natural remedies or the benefits of using home grown herbs."
 url: "https://gardening.allwomenstalk.com/10-must-have-herbs-in-the-house/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Must Have Herbs in the House ...
+# 10 Must Have Herbs in the House
 
 Almost every magazine or online resource you turn to will advocate the goodness of natural remedies or the benefits of using home grown herbs. And they are all probably right. However, my aim is not to extol the virtues of these herbs, since you probably know them by heart. I am going to tell you about the ten essential herbs you need to stock in your kitchen or plant in your herb garden.
 
@@ -52,22 +52,20 @@ Also known as Pot Marigold, calendula makes for a great companion plant. Its ant
 
 Off to the market already? Or is it the nursery where you are headed? Which of these herbs are you going to bring back home with you today?
 
-Top image source: [myrentalpad.com](https://goo.gl/Q0eROU)
-
 ## Related Posts
 
-- [plants for foundation of house](https://gardening.allwomenstalk.com/plants-that-can-damage-your-home/)
-- [5 Tips on Planting Bulbs …](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
-- [5 Tiny Plants to Fill Small Spaces in Bouquets ...](https://gardening.allwomenstalk.com/tiny-plants-to-fill-small-spaces-in-bouquets/)
-- [5 Plants with Unique Flowers …](https://gardening.allwomenstalk.com/plants-with-unique-flowers/)
 - [caring for bleeding hearts](https://gardening.allwomenstalk.com/5-tips-on-caring-for-bleeding-hearts/)
-- [5 Tips on Growing Beautiful Daffodils …](https://gardening.allwomenstalk.com/tips-on-growing-beautiful-daffodils/)
-- [what fruit trees self pollinate](https://gardening.allwomenstalk.com/fruit-trees-that-dont-require-two-plants-for-pollination/)
+- [5 Tips on Planting Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
+- [5 Tips on Growing Beautiful Daffodils](https://gardening.allwomenstalk.com/tips-on-growing-beautiful-daffodils/)
+- [5 Great Plants for Creating Borders with](https://gardening.allwomenstalk.com/great-plants-for-creating-borders-with/)
+- [5 Plants with Unique Flowers](https://gardening.allwomenstalk.com/plants-with-unique-flowers/)
 - [heavy equipment wash](https://gardening.allwomenstalk.com/ways-to-prevent-loss-of-topsoil/)
-- [5 Great Plants for Creating Borders with …](https://gardening.allwomenstalk.com/great-plants-for-creating-borders-with/)
-- [5 Great Herbs for Teas ...](https://gardening.allwomenstalk.com/great-herbs-for-teas/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
-- [5 Tips on Growing Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
+- [plants for foundation of house](https://gardening.allwomenstalk.com/plants-that-can-damage-your-home/)
+- [5 Tiny Plants to Fill Small Spaces in Bouquets](https://gardening.allwomenstalk.com/tiny-plants-to-fill-small-spaces-in-bouquets/)
+- [5 Great Herbs for Teas](https://gardening.allwomenstalk.com/great-herbs-for-teas/)
+- [what fruit trees self pollinate](https://gardening.allwomenstalk.com/fruit-trees-that-dont-require-two-plants-for-pollination/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Tips on Growing Herbs](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Tips on Having a Garden in Small Places ..."
-description: "Just because you live in a small place does not mean that you cannot have a small garden. Of course, it does mean that you cannot have a large garden full of…"
+title: "Tips on Having a Garden in Small Places"
+description: "Just because you live in a small place does not mean that you cannot have a small garden."
 url: "https://gardening.allwomenstalk.com/tips-on-having-a-garden-in-small-places/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# Tips on Having a Garden in Small Places ...
+# Tips on Having a Garden in Small Places
 
 Just because you live in a small place does not mean that you cannot have a small garden. Of course, it does mean that you cannot have a large garden full of vegetables, but that does not mean that you should not try for a small one. Below, for all of you that live in small areas and have a love for plants and a green thumb, I am going to give you some tips on having a garden in small places…
 
@@ -24,18 +24,18 @@ Top Photo Credit: [matley0](https://www.flickr.com/photos/matley0/2694746491/)
 
 ## Related Posts
 
-- [things in a garden](https://gardening.allwomenstalk.com/5-things-you-can-do-in-your-garden/)
 - [why do we need hydroponics](https://gardening.allwomenstalk.com/5-reasons-you-should-start-a-hydroponic-garden/)
-- [Gardening Tips for the Beginner ...](https://gardening.allwomenstalk.com/gardening-tips-for-the-beginner/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [Gardening Tips for the Beginner](https://gardening.allwomenstalk.com/gardening-tips-for-the-beginner/)
 - [boston ivy damage brick](https://gardening.allwomenstalk.com/the-right-type-of-ivy-to-plant-near-your-wall/)
-- [5 Tips on Growing Blueberries Bushes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
-- [5 Easy Ways to Improve Your Garden ...](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
 - [interesting facts about hydroponics](https://gardening.allwomenstalk.com/top-5-reasons-i-like-hydroponics/)
+- [5 Easy Ways to Improve Your Garden](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [things in a garden](https://gardening.allwomenstalk.com/5-things-you-can-do-in-your-garden/)
 - [pumpkin growing tips](https://gardening.allwomenstalk.com/5-tips-on-growing-pumpkins/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
-- [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
+- [5 Tips on Growing Blueberries Bushes](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [5 Ideas for the Perfect Garden](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
 
 ## Site Information
 

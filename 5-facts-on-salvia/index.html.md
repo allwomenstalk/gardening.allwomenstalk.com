@@ -1,12 +1,12 @@
 ---
-title: "5 Facts on Salvia You Did Not Know ..."
-description: "Mazatec Shamans Used It to Receive Visions; Salvia Has Healing Properties; This Herb Was Discovered in 1939; Blooms Are Rarely Seen on Salvia Plants"
+title: "5 Facts on Salvia You Did Not Know"
+description: "Salvia is the biggest genus of plants found within the mint family."
 url: "https://gardening.allwomenstalk.com/5-facts-on-salvia/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 5 Facts on Salvia You Did Not Know ...
+# 5 Facts on Salvia You Did Not Know
 
 Salvia is the biggest genus of plants found within the mint family. Culinary sage is called Salvia officinalis, but when most people mention the name ‘Salvia’ they aren’t referring to the sage people cook with. Salvia divinorum or Diviner’s Sage is what most people are talking about when they mention the name ‘Salvia’. Here are 5 facts on Salvia you should know.
 
@@ -34,18 +34,18 @@ I thought these facts were rather interesting. Most people talk about the effect
 
 ## Related Posts
 
+- [10 Interesting Fruit Facts to Know](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
+- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
+- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
+- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
+- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
+- [facts about elizabeth taylor](https://celebs.allwomenstalk.com/10-things-you-didnt-know-about-elizabeth-taylor/)
 - [facts about lemons](https://cooking.allwomenstalk.com/7-facts-about-lemons/)
 - [beetle trivia](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
-- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
-- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [facts about elizabeth taylor](https://celebs.allwomenstalk.com/10-things-you-didnt-know-about-elizabeth-taylor/)
-- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
 - [5 facts about roses](https://gardening.allwomenstalk.com/5-facts-on-roses/)
-- [10 Interesting Fruit Facts to Know ...](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
-- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
-- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
-- [5 Amazing Gardening Facts ...](https://gardening.allwomenstalk.com/5-amazing-gardening-facts/)
-- [7 Things You Didn't Know about Parasites ...](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
+- [5 Amazing Gardening Facts](https://gardening.allwomenstalk.com/5-amazing-gardening-facts/)
+- [7 Things You Didn't Know about Parasites](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
 
 ## Site Information
 

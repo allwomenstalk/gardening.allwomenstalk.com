@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Veggie's to Grow in Your Garden ..."
-description: "Armenian Cucumbers; Yellow Carrots; Purple Hull Beans; Purple Potatoes; White Tomatoes"
+title: "5 Cool Veggie's to Grow in Your Garden"
+description: "Sometimes I end up picking out vegetables from the seed catalog just because they look cool."
 url: "https://gardening.allwomenstalk.com/5-cool-veggies-to-grow-in-your-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Cool Veggie's to Grow in Your Garden ...
+# 5 Cool Veggie's to Grow in Your Garden
 
 Sometimes I end up picking out vegetables from the seed catalog just because they look cool. I may not even have thought about growing that particular type of vegetable, but the uniqueness of it inspired me to try it out. I’ve come across many neat plants in my lifetime. Here are 5 cool veggie’s to grow in your garden.
 
@@ -38,16 +38,16 @@ Top Photo Credit: [kthread](https://www.flickr.com/photos/kthread/2705756913/)
 
 - [how to keep plant warm](https://gardening.allwomenstalk.com/5-tips-on-keeping-plants-warm/)
 - [vine maintenance](https://gardening.allwomenstalk.com/5-tips-on-maintaining-vines/)
-- [5 of My Favorite Flowers ...](https://gardening.allwomenstalk.com/5-of-my-favorite-flowers/)
+- [5 of My Favorite Flowers](https://gardening.allwomenstalk.com/5-of-my-favorite-flowers/)
 - [does bougainvillea like coffee grounds](https://gardening.allwomenstalk.com/5-green-thumb-tips/)
-- [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
 - [types of garden fertilizer](https://gardening.allwomenstalk.com/5-types-of-fertilizer-to-use-in-your-garden/)
-- [5 Garden Tips for Cucumbers ...](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
-- [5 Ideas for the Perfect Koi Garden That is Healthy...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
-- [5 Tips on Giving Your Garden More Love ...](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
-- [5 Tips on Caring for Your Garden during the Cold ....](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Ideas for the Perfect Koi Garden That is Healthy](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
+- [5 Garden Tips for Cucumbers](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
+- [5 Tips on Giving Your Garden More Love](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
+- [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
+- [5 Tips on Caring for Your Garden during the Cold](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 

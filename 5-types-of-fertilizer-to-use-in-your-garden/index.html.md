@@ -1,12 +1,12 @@
 ---
-title: "5 Types of Fertilizer to Use in Your Garden ..."
-description: "Manure; Grass Clippings; Blood Meal; Wood Ash; Fish Emulsion"
+title: "5 Types of Fertilizer to Use in Your Garden"
+description: "The dirt in my yard is lacking in a lot of ways. I had to ship in dirt to even be able to have a garden."
 url: "https://gardening.allwomenstalk.com/5-types-of-fertilizer-to-use-in-your-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Types of Fertilizer to Use in Your Garden ...
+# 5 Types of Fertilizer to Use in Your Garden
 
 The dirt in my yard is lacking in a lot of ways. I had to ship in dirt to even be able to have a garden. Unfortunately, soil doesn’t come filled with a lifetime supply of fertilizer to make my plants grow successfully. I have to rely on outside sources of fertilizer. I’ve listed 5 types of fertilizer to use in your garden, so that you know about a variety.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Socially Responsible Agricultural Project](https://www.flickr
 
 ## Related Posts
 
-- [paris eyeshadow mega timeless spark](https://gardening.allwomenstalk.com/5-tips-on-growing-a-kid-friendly-garden/)
+- [5 Ideas for the Perfect Koi Garden That is Healthy](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
+- [5 Garden Tips for Cucumbers](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
+- [5 Tips on Giving Your Garden More Love](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
 - [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
-- [5 Tips on Giving Your Garden More Love ...](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
-- [5 Garden Tips for Cucumbers ...](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
+- [5 Tips on Caring for Your Garden during the Cold](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
+- [backyard gardening tips](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
 - [how to decorate the garden](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
-- [5 Tips on Caring for Your Garden during the Cold ....](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
+- [paris eyeshadow mega timeless spark](https://gardening.allwomenstalk.com/5-tips-on-growing-a-kid-friendly-garden/)
 - [orange mallow](https://gardening.allwomenstalk.com/5-tips-on-growing-rose-mallow/)
 - [how to entice your husband](https://gardening.allwomenstalk.com/5-tips-on-getting-your-husband-to-garden-with-you/)
-- [5 Ideas for the Perfect Koi Garden That is Healthy...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
-- [backyard gardening tips](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
-- [5 Tips on Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
-- [5 Easy Ways to Improve Your Garden ...](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
+- [5 Tips on Starting a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
+- [5 Easy Ways to Improve Your Garden](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
 
 ## Site Information
 

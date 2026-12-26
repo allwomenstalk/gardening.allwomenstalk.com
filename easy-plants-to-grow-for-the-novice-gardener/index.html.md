@@ -1,12 +1,12 @@
 ---
-title: "9 Easy Plants to Grow for the Novice Gardener ..."
-description: "Spider Plant; Geraniums; Busy Lizzies; Sunflowers; Marigolds"
+title: "9 Easy Plants to Grow for the Novice Gardener"
+description: "Choosing easy plants to grow is a good place to start if you´re new to gardening."
 url: "https://gardening.allwomenstalk.com/easy-plants-to-grow-for-the-novice-gardener/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Easy Plants to Grow for the Novice Gardener ...
+# 9 Easy Plants to Grow for the Novice Gardener
 
 Choosing easy plants to grow is a good place to start if you´re new to gardening. Trying to cultivate plants that are fussier about conditions is best left to those with experience. Instead, pick some easy plants to grow, and you´ll be thrilled at the results. So here are some plants for novice gardeners to try growing …
 
@@ -48,22 +48,20 @@ If you like plants without flowers, then the rubber plant is a good choice- espe
 
 There are lots of easy plants to grow that will make your home and garden look stunning! Don´t be put off by your lack of experience, as everyone has to start somewhere. Try growing these easy plants, and you´ll soon gain more experience and confidence. If you´re into gardening, can you suggest any fuss-free plants for novice gardeners?
 
-Top Image Source: _secretgardenkent.co.uk_
-
 ## Related Posts
 
-- [how to look after phalaenopsis orchids](https://gardening.allwomenstalk.com/tips-for-caring-for-phalaenopsis-orchids/)
-- [edible flowers for champagne](https://cooking.allwomenstalk.com/edible-flowers/)
 - [popular potted plants](https://gardening.allwomenstalk.com/best-potted-plants-to-consider-having-in-your-home/)
-- [summer gardening tips](https://gardening.allwomenstalk.com/must-know-gardening-tips-for-the-summer/)
-- [succulent woman meaning](https://gardening.allwomenstalk.com/adorable-succulents-to-get-your-hands-on/)
-- [replanting daisies](https://gardening.allwomenstalk.com/wonderful-tips-for-growing-gerbera-daisies/)
-- [pretty perennials](https://gardening.allwomenstalk.com/pretty-perennials-to-plant-right-now/)
-- [alison pest control](https://gardening.allwomenstalk.com/natural-pest-control-methods-for-your-garden/)
+- [edible flowers for champagne](https://cooking.allwomenstalk.com/edible-flowers/)
+- [how to look after phalaenopsis orchids](https://gardening.allwomenstalk.com/tips-for-caring-for-phalaenopsis-orchids/)
 - [plants to grow at home balcony](https://gardening.allwomenstalk.com/plants-for-a-very-sunny-balcony/)
 - [yard bushes](https://gardening.allwomenstalk.com/beautiful-flower-bushes-to-get-for-your-yard/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Cool Plants You Have to Have ...](https://gardening.allwomenstalk.com/5-cool-plants-you-have-to-have/)
+- [pretty perennials](https://gardening.allwomenstalk.com/pretty-perennials-to-plant-right-now/)
+- [succulent woman meaning](https://gardening.allwomenstalk.com/adorable-succulents-to-get-your-hands-on/)
+- [replanting daisies](https://gardening.allwomenstalk.com/wonderful-tips-for-growing-gerbera-daisies/)
+- [summer gardening tips](https://gardening.allwomenstalk.com/must-know-gardening-tips-for-the-summer/)
+- [alison pest control](https://gardening.allwomenstalk.com/natural-pest-control-methods-for-your-garden/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Cool Plants You Have to Have](https://gardening.allwomenstalk.com/5-cool-plants-you-have-to-have/)
 
 ## Site Information
 

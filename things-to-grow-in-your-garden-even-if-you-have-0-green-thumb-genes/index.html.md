@@ -1,12 +1,12 @@
 ---
-title: "24 Things to Grow in Your Garden Even if You Have 0 Green Thumb Genes ..."
-description: "Hosta; Aquilegias; Cosmos; Lantana; Hens and Chicks"
+title: "24 Things to Grow in Your Garden Even if You Have 0 Green Thumb Genes"
+description: "So you want a lovely yard, but have more of a black thumb than a green one? Not to worry!"
 url: "https://gardening.allwomenstalk.com/things-to-grow-in-your-garden-even-if-you-have-0-green-thumb-genes/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 24 Things to Grow in Your Garden Even if You Have 0 Green Thumb Genes ...
+# 24 Things to Grow in Your Garden Even if You Have 0 Green Thumb Genes
 
 So you want a lovely yard, but have more of a black thumb than a green one? Not to worry! There are lots of forgiving plants that you can plant in your yard that are hardy and super easy to take care of. Filling your yard with some of these plants means a gorgeous look all summer long, even if you tend to kill plants rather than make them thrive. Things are about to change right now!
 
@@ -181,17 +181,17 @@ Are you excited to get out there in the dirt? Which of these plants is your favo
 ## Related Posts
 
 - [loreal stylo smoky shadow garde](https://gardening.allwomenstalk.com/foods-that-regrow-just-like-magic/)
-- [Wonderful Reasons to Garden 🥀 if You Want to Impr...](https://gardening.allwomenstalk.com/treat-your-mind-body-and-soul-with-some-gardening/)
-- [Don't Wait until Next Season to Plant These Garden...](https://gardening.allwomenstalk.com/dont-wait-until-next-season-to-plant-these-garden-seeds/)
-- [Perfect Houseplants for Girls Who Lack a Green Thu...](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
-- [Plants That'll Bring Pollinators to Your Garden .....](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
-- [Flower Garden Inspos to a Turn Your Yard into a Be...](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
+- [Wonderful Reasons to Garden 🥀 if You Want to Improve ⭐️ Your Mind, Body, and Soul](https://gardening.allwomenstalk.com/treat-your-mind-body-and-soul-with-some-gardening/)
 - [guardiola flower](https://gardening.allwomenstalk.com/bulbs-you-can-plant-now-for-blooms-next-spring/)
+- [21 Herbs You Should Start ⏳Growing on Your Windowsill](https://gardening.allwomenstalk.com/herbs-you-should-start-growing-on-your-windowsill/)
+- [How to Prepare Your Garden before Spring Arrives](https://gardening.allwomenstalk.com/how-to-prepare-your-garden-before-spring-arrives/)
+- [Don't Wait until Next Season to Plant These Garden Seeds](https://gardening.allwomenstalk.com/dont-wait-until-next-season-to-plant-these-garden-seeds/)
+- [Perfect Houseplants for Girls Who Lack a Green Thumb](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
+- [Flower Garden Inspos to a Turn Your Yard into a Beautiful and Peaceful Oasis](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
 - [portable herb garden](https://gardening.allwomenstalk.com/what-do-you-need-to-grow-your-own-herb-garden/)
-- [21 Herbs You Should Start ⏳Growing on Your Windows...](https://gardening.allwomenstalk.com/herbs-you-should-start-growing-on-your-windowsill/)
-- [How to Prepare Your Garden before Spring Arrives ....](https://gardening.allwomenstalk.com/how-to-prepare-your-garden-before-spring-arrives/)
-- [5 Things You Need to Start Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
-- [5 Reasons to Start a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
+- [Plants That'll Bring Pollinators to Your Garden](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
+- [5 Things You Need to Start Your Garden](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
+- [5 Reasons to Start a Garden](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
 
 ## Site Information
 

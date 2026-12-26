@@ -1,12 +1,12 @@
 ---
-title: "5 Great Ground Covers for Your Spring Garden ..."
-description: "Irish Moss; Snow on the Mountain; Golden Sedum; Creeping Phlox; Periwinkle"
+title: "5 Great Ground Covers for Your Spring Garden"
+description: "Do you have spaces in your yard where the mud tends to run off in thick rivers whenever it rains?"
 url: "https://gardening.allwomenstalk.com/5-great-ground-covers-for-your-spring-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Great Ground Covers for Your Spring Garden ...
+# 5 Great Ground Covers for Your Spring Garden
 
 Do you have spaces in your yard where the mud tends to run off in thick rivers whenever it rains? Are there bald spots around the yard that you can’t seem to cover? If you answered ‘yes’ to either of these questions, then you might find something in the list below. I’ve provided descriptions of 5 great ground covers for your spring garden.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [dixie dave(I will be back soon)](https://www.flickr.com/photo
 
 ## Related Posts
 
-- [5 Tips for Getting Your Lawn Ready for Spring ...](https://gardening.allwomenstalk.com/5-tips-for-getting-your-lawn-ready-for-spring/)
+- [5 Tips on Growing Lovely Melons](https://gardening.allwomenstalk.com/5-tips-on-growing-lovely-melons/)
+- [7 Things Not to Leave out of Your Vegetable Garden](https://gardening.allwomenstalk.com/7-things-not-to-leave-out-of-your-vegetable-garden/)
 - [how to stake morning glories](https://gardening.allwomenstalk.com/7-tips-on-growing-morning-glories/)
-- [willow tree root](https://gardening.allwomenstalk.com/5-tips-on-growing-pussy-willow/)
+- [5 Tips for Getting Your Lawn Ready for Spring](https://gardening.allwomenstalk.com/5-tips-for-getting-your-lawn-ready-for-spring/)
 - [gardening in wisconsin](https://gardening.allwomenstalk.com/tips-on-gardening-in-wisconsin/)
-- [Top 8 Mulching Mistakes to Avoid ...](https://gardening.allwomenstalk.com/top-8-mulching-mistakes-to-avoid/)
-- [5 Tips on Growing Petunias ...](https://gardening.allwomenstalk.com/5-tips-on-growing-petunias/)
-- [7 Things Not to Leave out of Your Vegetable Garden...](https://gardening.allwomenstalk.com/7-things-not-to-leave-out-of-your-vegetable-garden/)
-- [5 Tips on Growing Lovely Melons ...](https://gardening.allwomenstalk.com/5-tips-on-growing-lovely-melons/)
-- [5 Tips on Making Money with Your Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-money-with-your-garden/)
+- [5 Tips on Growing Petunias](https://gardening.allwomenstalk.com/5-tips-on-growing-petunias/)
+- [5 Tips on Making Money with Your Garden](https://gardening.allwomenstalk.com/5-tips-on-making-money-with-your-garden/)
+- [Top 8 Mulching Mistakes to Avoid](https://gardening.allwomenstalk.com/top-8-mulching-mistakes-to-avoid/)
+- [willow tree root](https://gardening.allwomenstalk.com/5-tips-on-growing-pussy-willow/)
 - [healthy tulip bulbs](https://gardening.allwomenstalk.com/tips-on-growing-tulips/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Bushes to Have in Your Yard ...](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Bushes to Have in Your Yard](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Early Spring Plants to Love ..."
-description: "Crocus; Winter Aconite; Witch Hazel; Snowdrop; Daffodil"
+title: "8 Early Spring Plants to Love"
+description: "One of my favorite things about spring is the start of all the things blooming of my garden. I can't get enough!"
 url: "https://gardening.allwomenstalk.com/8-early-spring-plants-to-love/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Early Spring Plants to Love ...
+# 8 Early Spring Plants to Love
 
 One of my favorite things about spring is the start of all the things blooming of my garden. I can't get enough! It starts of slowly, with just a few pops of color through the white snow, and soon my entire garden is a riot of color, in every hue of the rainbow, from the purple crocuses to the yellow daffodils and everything in between. If you're like me, then you'll want to keep reading. Here are 8 early spring plants you'll love, too... and you'll be seeing them soon!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Four Seasons Garden](https://www.flickr.com/photos/fourseason
 
 ## Related Posts
 
-- [5 Tips on Growing Any Vine ...](https://gardening.allwomenstalk.com/5-tips-on-growing-any-vine/)
-- [5 ways to prepare your garden for winter](https://gardening.allwomenstalk.com/5-tips-on-how-to-prepare-your-garden-for-winter/)
-- [7 Ways to Make Cute Flowers Last Longer ...](https://gardening.allwomenstalk.com/7-ways-to-make-cute-flowers-last-longer/)
-- [5 Tips on Growing Squash ...](https://gardening.allwomenstalk.com/5-tips-on-growing-squash/)
-- [5 Cool Gardening Ideas ...](https://gardening.allwomenstalk.com/5-cool-gardening-ideas/)
-- [5 Cool Plants You Have to Have ...](https://gardening.allwomenstalk.com/5-cool-plants-you-have-to-have/)
-- [5 Garden Tips for Summer ...](https://gardening.allwomenstalk.com/5-garden-tips-for-summer/)
+- [5 Tips on Growing Any Vine](https://gardening.allwomenstalk.com/5-tips-on-growing-any-vine/)
+- [5 Cool Gardening Ideas](https://gardening.allwomenstalk.com/5-cool-gardening-ideas/)
+- [7 Ways to Make Cute Flowers Last Longer](https://gardening.allwomenstalk.com/7-ways-to-make-cute-flowers-last-longer/)
 - [name 5 things in the garden](https://gardening.allwomenstalk.com/5-dangerous-things-to-avoid-in-a-garden/)
-- [5 Tips on Growing Wild Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-wild-flowers/)
-- [5 Garden Tips on Squash ...](https://gardening.allwomenstalk.com/5-garden-tips-on-squash/)
-- [Best Plants for Patio Gardening ...](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Garden Tips on Squash](https://gardening.allwomenstalk.com/5-garden-tips-on-squash/)
+- [5 Garden Tips for Summer](https://gardening.allwomenstalk.com/5-garden-tips-for-summer/)
+- [5 Tips on Growing Wild Flowers](https://gardening.allwomenstalk.com/5-tips-on-growing-wild-flowers/)
+- [5 Cool Plants You Have to Have](https://gardening.allwomenstalk.com/5-cool-plants-you-have-to-have/)
+- [5 ways to prepare your garden for winter](https://gardening.allwomenstalk.com/5-tips-on-how-to-prepare-your-garden-for-winter/)
+- [5 Tips on Growing Squash](https://gardening.allwomenstalk.com/5-tips-on-growing-squash/)
+- [Best Plants for Patio Gardening](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
 
 ## Site Information
 

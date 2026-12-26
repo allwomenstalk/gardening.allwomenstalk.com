@@ -1,12 +1,12 @@
 ---
-title: "21 Herbs You Should Start Growing on Your Windowsill ..."
-description: "Basil; Chives; Thyme; Sage; Dill"
+title: "21 Herbs You Should Start Growing on Your Windowsill"
+description: "Herbs are pretty easy to grow and they are easy to care for on your windowsill. You can nurture them all year long."
 url: "https://gardening.allwomenstalk.com/herbs-you-should-start-growing-on-your-windowsill/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-02-24"
 ---
 
-# 21 Herbs You Should Start Growing on Your Windowsill ...
+# 21 Herbs You Should Start Growing on Your Windowsill
 
 Herbs are pretty easy to grow and they are easy to care for on your windowsill. You can nurture them all year long. Using herbs in your cooking adds lots of flavor with very little in the way of fat and calories. In addition, many herbs have health benefits, making them a great choice for your recipes. Try growing these herbs and get ready for some delicious meals.
 
@@ -140,18 +140,18 @@ Which of these herbs do you like to cook with? Are you planning to start an herb
 
 ## Related Posts
 
-- [Perfect Houseplants for Girls Who Lack a Green Thu...](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
-- [gardening in small spaces](https://gardening.allwomenstalk.com/tips-for-gardening-in-small-spaces/)
-- [Undemanding Houseplants for Busy Girls ⏰ Who Still...](https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/)
-- [How to Prepare Your Garden before Spring Arrives ....](https://gardening.allwomenstalk.com/how-to-prepare-your-garden-before-spring-arrives/)
+- [How to Prepare Your Garden before Spring Arrives](https://gardening.allwomenstalk.com/how-to-prepare-your-garden-before-spring-arrives/)
+- [Don't Wait until Next Season to Plant These Garden Seeds](https://gardening.allwomenstalk.com/dont-wait-until-next-season-to-plant-these-garden-seeds/)
+- [Perfect Houseplants for Girls Who Lack a Green Thumb](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
+- [Flower Garden Inspos to a Turn Your Yard into a Beautiful and Peaceful Oasis](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
 - [portable herb garden](https://gardening.allwomenstalk.com/what-do-you-need-to-grow-your-own-herb-garden/)
-- [Plants That'll Bring Pollinators to Your Garden .....](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
-- [landscape projects](https://gardening.allwomenstalk.com/urban-garden-landscape-projects/)
-- [Don't Wait until Next Season to Plant These Garden...](https://gardening.allwomenstalk.com/dont-wait-until-next-season-to-plant-these-garden-seeds/)
+- [Plants That'll Bring Pollinators to Your Garden](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
+- [Undemanding Houseplants for Busy Girls ⏰ Who Still Want Foliage](https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/)
+- [gardening in small spaces](https://gardening.allwomenstalk.com/tips-for-gardening-in-small-spaces/)
 - [popular spring blooms](https://gardening.allwomenstalk.com/popular-spring-flowers/)
-- [Flower Garden Inspos to a Turn Your Yard into a Be...](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
-- [5 Plants to Have Indoors ...](https://gardening.allwomenstalk.com/5-plants-to-have-indoors/)
+- [landscape projects](https://gardening.allwomenstalk.com/urban-garden-landscape-projects/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Plants to Have Indoors](https://gardening.allwomenstalk.com/5-plants-to-have-indoors/)
 
 ## Site Information
 

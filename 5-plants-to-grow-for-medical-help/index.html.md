@@ -1,12 +1,12 @@
 ---
-title: "5 Plants to Grow for Medical Help ..."
-description: "Lemon Balm; Dandelion; Bee Balm; Yarrow; Feverfew"
+title: "5 Plants to Grow for Medical Help"
+description: "The 5 plants to grow for medical help that I listed below are ones that I always have in my own garden."
 url: "https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Plants to Grow for Medical Help ...
+# 5 Plants to Grow for Medical Help
 
 The 5 plants to grow for medical help that I listed below are ones that I always have in my own garden. Many of them I learned the value of from my mom and grandmother. I hope you find something beneficial in at least one of these plants that you can use.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [christmasnotebook](https://www.flickr.com/photos/christmasnot
 
 ## Related Posts
 
+- [5 Tips on Making a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
+- [5 Gardening Ideas](https://gardening.allwomenstalk.com/5-gardening-ideas/)
+- [5 Cool Fall Plants](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
+- [5 Tips on Growing Herbs](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
+- [5 Amazing Ideas for a Backyard Garden](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
 - [lettuce planting tips](https://gardening.allwomenstalk.com/5-tips-on-growing-lettuce/)
-- [5 Tips on Growing Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
 - [growing orange trees](https://gardening.allwomenstalk.com/5-tips-on-growing-orange-trees/)
-- [5 Gardening Ideas ...](https://gardening.allwomenstalk.com/5-gardening-ideas/)
-- [5 Cool Fall Plants ...](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
-- [5 Tips on Making a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
-- [5 Amazing Ideas for a Backyard Garden ...](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
-- [5 Reasons Gardening Changes My Mood ...](https://gardening.allwomenstalk.com/5-reasons-gardening-changes-my-mood/)
+- [5 Reasons Gardening Changes My Mood](https://gardening.allwomenstalk.com/5-reasons-gardening-changes-my-mood/)
 - [shrubs care](https://gardening.allwomenstalk.com/5-tips-on-caring-for-shrubs/)
-- [5 Trees for Small Spaces ...](https://gardening.allwomenstalk.com/5-trees-for-small-spaces/)
-- [5 Tricks to Keeping Your Garden Healthy ...](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Trees for Small Spaces](https://gardening.allwomenstalk.com/5-trees-for-small-spaces/)
+- [5 Tricks to Keeping Your Garden Healthy](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Good Fragrant Plants ..."
-description: "Calla Lilies; Mixed Monarda; Orange Glory Butterfly Plant; Hall’s Honeysuckle; Walk-on-Me"
+title: "5 Good Fragrant Plants"
+description: "I like walking outdoors and catching a whiff of an assortment of fragrances given off by my lovely flower garden."
 url: "https://gardening.allwomenstalk.com/5-good-fragrant-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 5 Good Fragrant Plants ...
+# 5 Good Fragrant Plants
 
 I like walking outdoors and catching a whiff of an assortment of fragrances given off by my lovely flower garden. I thought I’d offer you a selection of flowers that would set your olfactory system in motion. Here are 5 good fragrant plants that will make an excellent addition to your garden this year.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [kator29](https://www.flickr.com/photos/kator/2643156440/)
 
 ## Related Posts
 
-- [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
-- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
-- [5 Tips on Growing Snapdragons ...](https://gardening.allwomenstalk.com/tips-on-growing-snapdragons/)
-- [hardy hedges](https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/)
-- [5 Trees Perfect for Container Gardens ...](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
-- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
-- [5 Reminders on Preparing the Garden for Spring ...](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
-- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
 - [what are the easiest wildflowers to grow](https://gardening.allwomenstalk.com/wildflowers-that-are-easy-to-grow/)
+- [5 Tips on Growing Snapdragons](https://gardening.allwomenstalk.com/tips-on-growing-snapdragons/)
+- [hardy hedges](https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/)
+- [5 Trees Perfect for Container Gardens](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
+- [5 Reminders on Preparing the Garden for Spring](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
+- [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
+- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
 - [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
-- [5 Relaxing Scents for Meditation ...](https://twilight.allwomenstalk.com/5-relaxing-scents-for-meditation/)
-- [5 Flowers That Will Make Your House Smell Good ...](https://gardening.allwomenstalk.com/5-flowers-that-will-make-your-house-smell-good/)
+- [5 Cool Ideas for the Garden](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
+- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
+- [5 Relaxing Scents for Meditation](https://twilight.allwomenstalk.com/5-relaxing-scents-for-meditation/)
+- [5 Flowers That Will Make Your House Smell Good](https://gardening.allwomenstalk.com/5-flowers-that-will-make-your-house-smell-good/)
 
 ## Site Information
 

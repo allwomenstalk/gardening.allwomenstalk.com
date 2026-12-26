@@ -1,12 +1,12 @@
 ---
-title: "5 Great Accent Plants for a Flowerbed ..."
-description: "Cherry Lemonade Coreopsis; Non-fade Powder Blue Festuca; Bonfire Euphorbia; Caladium; Lavender Rosea"
+title: "5 Great Accent Plants for a Flowerbed"
+description: "Sometimes you need just a little something to spruce up a plain old flowerbed."
 url: "https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Great Accent Plants for a Flowerbed ...
+# 5 Great Accent Plants for a Flowerbed
 
 Sometimes you need just a little something to spruce up a plain old flowerbed. Here is a list of 5 great accent plants for a flowerbed that might help add a bit of character to it. You don’t always need a flower that is bright and flashy. You might like a plant with great foliage and no flowers at all, such as a simple clump of ornamental grass. Check out the following list and see what you think.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [NatalieMaynor](https://www.flickr.com/photos/nataliemaynor/46
 
 ## Related Posts
 
-- [caring for bleeding hearts](https://gardening.allwomenstalk.com/5-tips-on-caring-for-bleeding-hearts/)
 - [best fungicide for yucca plant](https://gardening.allwomenstalk.com/tips-on-raising-a-yucca-plant/)
-- [5 Plants with Unique Flowers …](https://gardening.allwomenstalk.com/plants-with-unique-flowers/)
-- [5 Tips on Planting Bulbs …](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
-- [5 Tips on Growing Beautiful Daffodils …](https://gardening.allwomenstalk.com/tips-on-growing-beautiful-daffodils/)
-- [5 Common Plant Diseases in Your Garden ...](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
-- [10 Must Have Herbs in the House ...](https://gardening.allwomenstalk.com/10-must-have-herbs-in-the-house/)
-- [5 Great Plants for Creating Borders with …](https://gardening.allwomenstalk.com/great-plants-for-creating-borders-with/)
+- [5 Common Plant Diseases in Your Garden](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
 - [variety of coleus](https://gardening.allwomenstalk.com/types-of-coleus-for-accents-in-a-garden/)
 - [aesthetic home garden](https://gardening.allwomenstalk.com/5-tips-for-a-better-home-garden/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [10 Must Have Herbs in the House](https://gardening.allwomenstalk.com/10-must-have-herbs-in-the-house/)
+- [caring for bleeding hearts](https://gardening.allwomenstalk.com/5-tips-on-caring-for-bleeding-hearts/)
+- [5 Tips on Planting Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
+- [5 Tips on Growing Beautiful Daffodils](https://gardening.allwomenstalk.com/tips-on-growing-beautiful-daffodils/)
+- [5 Great Plants for Creating Borders with](https://gardening.allwomenstalk.com/great-plants-for-creating-borders-with/)
+- [5 Plants with Unique Flowers](https://gardening.allwomenstalk.com/plants-with-unique-flowers/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
 
 ## Site Information
 

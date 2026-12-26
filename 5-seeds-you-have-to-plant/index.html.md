@@ -1,12 +1,12 @@
 ---
-title: "5 Seeds You Have to Plant ..."
-description: "Blanket Flower Arizona; Blushing Susie Vine; English Daisy; Pumpkin on a Stick; Yellow-eyed Grass"
+title: "5 Seeds You Have to Plant"
+description: "I’m always perusing the seed catalogs in hopes that my mind will be taken off of the cold weather at hand."
 url: "https://gardening.allwomenstalk.com/5-seeds-you-have-to-plant/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Seeds You Have to Plant ...
+# 5 Seeds You Have to Plant
 
 I’m always perusing the seed catalogs in hopes that my mind will be taken off of the cold weather at hand. Thankfully the days are getting longer and warmer and I have a great selection of seeds that I’ve chosen for my garden this year. Here are 5 seeds you have to plant, if you get the chance. I came across them in my seed catalog and wrote them on my list right away!
 
@@ -37,17 +37,17 @@ Top Photo Credit: [flipdingo](https://www.flickr.com/photos/flipdingo/2356242393
 ## Related Posts
 
 - [beautiful sunflowers](https://gardening.allwomenstalk.com/5-tips-on-growing-beautiful-sunflowers/)
-- [keep dog out of garden](https://gardening.allwomenstalk.com/techniques-for-keeping-your-dog-out-of-the-garden/)
-- [7 Spring Plants to Grow in Your Garden ...](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
-- [love sarra art couple](https://gardening.allwomenstalk.com/cool-annuals/)
-- [5 Fast Growing Plants …](https://gardening.allwomenstalk.com/fast-growing-plants/)
-- [5 Tips on Planting Summer Flowering Bulbs ...](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
-- [5 Myths about Gardening ...](https://gardening.allwomenstalk.com/myths-about-gardening/)
-- [what is the lowest temperature a bird of paradise ...](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
-- [how to create zen garden](https://gardening.allwomenstalk.com/steps-to-create-a-zen-garden/)
+- [7 Spring Plants to Grow in Your Garden](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
 - [unwanted plants names](https://gardening.allwomenstalk.com/ways-to-get-rid-of-unwanted-plants/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [keep dog out of garden](https://gardening.allwomenstalk.com/techniques-for-keeping-your-dog-out-of-the-garden/)
+- [love sarra art couple](https://gardening.allwomenstalk.com/cool-annuals/)
+- [5 Myths about Gardening](https://gardening.allwomenstalk.com/myths-about-gardening/)
+- [what is the lowest temperature a bird of paradise tolerate](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
+- [5 Fast Growing Plants](https://gardening.allwomenstalk.com/fast-growing-plants/)
+- [5 Tips on Planting Summer Flowering Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
+- [how to create zen garden](https://gardening.allwomenstalk.com/steps-to-create-a-zen-garden/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
 
 ## Site Information
 

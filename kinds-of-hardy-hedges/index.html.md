@@ -1,12 +1,12 @@
 ---
-title: "5 Kinds of Hardy Hedges ..."
-description: "Purple Leaf Plum Hedge; Orderly Privet Hedge; Native Rosa Rugosa; Fast-Growing Pink Honeysuckle; Leyland Cypress"
+title: "5 Kinds of Hardy Hedges"
+description: "Some hedges are just trees that have been cut and trimmed into a hedge shape. There are also varieties that only grow around 4 feet in height."
 url: "https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 5 Kinds of Hardy Hedges ...
+# 5 Kinds of Hardy Hedges
 
 Some hedges are just trees that have been cut and trimmed into a hedge shape. There are also varieties that only grow around 4 feet in height. I don’t really care whether the hedge derives from a tree that has the potential to grow to 60 feet or if it will only reach 3 feet. I think an important characteristic of a hedge is hardiness. Here are 5 kinds of hardy hedges that should provide you with privacy, protection, land division, or however you wish to use it for many, many years.
 
@@ -36,18 +36,18 @@ Top Photo Credit: _Doggie Luver_
 
 ## Related Posts
 
-- [5 Reminders on Preparing the Garden for Spring ...](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
-- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
-- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
-- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
-- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
-- [5 Water-loving Plants ...](https://gardening.allwomenstalk.com/water-loving-plants/)
-- [5 Tips on Southern Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
-- [5 Trees Perfect for Container Gardens ...](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
-- [5 Cool Ideas for the Garden ...](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
+- [5 Trees Perfect for Container Gardens](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
+- [5 Reminders on Preparing the Garden for Spring](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
 - [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Fragile Plants to Be Careful with ...](https://gardening.allwomenstalk.com/5-fragile-plants-to-be-careful-with/)
+- [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
+- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
+- [5 Cool Ideas for the Garden](https://gardening.allwomenstalk.com/5-cool-ideas-for-the-garden-2/)
+- [flowering crabtree](https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/)
+- [5 Water-loving Plants](https://gardening.allwomenstalk.com/water-loving-plants/)
+- [5 Tips on Southern Gardening](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
+- [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Fragile Plants to Be Careful with](https://gardening.allwomenstalk.com/5-fragile-plants-to-be-careful-with/)
 
 ## Site Information
 

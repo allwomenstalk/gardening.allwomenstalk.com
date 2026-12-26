@@ -1,12 +1,12 @@
 ---
-title: "5 Growing Tips for a Flowering Crab Tree ..."
-description: "It Needs between 8 to 12 Hours of Sunlight; Plant New Trees in a Hole 4 Times the Size of the Root Ball"
+title: "5 Growing Tips for a Flowering Crab Tree"
+description: "The following 5 growing tips for a flowering crab tree should come in handy if you’ve recently purchased one of these lovely trees."
 url: "https://gardening.allwomenstalk.com/growing-tips-for-a-flowering-crab-tree/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Growing Tips for a Flowering Crab Tree ...
+# 5 Growing Tips for a Flowering Crab Tree
 
 The following 5 growing tips for a flowering crab tree should come in handy if you’ve recently purchased one of these lovely trees. The deep pink flowers might not give off a wonderful fragrance that is exceptionally strong, but they are gorgeous nonetheless.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [chippewabear](https://www.flickr.com/photos/chippewabear/3454
 
 ## Related Posts
 
-- [5 Water-loving Plants ...](https://gardening.allwomenstalk.com/water-loving-plants/)
-- [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
-- [5 Annuals to Add Color to Your Garden ...](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
-- [5 Tips on Southern Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
+- [5 Water-loving Plants](https://gardening.allwomenstalk.com/water-loving-plants/)
+- [5 Tips on Southern Gardening](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
 - [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
+- [5 Tips on Growing Ageratum](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
+- [5 Cool Woodland Plants](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
+- [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
+- [5 Plants That Need Shade](https://gardening.allwomenstalk.com/plants-that-need-shade/)
 - [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
-- [5 Tips on Growing Ageratum ...](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
-- [5 Must-have Items for Gardening ...](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
-- [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
-- [5 Plants That Need Shade …](https://gardening.allwomenstalk.com/plants-that-need-shade/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
-- [5 Tips on Growing Blueberries Bushes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
+- [5 Must-have Items for Gardening](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Annuals to Add Color to Your Garden](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [5 Tips on Growing Blueberries Bushes](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
 
 ## Site Information
 

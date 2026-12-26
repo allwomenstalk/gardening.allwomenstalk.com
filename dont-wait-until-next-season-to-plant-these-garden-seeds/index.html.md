@@ -1,12 +1,12 @@
 ---
-title: "Don't Wait until Next Season to Plant These Garden Seeds ..."
-description: "Flowers; Brussels Sprouts; Leafy Greens; Peas; Carrots"
+title: "Don't Wait until Next Season to Plant These Garden Seeds"
+description: "It might still be winter in many parts of the world, but it’s not too early to start your garden."
 url: "https://gardening.allwomenstalk.com/dont-wait-until-next-season-to-plant-these-garden-seeds/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Don't Wait until Next Season to Plant These Garden Seeds ...
+# Don't Wait until Next Season to Plant These Garden Seeds
 
 It might still be winter in many parts of the world, but it’s not too early to start your garden. In fact, there are some plants that won’t reach harvest time before the first frost if you don’t start them right now. You can find easy sectioned dividers at garden and home stores that allow you to start your plants, then transfer them to the ground outside when spring rolls around. Get these started today and you’ll have good eating coming your way in the fall.
 
@@ -56,18 +56,18 @@ What do you plan to cultivate this spring?
 
 ## Related Posts
 
-- [Plants That'll Bring Pollinators to Your Garden .....](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
+- [Perfect Houseplants for Girls Who Lack a Green Thumb](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
+- [Flower Garden Inspos to a Turn Your Yard into a Beautiful and Peaceful Oasis](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
 - [portable herb garden](https://gardening.allwomenstalk.com/what-do-you-need-to-grow-your-own-herb-garden/)
-- [Flower Garden Inspos to a Turn Your Yard into a Be...](https://gardening.allwomenstalk.com/the-flower-gardens-will-give-you-inspiration-for-your-own-home/)
-- [landscape projects](https://gardening.allwomenstalk.com/urban-garden-landscape-projects/)
-- [Undemanding Houseplants for Busy Girls ⏰ Who Still...](https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/)
-- [southern home d��cor](https://gardening.allwomenstalk.com/exotic-plants-to-freshen-up-your-decor/)
-- [Perfect Houseplants for Girls Who Lack a Green Thu...](https://gardening.allwomenstalk.com/choose-these-houseplants-if-you-have-a-black-thumb/)
+- [Plants That'll Bring Pollinators to Your Garden](https://gardening.allwomenstalk.com/plants-thatll-bring-pollinators-to-your-garden/)
+- [Undemanding Houseplants for Busy Girls ⏰ Who Still Want Foliage](https://gardening.allwomenstalk.com/undemanding-houseplants-for-busy-girls-who-still-want-foliage/)
 - [gardening in small spaces](https://gardening.allwomenstalk.com/tips-for-gardening-in-small-spaces/)
 - [popular spring blooms](https://gardening.allwomenstalk.com/popular-spring-flowers/)
+- [landscape projects](https://gardening.allwomenstalk.com/urban-garden-landscape-projects/)
+- [southern home d��cor](https://gardening.allwomenstalk.com/exotic-plants-to-freshen-up-your-decor/)
 - [gardening in the city](https://gardening.allwomenstalk.com/great-tips-for-gardening-in-the-city/)
-- [5 Things You Need to Start Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
-- [Going Green in Your Garden ...](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
+- [5 Things You Need to Start Your Garden](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
+- [Going Green in Your Garden](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Great Tips for Gardening in the City ..."
-description: "LOCATE the BEST LIGHT SOURCE; FIND a GOOD PLANTING MEDIUM; THINK SMALL; REUSE EMPTY CONTAINERS; UTILIZE WINDOW SPACE"
+title: "5 Great Tips for Gardening in the City"
+description: "It can be quite challenging to have a decent garden in the city."
 url: "https://gardening.allwomenstalk.com/great-tips-for-gardening-in-the-city/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Great Tips for Gardening in the City ...
+# 5 Great Tips for Gardening in the City
 
 It can be quite challenging to have a decent garden in the city. A lack of space is usually the first obstacle, but then there is the issue of finding dirt and the right plants to grow as well. I’m sharing some **tips for gardening in the city** and hopefully you will find them useful.
 
@@ -34,18 +34,18 @@ Please feel free to share any additional gardening tips other city dwellers migh
 
 ## Related Posts
 
-- [exotic expensive plants](https://allwomenstalk.com/plant-nurturing-exotic-plants/)
-- [5 Tips on Growing Cactus ...](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
 - [why grow your own vegetables](https://gardening.allwomenstalk.com/brilliant-reasons-to-grow-your-own-vegetables/)
-- [22 Tips for Creating Flawless Flower Arrangements ...](https://gardening.allwomenstalk.com/flower-arrangements-home/)
-- [5 Reasons to Grow Your Own Vegetables ...](https://gardening.allwomenstalk.com/5-reasons-to-grow-your-own-vegetables/)
-- [how to get rid of werewolf in garden](https://twilight.allwomenstalk.com/5-ways-to-keep-a-werewolf-out-of-your-garden/)
-- [plants with purple flowers](https://gardening.allwomenstalk.com/5-plants-with-purple-flowers/)
+- [exotic expensive plants](https://allwomenstalk.com/plant-nurturing-exotic-plants/)
+- [The Advantages of Growing Autoflowering Weed Seeds for Stealthy or Quick Harvests](https://allwomenstalk.com/advantages-growing-autoflowering-weed-seeds/)
+- [22 Tips for Creating Flawless Flower Arrangements at Home](https://gardening.allwomenstalk.com/flower-arrangements-home/)
 - [michele tremblay](https://wedding.allwomenstalk.com/guest-blogger-michele-tremblay-flower-expert/)
-- [The Advantages of Growing Autoflowering Weed Seeds...](https://allwomenstalk.com/advantages-growing-autoflowering-weed-seeds/)
+- [how to get rid of werewolf in garden](https://twilight.allwomenstalk.com/5-ways-to-keep-a-werewolf-out-of-your-garden/)
 - [flower planting tips](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
-- [Tips on Having a Garden in Small Places ...](https://gardening.allwomenstalk.com/tips-on-having-a-garden-in-small-places/)
+- [5 Reasons to Grow Your Own Vegetables](https://gardening.allwomenstalk.com/5-reasons-to-grow-your-own-vegetables/)
+- [plants with purple flowers](https://gardening.allwomenstalk.com/5-plants-with-purple-flowers/)
+- [5 Tips on Growing Cactus](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [Tips on Having a Garden in Small Places](https://gardening.allwomenstalk.com/tips-on-having-a-garden-in-small-places/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Interesting Plants for the Yard ..."
-description: "Hardy Fuchsia; Royal Purple Smoke Tree; Weeping Pussy Willow; Red Twig Dogwood Hedge; Harry Lauders Walking Stick"
+title: "5 Interesting Plants for the Yard"
+description: "I think adding some plants with character to a garden is an excellent way to spruce things up a bit."
 url: "https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 5 Interesting Plants for the Yard ...
+# 5 Interesting Plants for the Yard
 
 I think adding some plants with character to a garden is an excellent way to spruce things up a bit. The following 5 interesting plants for the yard might give you some new ideas for your gardening or landscaping needs. They each have their own striking characteristics, making them stand out in your mind whenever you see them for the first time.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [glossaria](https://www.flickr.com/photos/glossaria/5499952293
 
 ## Related Posts
 
-- [5 Tips on Starting Seeds inside ...](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
+- [5 Tips for Designing a Garden](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
+- [5 Tips on Starting Seeds inside](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
+- [5 Reasons to Buy Seeds from Heirloom Plants](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
+- [5 Excellent Plants for a Shade Garden](https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/)
+- [5 Tips on Making Raised Beds](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
 - [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
-- [5 Tips for Designing a Garden ...](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
-- [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
-- [5 Reasons to Buy Seeds from Heirloom Plants ...](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
-- [5 Excellent Plants for a Shade Garden ...](https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/)
 - [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
-- [5 Reasons to Add Light to Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
-- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
-- [5 April Gardening Tips ...](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [7 Tricks on Gardening](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
+- [5 April Gardening Tips](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
+- [5 Reasons to Add Light to Your Garden](https://gardening.allwomenstalk.com/5-reasons-to-add-light-to-your-garden/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

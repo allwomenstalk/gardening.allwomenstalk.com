@@ -1,12 +1,12 @@
 ---
-title: "5 Fast Growing Trees ..."
-description: "Siberian Elms; Hybrid Poplar; Canadian Hemlock; Thuja ‘Green Giant’; Weeping Willow"
+title: "5 Fast Growing Trees"
+description: "If you’re looking for some trees to plant along the property line that will provide a windbreak or give you a bit of privacy, then you probably would…"
 url: "https://gardening.allwomenstalk.com/fast-growing-trees/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Fast Growing Trees ...
+# 5 Fast Growing Trees
 
 If you’re looking for some trees to plant along the property line that will provide a windbreak or give you a bit of privacy, then you probably would like something that grows quickly. Here are 5 fast growing trees that are excellent choices for places in your yard where you want some coverage as soon as possible. Some of the following trees can be trimmed and kept short to resemble hedges, if you’d rather have those along your property line instead.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [A river runs through](https://www.flickr.com/photos/salinaspo
 
 ## Related Posts
 
-- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
-- [5 of My Favorite Plants ...](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
+- [5 Tips on Caring for an Indoor Tree](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
+- [5 Ways Gardening Relieves Stress](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
+- [5 of My Favorite Plants](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
 - [best pitch fork for mulch](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
-- [5 Ways Gardening Relieves Stress ...](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
+- [5 Tips on Organic Gardening](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
+- [5 Gorgeous Annual Plants](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
 - [how to fertilize carrots](https://gardening.allwomenstalk.com/tips-on-growing-carrots/)
-- [5 Tips on Organic Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
-- [5 Tips on Raising Scented Geraniums ...](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
-- [5 Gorgeous Annual Plants …](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
-- [The 5 Best Plants for Cool Climates …](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
-- [5 Tips on Caring for an Indoor Tree ...](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
-- [5 Bushes to Have in Your Yard ...](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
+- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
+- [The 5 Best Plants for Cool Climates](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
+- [5 Tips on Raising Scented Geraniums](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [5 Bushes to Have in Your Yard](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
 
 ## Site Information
 

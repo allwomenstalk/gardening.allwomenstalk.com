@@ -1,12 +1,12 @@
 ---
-title: "5 Plants to Grow in Pots ..."
-description: "Eggplant; Luffas; Lime Tree; Hot Peppers; Sweet Potatoes"
+title: "5 Plants to Grow in Pots"
+description: "Many years ago, I didn’t live in an area where I could plant a garden, due to city rules."
 url: "https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Plants to Grow in Pots ...
+# 5 Plants to Grow in Pots
 
 Many years ago, I didn’t live in an area where I could plant a garden, due to city rules. Of course, there are always ways around those kinds of rules and you don’t have to break the law to do so! Experiments with growing plants in containers have been performed with much success. Tomatoes are a common plant used, so I will give you a different set of 5 plants to grow in pots.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [cawarfel](https://www.flickr.com/photos/cawarfel/5066522498/)
 
 ## Related Posts
 
-- [5 Tips on Growing Garlic ...](https://gardening.allwomenstalk.com/5-tips-on-growing-garlic/)
+- [lawn care tips](https://gardening.allwomenstalk.com/8-essential-lawn-care-tips/)
+- [5 Tips on Growing Garlic](https://gardening.allwomenstalk.com/5-tips-on-growing-garlic/)
 - [gardening laws](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
-- [7 Gardening Blogs You Must Read ...](https://gardening.allwomenstalk.com/7-gardening-blogs-you-must-read/)
+- [What about Hydroponics?](https://gardening.allwomenstalk.com/what-about-hydroponics/)
 - [cherry tree care and maintenance](https://gardening.allwomenstalk.com/5-tips-on-caring-for-cherry-trees/)
 - [creatures in the garden](https://gardening.allwomenstalk.com/5-animals-you-may-find-in-your-garden/)
-- [lawn care tips](https://gardening.allwomenstalk.com/8-essential-lawn-care-tips/)
-- [7 Ways to Get Ready for Garden Time ...](https://gardening.allwomenstalk.com/7-ways-to-get-ready-for-garden-time/)
-- [5 Tips on Growing Corn ...](https://gardening.allwomenstalk.com/5-tips-on-growing-corn/)
-- [What about Hydroponics? ...](https://gardening.allwomenstalk.com/what-about-hydroponics/)
-- [5 Tips on Relaxing in the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-relaxing-in-the-garden/)
-- [5 Fantastic Potted Plant Wedding Ideas ...](https://wedding.allwomenstalk.com/5-fantastic-potted-plant-wedding-ideas/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Tips on Growing Corn](https://gardening.allwomenstalk.com/5-tips-on-growing-corn/)
+- [5 Tips on Relaxing in the Garden](https://gardening.allwomenstalk.com/5-tips-on-relaxing-in-the-garden/)
+- [7 Gardening Blogs You Must Read](https://gardening.allwomenstalk.com/7-gardening-blogs-you-must-read/)
+- [7 Ways to Get Ready for Garden Time](https://gardening.allwomenstalk.com/7-ways-to-get-ready-for-garden-time/)
+- [5 Fantastic Potted Plant Wedding Ideas](https://wedding.allwomenstalk.com/5-fantastic-potted-plant-wedding-ideas/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
 
 ## Site Information
 

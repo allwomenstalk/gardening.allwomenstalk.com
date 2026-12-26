@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Perennials ..."
-description: "Japanese Burnet; Black Forest Calla; Art Deco Bearded Iris; Rosy Astrantia; Cactus Dahlia"
+title: "5 Cool Perennials"
+description: "Since most of my garden flowers consist of perennial plants, I seem to be drawn towards them with a sort of magnetic force."
 url: "https://gardening.allwomenstalk.com/5-cool-perennials/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Cool Perennials ...
+# 5 Cool Perennials
 
 Since most of my garden flowers consist of perennial plants, I seem to be drawn towards them with a sort of magnetic force. I love not having to plant my favorite flowers each spring. Instead I get to see how much they’ve spread across the garden and I’m always pleasantly surprised by new places they appear outside the garden. If you are looking for some new choices in flowers, then take a look at the 5 cool perennials I’ve listed below.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [Wez Smith](https://www.flickr.com/photos/wezsmith/2516664901/
 ## Related Posts
 
 - [eggplant gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-eggplant/)
-- [planting weeping willow cuttings](https://gardening.allwomenstalk.com/5-tips-on-growing-a-healthy-weeping-willow/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
 - [cactus person](https://gardening.allwomenstalk.com/5-reasons-i-like-cactus-plants/)
-- [5 Secrets to Getting Rid of Bugs Who Eat Your Plan...](https://gardening.allwomenstalk.com/5-secrets-to-getting-rid-of-bugs-who-eat-your-plants/)
-- [5 Tips on Keeping Bugs out of the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
-- [5 Reasons to Start a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
+- [5 Secrets to Getting Rid of Bugs Who Eat Your Plants](https://gardening.allwomenstalk.com/5-secrets-to-getting-rid-of-bugs-who-eat-your-plants/)
+- [5 Tips on Keeping Bugs out of the Garden](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [5 Reasons to Start a Garden](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
 - [how to grow the best strawberries](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-strawberries/)
-- [5 Rules to Planting Spring Plants ...](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
-- [5 Garden Tips on Ferns ...](https://gardening.allwomenstalk.com/5-garden-tips-on-ferns/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Rules to Planting Spring Plants](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
+- [planting weeping willow cuttings](https://gardening.allwomenstalk.com/5-tips-on-growing-a-healthy-weeping-willow/)
+- [5 Garden Tips on Ferns](https://gardening.allwomenstalk.com/5-garden-tips-on-ferns/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Gardening Blogs by Me ..."
-description: "5 Reasons to Be Thankful for the Spring; 5 Reasons to Be Grateful for Winter; 5 Plants to Grow in Pots; 5 FAQ’s on Gardening; 5 Tips on Growing Zinnias"
+title: "7 Gardening Blogs by Me"
+description: "I love writing about gardening and not just the act of gardening, but anything to do with this fantastic hobby."
 url: "https://gardening.allwomenstalk.com/7-gardening-blogs-by-me/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Gardening Blogs by Me ...
+# 7 Gardening Blogs by Me
 
 I love writing about gardening and not just the act of gardening, but anything to do with this fantastic hobby. It’s great when I hear from people who enjoy gardening for different purposes. There are the avid gardeners who enter competitions with their crops, the weekend farmers who like to have fresh veggies for the family, and the individuals who find it so simply be relaxing. Whatever type of gardener you are, you might like the following articles about gardening. Here are 7 gardening blogs by me for you to peruse and pass on.
 
@@ -50,18 +50,18 @@ Top Photo Credit: [**Mary**](https://www.flickr.com/photos/virgomerry/19620399/)
 
 ## Related Posts
 
-- [tumblrs](https://lifestyle.allwomenstalk.com/best-tumblrs-to-check-out/)
-- [blogger relationships](https://lifestyle.allwomenstalk.com/best-relationship-advice-blogs/)
-- [type 2 diabetes blogs](https://health.allwomenstalk.com/incredibly-amazing-diabetes-blogs/)
-- [7 of My Favorite Gardening Blogs ...](https://gardening.allwomenstalk.com/7-of-my-favorite-gardening-blogs/)
-- [My Blog, My Fri-enemy ...](https://allwomenstalk.com/my-blog-my-fri-enemy/)
-- [Bay Area Blog of the Week # 32](https://allwomenstalk.com/bay-area-blog-of-the-week-32/)
-- [8 Amazingly Charming Craft Blogs to Stalk ...](https://lifestyle.allwomenstalk.com/amazingly-charming-craft-blogs-to-stalk/)
-- [5 Reasons I like Blogging about Gardens ...](https://gardening.allwomenstalk.com/5-reasons-i-like-blogging-about-gardens/)
-- [Bay Area Blogger of the Week # 35 ...](https://allwomenstalk.com/bay-area-blogger-of-the-week-35/)
 - [a neat garden looks](https://gardening.allwomenstalk.com/7-neat-garden-blogs/)
-- [5 Winter Gardening Tips ...](https://gardening.allwomenstalk.com/5-winter-gardening-tips/)
-- [5 Tips on Backyard Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
+- [5 Reasons I like Blogging about Gardens](https://gardening.allwomenstalk.com/5-reasons-i-like-blogging-about-gardens/)
+- [7 of My Favorite Gardening Blogs](https://gardening.allwomenstalk.com/7-of-my-favorite-gardening-blogs/)
+- [type 2 diabetes blogs](https://health.allwomenstalk.com/incredibly-amazing-diabetes-blogs/)
+- [blogger relationships](https://lifestyle.allwomenstalk.com/best-relationship-advice-blogs/)
+- [tumblrs](https://lifestyle.allwomenstalk.com/best-tumblrs-to-check-out/)
+- [8 Amazingly Charming Craft Blogs to Stalk](https://lifestyle.allwomenstalk.com/amazingly-charming-craft-blogs-to-stalk/)
+- [Bay Area Blogger of the Week # 35](https://allwomenstalk.com/bay-area-blogger-of-the-week-35/)
+- [My Blog, My Fri-enemy](https://allwomenstalk.com/my-blog-my-fri-enemy/)
+- [Bay Area Blog of the Week # 32](https://allwomenstalk.com/bay-area-blog-of-the-week-32/)
+- [5 Winter Gardening Tips](https://gardening.allwomenstalk.com/5-winter-gardening-tips/)
+- [5 Tips on Backyard Gardening](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
 
 ## Site Information
 

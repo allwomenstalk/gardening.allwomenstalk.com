@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Flowers I Adore ..."
-description: "Dragon’s Blood Sedum; Cherry Lemonade Coreopsis; Pink Pussy Willow; Dalmation Bellflower; Astilbe"
+title: "5 Cool Flowers I Adore"
+description: "Planting season is here again. I’m so excited!"
 url: "https://gardening.allwomenstalk.com/5-cool-flowers-i-adore/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Cool Flowers I Adore ...
+# 5 Cool Flowers I Adore
 
 Planting season is here again. I’m so excited! I’ve made my selections out of the pile of seed catalogs I’ve been collecting over the winter and have come up with at least 5 cool flowers I adore. They are all listed below, with a description of each one provided for you. Who knows, you just might find one that tickles your fancy and you end up planting it in your garden as well.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Dave on Long Island](https://www.flickr.com/photos/dave11789/
 
 ## Related Posts
 
+- [backyard poisonous plants](https://gardening.allwomenstalk.com/poisonous-plants-found-in-the-yard/)
+- [7 Great Gardening Books](https://gardening.allwomenstalk.com/great-gardening-books/)
+- [10 Great Garden Tips for Beginners](https://lifestyle.allwomenstalk.com/great-garden-tips-for-beginners/)
 - [greatgardendesign](https://lifestyle.allwomenstalk.com/great-garden-design-books/)
-- [10 Great Garden Tips for Beginners ...](https://lifestyle.allwomenstalk.com/great-garden-tips-for-beginners/)
-- [7 Great Gardening Books ...](https://gardening.allwomenstalk.com/great-gardening-books/)
-- [10 Gorgeous Flowers You Can Send ...](https://love.allwomenstalk.com/10-gorgeous-flowers-you-can-send/)
+- [10 Gorgeous Flowers You Can Send](https://love.allwomenstalk.com/10-gorgeous-flowers-you-can-send/)
+- [Orchid Show at the New York Botanical Garden](https://allwomenstalk.com/orchid-show-at-the-new-york-botanical-garden/)
+- [10 most beautiful flowers](https://allwomenstalk.com/10-most-beautiful-flowers-you-can-grow/)
 - [forcing poinsettias to bloom](https://allwomenstalk.com/10-tips-on-gardening-you-should-know/)
 - [riche stylo shadow garde](https://allwomenstalk.com/10-ways-to-decorate-your-garden-parties/)
-- [Orchid Show at the New York Botanical Garden ...](https://allwomenstalk.com/orchid-show-at-the-new-york-botanical-garden/)
-- [backyard poisonous plants](https://gardening.allwomenstalk.com/poisonous-plants-found-in-the-yard/)
-- [10 most beautiful flowers](https://allwomenstalk.com/10-most-beautiful-flowers-you-can-grow/)
 - [cute garden accessories](https://allwomenstalk.com/7-pretty-garden-accessories/)
-- [5 Beautiful Tulip Wedding Bouquets ...](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Beautiful Tulip Wedding Bouquets](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
 
 ## Site Information
 

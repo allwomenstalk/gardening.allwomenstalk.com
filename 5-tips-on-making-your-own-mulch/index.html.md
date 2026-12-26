@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Making Your Own Mulch ..."
-description: "Use Leaves and Grass Clippings; Create Your Own Mixture from Kitchen Scraps; Shred Old Newspapers; Set up a Fence to Store Your Mulch in"
+title: "5 Tips on Making Your Own Mulch"
+description: "I've come up with several ways to make mulch out of common household items, as well as from things I've found around the yard."
 url: "https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Tips on Making Your Own Mulch ...
+# 5 Tips on Making Your Own Mulch
 
 I've come up with several ways to make mulch out of common household items, as well as from things I've found around the yard. It might be easier to simply go to the garden supply store in the next town over and buy a bag of pre-made mulch, but what's the fun in that? Here are 5 tips on making your own mulch. You might decide to never purchase mulch again!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [O Caritas](https://www.flickr.com/photos/o_caritas/16044060/)
 
 ## Related Posts
 
-- [5 Easy Ways to Grow a Vegetable Garden ...](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
-- [5 Tips on Raising Scented Geraniums ...](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
-- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
-- [free gardening magazines](https://gardening.allwomenstalk.com/5-reasons-to-read-garden-magazines/)
-- [5 Ways to Make Gardening Easier ...](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
-- [5 Tips on Organic Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
-- [5 Gorgeous Annual Plants …](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
+- [5 Tips on Organic Gardening](https://gardening.allwomenstalk.com/5-tips-on-organic-gardening/)
+- [5 Gorgeous Annual Plants](https://gardening.allwomenstalk.com/gorgeous-annual-plants/)
 - [how to fertilize carrots](https://gardening.allwomenstalk.com/tips-on-growing-carrots/)
-- [5 Bugs That Are Good for Your Garden ...](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
-- [The 5 Best Plants for Cool Climates …](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
-- [5 Tips on Making Your Own Bird Feeder ...](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-bird-feeder/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [why is my mimosa tree dying](https://gardening.allwomenstalk.com/tips-on-taking-care-of-a-mimosa-tree/)
+- [The 5 Best Plants for Cool Climates](https://gardening.allwomenstalk.com/the-best-plants-for-cool-climates/)
+- [5 Tips on Raising Scented Geraniums](https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/)
+- [5 Bugs That Are Good for Your Garden](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
+- [5 Easy Ways to Grow a Vegetable Garden](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
+- [5 Ways to Make Gardening Easier](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
+- [free gardening magazines](https://gardening.allwomenstalk.com/5-reasons-to-read-garden-magazines/)
+- [5 Tips on Making Your Own Bird Feeder](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-bird-feeder/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
 
 ## Site Information
 

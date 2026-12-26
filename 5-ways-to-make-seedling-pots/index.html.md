@@ -1,12 +1,12 @@
 ---
-title: "5 Ways to Make Seedling Pots ..."
-description: "Utilize Empty Yogurt Cups; Cut Apart Empty Toilet Paper or Paper Towel Tubes; Use Empty Egg Shells; Divide the Cups on Paper Egg Cartons"
+title: "5 Ways to Make Seedling Pots"
+description: "I don’t have the extra money or the desire to spend what little I do have on pots to start my seedlings in."
 url: "https://gardening.allwomenstalk.com/5-ways-to-make-seedling-pots/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Ways to Make Seedling Pots ...
+# 5 Ways to Make Seedling Pots
 
 I don’t have the extra money or the desire to spend what little I do have on pots to start my seedlings in. I’ve listed 5 ways to make seedling pots of your very own and only one type can’t be placed in the ground. I really like being able to start seeds and then place the entire pot in the ground as well. This makes planting my seedlings a much smoother process!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [freeformkatia](https://www.flickr.com/photos/freeformkatia/23
 
 ## Related Posts
 
-- [5 Tips on Growing Asparagus Fern ...](https://gardening.allwomenstalk.com/5-tips-on-growing-asparagus-fern/)
-- [bougainvillea vine colors](https://gardening.allwomenstalk.com/5-tips-on-caring-for-and-growing-colorful-bougainvillea/)
-- [best flowers for bouquet](https://gardening.allwomenstalk.com/the-best-flowers-to-use-for-fresh-cut-bouquets/)
 - [garden landscaping tips](https://gardening.allwomenstalk.com/7-garden-landscaping-tips/)
-- [5 Interesting Plants for the Yard ...](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
-- [loreal paris riche le stylo garde](https://gardening.allwomenstalk.com/plants-that-have-to-be-dug-up-in-cold-climates/)
+- [bougainvillea vine colors](https://gardening.allwomenstalk.com/5-tips-on-caring-for-and-growing-colorful-bougainvillea/)
+- [5 Tips on Growing Asparagus Fern](https://gardening.allwomenstalk.com/5-tips-on-growing-asparagus-fern/)
 - [easiest plant to grow](https://gardening.allwomenstalk.com/easiest-plants-to-grow-in-your-garden/)
 - [best soil for yucca plant indoor](https://gardening.allwomenstalk.com/plants-that-will-grow-in-clay-soil/)
-- [5 Tips on Raising Dahlias ...](https://gardening.allwomenstalk.com/tips-on-raising-dahlias/)
-- [5 Tips for Designing a Garden ...](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
-- [5 Tips on Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
-- [5 Ways to Grow the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-tomatoes/)
+- [best flowers for bouquet](https://gardening.allwomenstalk.com/the-best-flowers-to-use-for-fresh-cut-bouquets/)
+- [5 Tips on Raising Dahlias](https://gardening.allwomenstalk.com/tips-on-raising-dahlias/)
+- [loreal paris riche le stylo garde](https://gardening.allwomenstalk.com/plants-that-have-to-be-dug-up-in-cold-climates/)
+- [5 Interesting Plants for the Yard](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
+- [5 Tips for Designing a Garden](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
+- [5 Tips on Starting a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
+- [5 Ways to Grow the Best Tomatoes](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-tomatoes/)
 
 ## Site Information
 

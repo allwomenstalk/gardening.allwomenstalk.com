@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Raising Scented Geraniums ..."
-description: "Plant Outdoors Once Frost Has Passed; Give Them Lots of Sunshine; Watch out for Rotting Stems; Fertilize with Care; Pinch off Dead Flowers"
+title: "5 Tips on Raising Scented Geraniums"
+description: "Geraniums produce colorful flowers and they make a vibrant addition to a container on the patio or placed in a hanging basket."
 url: "https://gardening.allwomenstalk.com/tips-on-raising-scented-geraniums/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Tips on Raising Scented Geraniums ...
+# 5 Tips on Raising Scented Geraniums
 
 Geraniums produce colorful flowers and they make a vibrant addition to a container on the patio or placed in a hanging basket. Scented geraniums don’t get their name from the flowers bursting from their stems. The ‘scent’ comes from the leaves and is able to be detected when the leaves are rubbed. Whether you purchased a geranium with leaves that give off a hint of rose, nutmeg, or apricot, the following 5 tips on raising scented geraniums should provide you with the tools you need to easily grow some of these aromatic plants.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Orthotrichum](https://www.flickr.com/photos/49147273@N04/5264
 
 ## Related Posts
 
+- [5 Bugs That Are Good for Your Garden](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
+- [5 Easy Ways to Grow a Vegetable Garden](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
+- [5 Ways to Make Gardening Easier](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
+- [free gardening magazines](https://gardening.allwomenstalk.com/5-reasons-to-read-garden-magazines/)
+- [nursery employee responsibilities](https://gardening.allwomenstalk.com/5-tips-for-those-working-at-nurseries/)
 - [wildlife friendly garden](https://gardening.allwomenstalk.com/5-tips-on-creating-a-wildlife-friendly-garden/)
 - [how far apart do you plant cantaloupe](https://gardening.allwomenstalk.com/7-tips-on-growing-cantaloupe/)
 - [weeds bloopers](https://gardening.allwomenstalk.com/8-beginner-bloopers-in-gardening-2/)
-- [5 Cool Flowers I Adore ...](https://gardening.allwomenstalk.com/5-cool-flowers-i-adore/)
-- [free gardening magazines](https://gardening.allwomenstalk.com/5-reasons-to-read-garden-magazines/)
-- [5 Ways to Make Gardening Easier ...](https://gardening.allwomenstalk.com/ways-to-make-gardening-easier/)
-- [5 Easy Ways to Grow a Vegetable Garden ...](https://gardening.allwomenstalk.com/easy-ways-to-grow-a-vegetable-garden/)
-- [nursery employee responsibilities](https://gardening.allwomenstalk.com/5-tips-for-those-working-at-nurseries/)
-- [5 Bugs That Are Good for Your Garden ...](https://gardening.allwomenstalk.com/bugs-that-are-good-for-your-garden/)
+- [5 Cool Flowers I Adore](https://gardening.allwomenstalk.com/5-cool-flowers-i-adore/)
 - [backyard poisonous plants](https://gardening.allwomenstalk.com/poisonous-plants-found-in-the-yard/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
 
 ## Site Information
 

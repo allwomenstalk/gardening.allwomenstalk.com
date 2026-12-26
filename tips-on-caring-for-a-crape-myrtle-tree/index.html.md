@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Caring for a Crape Myrtle Tree ..."
-description: "Plant in Full Sun to Partial Shade; Don’t Overwater; Fertilize during Growing Season Only; Prune Only Occasionally; Protect New Growth from Aphids"
+title: "5 Tips on Caring for a Crape Myrtle Tree"
+description: "These flowering trees make a gorgeous addition to any landscaping project. The dark pink blossoms resemble crepe paper and appear during the summer months."
 url: "https://gardening.allwomenstalk.com/tips-on-caring-for-a-crape-myrtle-tree/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-09-20"
 ---
 
-# 5 Tips on Caring for a Crape Myrtle Tree ...
+# 5 Tips on Caring for a Crape Myrtle Tree
 
 These flowering trees make a gorgeous addition to any landscaping project. The dark pink blossoms resemble crepe paper and appear during the summer months. The flowers on some crape myrtles range between white and deep purple, depending on the variety of tree. If you’ve recently acquired one of these beautiful trees, then the following 5 tips on caring for a crape myrtle tree should be very handy.
 
@@ -38,16 +38,16 @@ Top Photo Credit: [Mr.Mac2009](https://www.flickr.com/photos/mrmac09/3821345019/
 
 - [moist plants](https://gardening.allwomenstalk.com/plants-that-will-grow-in-moist-soil/)
 - [roses like flowers](https://gardening.allwomenstalk.com/rose-look-alikes-for-your-garden/)
-- [5 Watering Tips for the Garden ...](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
-- [5 Flowers for an Edible Garden ...](https://gardening.allwomenstalk.com/flowers-for-an-edible-garden/)
-- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
+- [5 Flowers for an Edible Garden](https://gardening.allwomenstalk.com/flowers-for-an-edible-garden/)
 - [daylily rust](https://gardening.allwomenstalk.com/5-tips-on-growing-daylilys/)
-- [5 Basic Herbs to Grow ...](https://gardening.allwomenstalk.com/5-basic-herbs-to-grow/)
-- [5 Tips on Growing Bamboo …](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
+- [5 Basic Herbs to Grow](https://gardening.allwomenstalk.com/5-basic-herbs-to-grow/)
 - [cheap gardening supplies](https://gardening.allwomenstalk.com/5-tips-on-having-a-cheap-garden/)
-- [9 Tips for Growing Window Box Flowers ...](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Caring for a Mimosa Tree ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
+- [9 Tips for Growing Window Box Flowers](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
+- [5 Tips on Growing Bamboo](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
+- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
+- [5 Watering Tips for the Garden](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Caring for a Mimosa Tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
 
 ## Site Information
 

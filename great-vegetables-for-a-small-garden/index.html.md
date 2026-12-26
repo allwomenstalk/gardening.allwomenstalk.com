@@ -1,12 +1,12 @@
 ---
-title: "5 Great Vegetables for a Small Garden ..."
-description: "Pole Beans; Brussels Sprouts; Cherry Tomatoes; Potatoes; Garlic"
+title: "5 Great Vegetables for a Small Garden"
+description: "Having space for a huge garden isn’t possible for everyone."
 url: "https://gardening.allwomenstalk.com/great-vegetables-for-a-small-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Great Vegetables for a Small Garden ...
+# 5 Great Vegetables for a Small Garden
 
 Having space for a huge garden isn’t possible for everyone. It doesn’t matter what size of yard you have, it’s possible to plant a garden in the smallest of spaces. The following list includes 5 great vegetables for a small garden. The best part is that each of the veggies listed below can also be grown in 5-gallon buckets if need be.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [glitzypursegirl](https://www.flickr.com/photos/49754167@N00/4
 
 ## Related Posts
 
-- [5 Tips from a Real Gardener ...](https://gardening.allwomenstalk.com/tips-from-a-real-gardener/)
-- [7 Spring Plants to Grow in Your Garden ...](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
-- [unwanted plants names](https://gardening.allwomenstalk.com/ways-to-get-rid-of-unwanted-plants/)
-- [love sarra art couple](https://gardening.allwomenstalk.com/cool-annuals/)
-- [what is the lowest temperature a bird of paradise ...](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
-- [5 Myths about Gardening ...](https://gardening.allwomenstalk.com/myths-about-gardening/)
-- [5 Tips on Starting Seeds Indoors ...](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-indoors/)
-- [keep dog out of garden](https://gardening.allwomenstalk.com/techniques-for-keeping-your-dog-out-of-the-garden/)
+- [5 Tips from a Real Gardener](https://gardening.allwomenstalk.com/tips-from-a-real-gardener/)
+- [5 Tips on Starting Seeds Indoors](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-indoors/)
 - [5seeds](https://gardening.allwomenstalk.com/5-seeds-you-have-to-plant/)
 - [beautiful sunflowers](https://gardening.allwomenstalk.com/5-tips-on-growing-beautiful-sunflowers/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
-- [5 Tips on Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
+- [7 Spring Plants to Grow in Your Garden](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
+- [unwanted plants names](https://gardening.allwomenstalk.com/ways-to-get-rid-of-unwanted-plants/)
+- [keep dog out of garden](https://gardening.allwomenstalk.com/techniques-for-keeping-your-dog-out-of-the-garden/)
+- [love sarra art couple](https://gardening.allwomenstalk.com/cool-annuals/)
+- [5 Myths about Gardening](https://gardening.allwomenstalk.com/myths-about-gardening/)
+- [what is the lowest temperature a bird of paradise tolerate](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Tips on Starting a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
 
 ## Site Information
 

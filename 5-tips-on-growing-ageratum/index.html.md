@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Growing Ageratum ..."
-description: "Sow Seeds Directly Outdoors; Full to Partial Sun is Preferred; Fertilize Only Twice; Use Sevin to Get Rid of Mites; Make Sure the Water is Warm"
+title: "5 Tips on Growing Ageratum"
+description: "5. Sow Seeds Directly Outdoors These small plants do best when the seeds are sown directly outdoors, but you can always start them indoors as well."
 url: "https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 5 Tips on Growing Ageratum ...
+# 5 Tips on Growing Ageratum
 
 ## 5. Sow Seeds Directly Outdoors
 
@@ -32,18 +32,18 @@ Ageratum is the perfect size of plant to add to a garden that needs small plants
 
 ## Related Posts
 
-- [variety of coleus](https://gardening.allwomenstalk.com/types-of-coleus-for-accents-in-a-garden/)
-- [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
-- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
+- [5 Cool Woodland Plants](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
 - [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
-- [5 Annuals to Add Color to Your Garden ...](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
-- [5 Must-have Items for Gardening ...](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
-- [5 Plants That Need Shade …](https://gardening.allwomenstalk.com/plants-that-need-shade/)
+- [5 Plants That Need Shade](https://gardening.allwomenstalk.com/plants-that-need-shade/)
+- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
+- [5 Must-have Items for Gardening](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Annuals to Add Color to Your Garden](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Great Accent Plants for a Flowerbed](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
 - [best fungicide for yucca plant](https://gardening.allwomenstalk.com/tips-on-raising-a-yucca-plant/)
-- [5 Great Accent Plants for a Flowerbed ...](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
-- [5 Common Plant Diseases in Your Garden ...](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
-- [5 Tips on Growing Palm Trees ...](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
-- [5 Tips on Growing Wild Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-wild-flowers/)
+- [5 Common Plant Diseases in Your Garden](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
+- [variety of coleus](https://gardening.allwomenstalk.com/types-of-coleus-for-accents-in-a-garden/)
+- [5 Tips on Growing Palm Trees](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
+- [5 Tips on Growing Wild Flowers](https://gardening.allwomenstalk.com/5-tips-on-growing-wild-flowers/)
 
 ## Site Information
 

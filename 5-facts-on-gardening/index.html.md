@@ -1,12 +1,12 @@
 ---
-title: "5 Facts on Gardening ..."
-description: "Dragonflies Fly Fast; Egyptians Ate Onions; Herb Seeds; Listen to a Cricket to Tell the Temp; The World’s Biggest Flower"
+title: "5 Facts on Gardening"
+description: "Gardening is fun to do. It is one of my favorite past times and I do not know where I would be if it were not for gardening."
 url: "https://gardening.allwomenstalk.com/5-facts-on-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Facts on Gardening ...
+# 5 Facts on Gardening
 
 Gardening is fun to do. It is one of my favorite past times and I do not know where I would be if it were not for gardening. When I feel blue, down and stressed, I go out and do some gardening work and that is when I start to cheer up. Those of you who do garden work will know where I am coming from on this one. I would like to help you out by sharing with you 5 facts on gardening …
 
@@ -36,18 +36,18 @@ Top Photo Credit: [pattpoom](https://www.flickr.com/photos/pattpoom/3712047115/)
 
 ## Related Posts
 
-- [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
+- [5 Tips on Growing a Butterfly Garden](https://gardening.allwomenstalk.com/5-tips-on-growing-a-butterfly-garden/)
+- [5 Tips on Growing Sunflowers](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
 - [holiday plants](https://gardening.allwomenstalk.com/5-holiday-plants/)
-- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
-- [5 Reasons I Love My Garden ...](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
-- [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Tips on Growing a Butterfly Garden ...](https://gardening.allwomenstalk.com/5-tips-on-growing-a-butterfly-garden/)
-- [5 Tips on Growing Sunflowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
 - [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
+- [5 Reasons I Love My Garden](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
 - [5 edible flowers](https://gardening.allwomenstalk.com/5-edible-flowers/)
-- [5 Facts on Zombies ...](https://twilight.allwomenstalk.com/5-facts-on-zombies/)
-- [5 Facts on Spiders ...](https://twilight.allwomenstalk.com/5-facts-on-spiders/)
+- [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Tips on Growing the Best Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Facts on Zombies](https://twilight.allwomenstalk.com/5-facts-on-zombies/)
+- [5 Facts on Spiders](https://twilight.allwomenstalk.com/5-facts-on-spiders/)
 
 ## Site Information
 

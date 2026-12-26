@@ -1,12 +1,12 @@
 ---
-title: "5 Things Not to do in the Garden ..."
-description: "Don’t Use Fresh Cow Manure; Don’t over-mulch; Don’t Mix Pesticides Haphazardly; Don’t Mow Weeds; Don’t Use Toxic Chemicals on Veggies"
+title: "5 Things Not to do in the Garden"
+description: "The following 5 things not to do in the garden are just some things that I learned from my family, who are avid gardeners."
 url: "https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Things Not to do in the Garden ...
+# 5 Things Not to do in the Garden
 
 The following 5 things not to do in the garden are just some things that I learned from my family, who are avid gardeners. They have accumulated a lot of knowledge over the past decades. I thought I’d share these tips with gardeners who are just getting started.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [Cuba Gallery](https://www.flickr.com/photos/cubagallery/40080
 ## Related Posts
 
 - [nice dinner](https://cooking.allwomenstalk.com/7-foods-you-shouldnt-make-for-a-romantic-dinner/)
-- [7 Things to Stop Doing Right Now ...](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
 - [healthtipstop](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
-- [stylo primped previous](https://hair.allwomenstalk.com/things-that-wont-help-grow-your-hair-faster/)
-- [5 Thing Not to do in Your Garden ...](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
-- [8 Habits That Are Bad for Your Heart ...](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [5 Thing Not to do in Your Garden](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
 - [jobs to avoid with copd](https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/)
-- [7 Exercises to Avoid ...](https://fitene.com/exercises-to-avoid/)
-- [7 Things to Avoid when You Quit Smoking ...](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [5 Basic Rules of Gardening You Should Know ...](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [7 Things to Avoid when You Quit Smoking](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Things to Stop Doing Right Now](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
+- [8 Habits That Are Bad for Your Heart](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [7 Exercises to Avoid](https://fitene.com/exercises-to-avoid/)
+- [stylo primped previous](https://hair.allwomenstalk.com/things-that-wont-help-grow-your-hair-faster/)
+- [5 Basic Rules of Gardening You Should Know](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
 
 ## Site Information
 

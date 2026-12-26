@@ -1,12 +1,12 @@
 ---
-title: "7 Creative Ways to Reuse Containers for Plants and Herbs ..."
-description: "Yogurt Containers; Tea Cups; Paper Cups; Mason Jars; Jewelry Box"
+title: "7 Creative Ways to Reuse Containers for Plants and Herbs"
+description: "When gardening season rolls around, I love to find ways to reuse containers I already have, instead of buying more."
 url: "https://gardening.allwomenstalk.com/creative-ways-to-reuse-containers-for-plants-and-herbs/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Creative Ways to Reuse Containers for Plants and Herbs ...
+# 7 Creative Ways to Reuse Containers for Plants and Herbs
 
 When gardening season rolls around, I love to find ways to reuse containers I already have, instead of buying more. Not only are seeds and plants an initial investment, but the containers are a whole other story. Luckily, most all of us can find ways to reuse containers for plants and herbs with a little creativity. Here are a few of my favorite ideas, but let me know if you have any too!
 
@@ -56,18 +56,18 @@ Look around your home, and I bet you’ll find all kinds of containers to reuse 
 
 ## Related Posts
 
-- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
-- [spring with flowers](https://gardening.allwomenstalk.com/popular-spring-flowers-and-what-they-mean/)
-- [cool tropical fish](https://lifestyle.allwomenstalk.com/cool-tropical-fish-to-add-to-your-tank/)
-- [grow superfoods](https://gardening.allwomenstalk.com/superfoods-you-can-grow-in-your-own-garden/)
-- [plants at office desk](https://gardening.allwomenstalk.com/indoor-plants-ideal-for-your-desk-or-office/)
-- [is creeping charlie edible](https://food.allwomenstalk.com/wild-edible-plants-that-you-can-forage/)
 - [best florist in honolulu](https://gardening.allwomenstalk.com/types-of-flowers-that-can-make-you-happier/)
+- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
+- [cool tropical fish](https://lifestyle.allwomenstalk.com/cool-tropical-fish-to-add-to-your-tank/)
 - [healthiest vegetables for you](https://gardening.allwomenstalk.com/of-the-healthiest-vegetables-that-are-easy-enough-for-any-gardener-to-grow/)
+- [spring with flowers](https://gardening.allwomenstalk.com/popular-spring-flowers-and-what-they-mean/)
 - [classic gardens - ellerslie reviews](https://gardening.allwomenstalk.com/perfect-plants-for-a-water-garden/)
+- [grow superfoods](https://gardening.allwomenstalk.com/superfoods-you-can-grow-in-your-own-garden/)
 - [what makes cut flowers last longer](https://gardening.allwomenstalk.com/tricks-to-make-cut-flowers-last-longer/)
-- [5 Plants to Grow in Pots ...](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
-- [5 Tips on Growing Vegetables in Containers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-vegetables-in-containers/)
+- [is creeping charlie edible](https://food.allwomenstalk.com/wild-edible-plants-that-you-can-forage/)
+- [plants at office desk](https://gardening.allwomenstalk.com/indoor-plants-ideal-for-your-desk-or-office/)
+- [5 Plants to Grow in Pots](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
+- [5 Tips on Growing Vegetables in Containers](https://gardening.allwomenstalk.com/5-tips-on-growing-vegetables-in-containers/)
 
 ## Site Information
 

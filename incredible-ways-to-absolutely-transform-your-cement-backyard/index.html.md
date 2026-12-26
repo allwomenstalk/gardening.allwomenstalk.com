@@ -1,12 +1,12 @@
 ---
-title: "7 Incredible Ways to Absolutely Transform Your Cement Backyard ..."
-description: "Add Color; Add Grass or Astroturf; Stain/ Paint the Cement; Add Natural Elements; Play up the Cement"
+title: "7 Incredible Ways to Absolutely Transform Your Cement Backyard"
+description: "If you have a cement backyard, odds are you want to transform your cement backyard."
 url: "https://gardening.allwomenstalk.com/incredible-ways-to-absolutely-transform-your-cement-backyard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Incredible Ways to Absolutely Transform Your Cement Backyard ...
+# 7 Incredible Ways to Absolutely Transform Your Cement Backyard
 
 If you have a cement backyard, odds are you want to transform your cement backyard. My boyfriend's very narrow backyard is all cement and it's a pretty odd shape, so this summer we set out to transform it into something colorful and usable (especially since he has a dog). It gave me some great ideas and tips on how to help you transform your cement backyard into something usable and beautiful!
 
@@ -56,18 +56,18 @@ Well ladies, these are the things that I think transform an all cement backyard 
 
 ## Related Posts
 
-- [7 Essential Types of Rugs for Your Home ...](https://lifestyle.allwomenstalk.com/essential-types-of-rugs-for-your-home/)
+- [7 Delightful Ways to Illuminate Your Home This Fall](https://diy.allwomenstalk.com/delightful-ways-to-illuminate-your-home-this-fall/)
+- [7 Stenciled Pillow Cases That Are Too Adorable for Words](https://diy.allwomenstalk.com/stenciled-pillow-cases-that-are-too-adorable-for-words/)
+- [7 Quick Home Improvement Ideas That Involve No Heavy Lifting](https://interior.allwomenstalk.com/quick-home-improvement-ideas-that-involve-no-heavy-lifting/)
+- [7 Inexpensive Ideas to Redo Your Kitchen](https://lifestyle.allwomenstalk.com/inexpensive-ideas-to-redo-your-kitchen/)
+- [7 Chic Ways to Add Stripes to Your Home](https://interior.allwomenstalk.com/chic-ways-to-add-stripes-to-your-home/)
+- [7 Brilliant Ideas to Spruce up Your Office](https://lifestyle.allwomenstalk.com/brilliant-ideas-to-spruce-up-your-office/)
+- [7 Essential Types of Rugs for Your Home](https://lifestyle.allwomenstalk.com/essential-types-of-rugs-for-your-home/)
+- [7 Ways to Open up Your Home with Light](https://lifestyle.allwomenstalk.com/ways-to-open-up-your-home-with-light/)
+- [7 Amazing Decorating Tips for Small Spaces](https://lifestyle.allwomenstalk.com/amazing-decorating-tips-for-small-spaces/)
 - [how to redecorate without buying anything](https://diy.allwomenstalk.com/ways-to-redecorate-your-home-without-doing-anything-drastic/)
-- [7 Inexpensive Ideas to Redo Your Kitchen ...](https://lifestyle.allwomenstalk.com/inexpensive-ideas-to-redo-your-kitchen/)
-- [7 Brilliant Ideas to Spruce up Your Office ...](https://lifestyle.allwomenstalk.com/brilliant-ideas-to-spruce-up-your-office/)
-- [7 Delightful Ways to Illuminate Your Home This Fal...](https://diy.allwomenstalk.com/delightful-ways-to-illuminate-your-home-this-fall/)
-- [7 Ways to Open up Your Home with Light ...](https://lifestyle.allwomenstalk.com/ways-to-open-up-your-home-with-light/)
-- [7 Stenciled Pillow Cases That Are Too Adorable for...](https://diy.allwomenstalk.com/stenciled-pillow-cases-that-are-too-adorable-for-words/)
-- [7 Amazing Decorating Tips for Small Spaces ...](https://lifestyle.allwomenstalk.com/amazing-decorating-tips-for-small-spaces/)
-- [7 Chic Ways to Add Stripes to Your Home ...](https://interior.allwomenstalk.com/chic-ways-to-add-stripes-to-your-home/)
-- [7 Quick Home Improvement Ideas That Involve No Hea...](https://interior.allwomenstalk.com/quick-home-improvement-ideas-that-involve-no-heavy-lifting/)
-- [5 Tips on Creating the Best Patio ...](https://gardening.allwomenstalk.com/5-tips-on-creating-the-best-patio/)
-- [5 Tips on Making a Patio ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-patio/)
+- [5 Tips on Creating the Best Patio](https://gardening.allwomenstalk.com/5-tips-on-creating-the-best-patio/)
+- [5 Tips on Making a Patio](https://gardening.allwomenstalk.com/5-tips-on-making-a-patio/)
 
 ## Site Information
 

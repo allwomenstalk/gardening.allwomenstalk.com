@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Facts on Anoles ..."
-description: "Mirrors Bring out the Fighter in Male Anoles; Prey Has to Move to Be Detected; Females Lay One Egg Every Couple of Weeks"
+title: "5 Cool Facts on Anoles"
+description: "Anoles are such neat little lizards and they come in a beautiful green hue. I found 5 cool facts on anoles for you to look through."
 url: "https://gardening.allwomenstalk.com/5-cool-facts-on-anoles/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Cool Facts on Anoles ...
+# 5 Cool Facts on Anoles
 
 Anoles are such neat little lizards and they come in a beautiful green hue. I found 5 cool facts on anoles for you to look through. If you already know a lot about them, please feel free to share some of these fun facts with others.
 
@@ -36,18 +36,18 @@ Top Photo Credit: _photobenedict_
 
 ## Related Posts
 
-- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
-- [facts about lemons](https://cooking.allwomenstalk.com/7-facts-about-lemons/)
-- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
-- [10 Interesting Fruit Facts to Know ...](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
-- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
-- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [beetle trivia](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
-- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
 - [is salvia the same as sage](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
+- [10 Interesting Fruit Facts to Know](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
+- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
+- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
+- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
+- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
 - [facts about elizabeth taylor](https://celebs.allwomenstalk.com/10-things-you-didnt-know-about-elizabeth-taylor/)
-- [5 Ghost Facts ...](https://twilight.allwomenstalk.com/5-ghost-facts/)
-- [5 Cool Paranormal Facts ...](https://twilight.allwomenstalk.com/5-cool-paranormal-facts/)
+- [facts about lemons](https://cooking.allwomenstalk.com/7-facts-about-lemons/)
+- [beetle trivia](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
+- [5 Ghost Facts](https://twilight.allwomenstalk.com/5-ghost-facts/)
+- [5 Cool Paranormal Facts](https://twilight.allwomenstalk.com/5-cool-paranormal-facts/)
 
 ## Site Information
 

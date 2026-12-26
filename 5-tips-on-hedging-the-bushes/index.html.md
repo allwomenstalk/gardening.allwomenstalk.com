@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Hedging the Bushes ..."
-description: "Make Sure Hedging Shears Are Sharp; Stake Strings along Edges of Bushes for Straight Lines; Use a String Level to Even the Two Sets of String up"
+title: "5 Tips on Hedging the Bushes"
+description: "Trimming is also referred to as hedging."
 url: "https://gardening.allwomenstalk.com/5-tips-on-hedging-the-bushes/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Tips on Hedging the Bushes ...
+# 5 Tips on Hedging the Bushes
 
 Trimming is also referred to as hedging. Whether you are trimming the hedges or hedging the bushes, take a look at the following tips for some useful tidbits. These 5 tips on hedging the bushes should help you to successfully shape your hedges just as you want them. No one wants an unruly bush taking over the front of the house.
 
@@ -36,18 +36,18 @@ Top photo Credit: [renilda25](https://www.flickr.com/photos/21059194@N05/3196048
 
 ## Related Posts
 
-- [herbs for a kitchen garden](https://gardening.allwomenstalk.com/8-herbs-you-can-grow-in-your-kitchen-garden/)
-- [8 Easy Tips for Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/8-easy-tips-for-starting-a-vegetable-garden/)
-- [8 Magnificent Plants You Can Grow in a Pot ...](https://gardening.allwomenstalk.com/8-magnificent-plants-you-can-grow-in-a-pot/)
-- [eggplant gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-eggplant/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
 - [plants](https://gardening.allwomenstalk.com/5-things-that-will-kill-a-plant/)
+- [8 Easy Tips for Starting a Vegetable Garden](https://gardening.allwomenstalk.com/8-easy-tips-for-starting-a-vegetable-garden/)
+- [herbs for a kitchen garden](https://gardening.allwomenstalk.com/8-herbs-you-can-grow-in-your-kitchen-garden/)
+- [8 Magnificent Plants You Can Grow in a Pot](https://gardening.allwomenstalk.com/8-magnificent-plants-you-can-grow-in-a-pot/)
+- [5 Cool Perennials](https://gardening.allwomenstalk.com/5-cool-perennials/)
+- [eggplant gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-eggplant/)
 - [cactus person](https://gardening.allwomenstalk.com/5-reasons-i-like-cactus-plants/)
-- [5 Secrets to Getting Rid of Bugs Who Eat Your Plan...](https://gardening.allwomenstalk.com/5-secrets-to-getting-rid-of-bugs-who-eat-your-plants/)
-- [5 Cool Perennials ...](https://gardening.allwomenstalk.com/5-cool-perennials/)
-- [5 Tips on Keeping Bugs out of the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [5 Secrets to Getting Rid of Bugs Who Eat Your Plants](https://gardening.allwomenstalk.com/5-secrets-to-getting-rid-of-bugs-who-eat-your-plants/)
+- [5 Tips on Keeping Bugs out of the Garden](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

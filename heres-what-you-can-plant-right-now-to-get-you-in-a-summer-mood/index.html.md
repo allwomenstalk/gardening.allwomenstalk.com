@@ -1,12 +1,12 @@
 ---
-title: "Here's What You Can Plant Right Now to Get You in a Summer Mood ..."
-description: "Any and All Type of Tomato; Petunias in All Shades of the Rainbow; Everyone’s Favorite Veggie – Cucumbers; All Varieties of Peas and Beans"
+title: "Here's What You Can Plant Right Now to Get You in a Summer Mood"
+description: "Summer is definitely on its way! You can feel it in the warmer temps and the longer days."
 url: "https://gardening.allwomenstalk.com/heres-what-you-can-plant-right-now-to-get-you-in-a-summer-mood/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Here's What You Can Plant Right Now to Get You in a Summer Mood ...
+# Here's What You Can Plant Right Now to Get You in a Summer Mood
 
 Summer is definitely on its way! You can feel it in the warmer temps and the longer days. Whether you have a big yard or just a tiny patio, now is the time to plant some things that will get you in the mood for long summer nights spent sipping margaritas outside. Here’s everything you should be planting right now for a summer of lovely blooms and delicious eats.
 
@@ -56,18 +56,18 @@ What are you planting this month? Got any tips for getting everything to grow li
 
 ## Related Posts
 
-- [7 Sunscreen Secrets That'll Change Your Summer ...](https://skincare.allwomenstalk.com/sunscreen-secrets-thatll-change-your-summer/)
+- [Best Places to Picnic with Your Hunny This Summer](https://travel.allwomenstalk.com/best-places-to-picnic-with-your-hunny-this-summer/)
+- [Green Issues: How to Cut down on Plastic Use through the Summer](https://lifestyle.allwomenstalk.com/green-issues-how-to-cut-down-on-plastic-use-through-the-summer/)
+- [How to Survive a Summer Away from Your Man](https://love.allwomenstalk.com/how-to-survive-a-summer-away-from-your-man/)
+- [Use This Lifesaving Advice to Get Active This Summer](https://health.allwomenstalk.com/use-this-lifesaving-advice-to-get-active-this-summer/)
+- [7 Sunscreen Secrets That'll Change Your Summer](https://skincare.allwomenstalk.com/sunscreen-secrets-thatll-change-your-summer/)
+- [How to Get Your Legs Summer Ready](https://beauty.allwomenstalk.com/how-to-get-your-legs-summer-ready/)
+- [Summer Tips for Swimming on Your Period](https://health.allwomenstalk.com/summer-tips-for-swimming-on-your-period/)
+- [How You Can Afford a Spectacular Summer Vacation](https://money.allwomenstalk.com/how-you-can-afford-a-spectacular-summer-vacation/)
+- [The Ultimate List of Summertime Tips You Haven't Heard Yet](https://lifestyle.allwomenstalk.com/the-ultimate-list-of-summertime-tips-you-havent-heard-yet/)
 - [fun lawn games](https://lifestyle.allwomenstalk.com/fun-lawn-games-to-play-with-your-pals-this-summer/)
-- [How You Can Afford a Spectacular Summer Vacation ....](https://money.allwomenstalk.com/how-you-can-afford-a-spectacular-summer-vacation/)
-- [Summer Tips for Swimming on Your Period ...](https://health.allwomenstalk.com/summer-tips-for-swimming-on-your-period/)
-- [Best Places to Picnic with Your Hunny This Summer ...](https://travel.allwomenstalk.com/best-places-to-picnic-with-your-hunny-this-summer/)
-- [How to Survive a Summer Away from Your Man ...](https://love.allwomenstalk.com/how-to-survive-a-summer-away-from-your-man/)
-- [Green Issues: How to Cut down on Plastic Use throu...](https://lifestyle.allwomenstalk.com/green-issues-how-to-cut-down-on-plastic-use-through-the-summer/)
-- [The Ultimate List of Summertime Tips You Haven't H...](https://lifestyle.allwomenstalk.com/the-ultimate-list-of-summertime-tips-you-havent-heard-yet/)
-- [How to Get Your Legs Summer Ready ...](https://beauty.allwomenstalk.com/how-to-get-your-legs-summer-ready/)
-- [Use This Lifesaving Advice to Get Active This Summ...](https://health.allwomenstalk.com/use-this-lifesaving-advice-to-get-active-this-summer/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [Going Green in Your Garden ...](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [Going Green in Your Garden](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
 
 ## Site Information
 

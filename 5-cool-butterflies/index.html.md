@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Butterflies ..."
-description: "Graphium Agamemnon; Rhetus Periander; Papilio Palinurus; Callicore Cynosure; Morpho Menelaus"
+title: "5 Cool Butterflies"
+description: "Watching the butterflies flit around my flower garden always makes me wonder how they ever came to be."
 url: "https://gardening.allwomenstalk.com/5-cool-butterflies/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Cool Butterflies ...
+# 5 Cool Butterflies
 
 Watching the butterflies flit around my flower garden always makes me wonder how they ever came to be. I’ve seen many hatch from ugly little worms into the most beautiful butterflies. The 5 cool butterflies listed below aren’t all found in the area I live in. Hopefully I will get to see them all one day.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Tjflex2](https://www.flickr.com/photos/tjflex/1393126349/)
 
 ## Related Posts
 
-- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
 - [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
-- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
-- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
-- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
 - [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
-- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
 - [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
+- [Cook's Love for Mother Earth Revealed](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [New Year Bash Wrap-up: Part 1](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
+- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
+- [7 People Who Shouldn't Have Been Assassinated](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
+- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
 - [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
-- [5 Beautiful Tulip Wedding Bouquets ...](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
-- [5 Cool Facts on Beetles ...](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
+- [Larry King Live Ends after 25 Years](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
+- [5 Beautiful Tulip Wedding Bouquets](https://wedding.allwomenstalk.com/5-beautiful-tulip-wedding-bouquets/)
+- [5 Cool Facts on Beetles](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
 
 ## Site Information
 

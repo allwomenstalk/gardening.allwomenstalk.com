@@ -1,12 +1,12 @@
 ---
-title: "5 Bushes to Have in Your Yard ..."
-description: "Flowering Almond; Red Rhododendron; Hydrangea; Forsythia; Azaleas"
+title: "5 Bushes to Have in Your Yard"
+description: "These seem to be the most common 5 bushes to have in your yard. My neighbors all have at least a couple of plants from each section of this list."
 url: "https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Bushes to Have in Your Yard ...
+# 5 Bushes to Have in Your Yard
 
 These seem to be the most common 5 bushes to have in your yard. My neighbors all have at least a couple of plants from each section of this list. The colors are amazing and look great together. Be sure to check the zone where you live before trying to get any of these to grow. Some aren’t suitable for all zones.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [JohnS2233](https://www.flickr.com/photos/johnsteinphotos/2405
 ## Related Posts
 
 - [give 5 importance of growing vegetables](https://gardening.allwomenstalk.com/5-reasons-to-grow-a-vegetable-garden/)
-- [5 Reasons I Love My Garden ...](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
-- [5 Cool Gardening Blogs ...](https://gardening.allwomenstalk.com/5-cool-gardening-blogs/)
-- [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
+- [5 Cool Gardening Blogs](https://gardening.allwomenstalk.com/5-cool-gardening-blogs/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [5 Facts on Gardening](https://gardening.allwomenstalk.com/5-facts-on-gardening/)
+- [5 Tips on Growing a Butterfly Garden](https://gardening.allwomenstalk.com/5-tips-on-growing-a-butterfly-garden/)
+- [5 Tips on Growing Sunflowers](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
 - [holiday plants](https://gardening.allwomenstalk.com/5-holiday-plants/)
-- [5 Tips on Growing a Butterfly Garden ...](https://gardening.allwomenstalk.com/5-tips-on-growing-a-butterfly-garden/)
-- [5 Facts on Gardening ...](https://gardening.allwomenstalk.com/5-facts-on-gardening/)
+- [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
 - [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
-- [5 Tips on Growing Sunflowers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-sunflowers/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
-- [5 Basic Gardening Tools You Need ...](https://gardening.allwomenstalk.com/5-basic-gardening-tools-you-need/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Reasons I Love My Garden](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
+- [5 Basic Gardening Tools You Need](https://gardening.allwomenstalk.com/5-basic-gardening-tools-you-need/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
 
 ## Site Information
 

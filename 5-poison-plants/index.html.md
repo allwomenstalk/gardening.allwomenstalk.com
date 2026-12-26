@@ -1,12 +1,12 @@
 ---
-title: "5 Poison Plants ..."
-description: "Azalea; Bleeding Heart; Daffodil; Foxglove; Ivy"
+title: "5 Poison Plants"
+description: "Having animals has definitely made me more aware of poisonous plants."
 url: "https://gardening.allwomenstalk.com/5-poison-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 5 Poison Plants ...
+# 5 Poison Plants
 
 Having animals has definitely made me more aware of poisonous plants. I'm always on the lookout for signs that my cats or dog have been into the garden and eating my plants. My garden mostly consists of plants that are completely harmless to cats and dogs; however, there are a few. These 5 poison plants are listed below.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [keithhull](https://goo.gl/bHIHfS)
 
 ## Related Posts
 
-- [how to germinate luffa seeds indoors](https://gardening.allwomenstalk.com/5-tips-on-growing-luffa-seeds/)
-- [5 Tips on Growing Palm Trees ...](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
-- [5 Tips on Growing Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-tomatoes/)
-- [5 Cool Fall Flowers ...](https://gardening.allwomenstalk.com/5-cool-fall-flowers/)
-- [how do you kill a banana tree](https://gardening.allwomenstalk.com/5-tips-on-growing-banana-trees/)
-- [how to grow maple trees](https://gardening.allwomenstalk.com/5-tips-on-growing-maple-trees/)
-- [5 Tips on Putting Christmas Lights in Your Garden ...](https://gardening.allwomenstalk.com/5-tips-on-putting-christmas-lights-in-your-garden/)
+- [5 Tips on Growing Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-tomatoes/)
 - [ficus tree root system](https://gardening.allwomenstalk.com/5-garden-tips-on-ficus-trees/)
-- [5 FAQ's on Gardening ...](https://gardening.allwomenstalk.com/5-faqs-on-gardening/)
-- [5 Tips on Growing Vegetables in Containers ...](https://gardening.allwomenstalk.com/5-tips-on-growing-vegetables-in-containers/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
-- [5 Smelly Plants to Grow ...](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
+- [5 Tips on Growing Palm Trees](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
+- [how to grow maple trees](https://gardening.allwomenstalk.com/5-tips-on-growing-maple-trees/)
+- [5 Cool Fall Flowers](https://gardening.allwomenstalk.com/5-cool-fall-flowers/)
+- [how do you kill a banana tree](https://gardening.allwomenstalk.com/5-tips-on-growing-banana-trees/)
+- [5 Tips on Putting Christmas Lights in Your Garden](https://gardening.allwomenstalk.com/5-tips-on-putting-christmas-lights-in-your-garden/)
+- [5 FAQ's on Gardening](https://gardening.allwomenstalk.com/5-faqs-on-gardening/)
+- [5 Tips on Growing Vegetables in Containers](https://gardening.allwomenstalk.com/5-tips-on-growing-vegetables-in-containers/)
+- [how to germinate luffa seeds indoors](https://gardening.allwomenstalk.com/5-tips-on-growing-luffa-seeds/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [5 Smelly Plants to Grow](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
 
 ## Site Information
 

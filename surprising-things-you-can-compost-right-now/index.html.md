@@ -1,12 +1,12 @@
 ---
-title: "7 Surprising Things You Can Compost Right Now ..."
-description: "Coffee Grounds; Pet Hair; Cardboard; Eggshells; Shredded Paper"
+title: "7 Surprising Things You Can Compost Right Now"
+description: "There are lots of things you can compost, so it’s time to get started."
 url: "https://gardening.allwomenstalk.com/surprising-things-you-can-compost-right-now/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Surprising Things You Can Compost Right Now ...
+# 7 Surprising Things You Can Compost Right Now
 
 There are lots of things you can compost, so it’s time to get started. If you garden in any way, big or small, compost is the ideal material for getting your stuff to grow and you might even get a higher yield from your fruits and vegetables. Compost is super simple to make and you’ll reap the rewards all summer long. You probably know that you can compost fruit and vegetable peels, pits and skins, but there are plenty of other surprising things you can compost. Get started today!
 
@@ -56,18 +56,18 @@ Do you compost? It makes me feel virtuous and the benefits to my garden are grea
 
 ## Related Posts
 
-- [losing important things](https://lifestyle.allwomenstalk.com/super-simple-ways-to-stop-losing-things/)
-- [how to stop a cat from scratching](https://lifestyle.allwomenstalk.com/ways-to-stop-your-cat-from-scratching-your-furniture/)
-- [what can you make with cornstarch](https://diy.allwomenstalk.com/ways-to-use-cornstarch-outside-the-kitchen/)
-- [amazing gadgets](https://lifestyle.allwomenstalk.com/amazing-gadgets-for-quick-cleaning/)
-- [homemade dental floss](https://diy.allwomenstalk.com/uses-for-dental-floss-you-probably-never-thought-of/)
-- [7 Cleaning Tricks Using Items in Your Pantry or Me...](https://food.allwomenstalk.com/cleaning-tricks-using-items-in-your-pantry-or-medicine-chest/)
 - [jiffy cleaners](https://diy.allwomenstalk.com/tips-for-cleaning-your-kitchen-sink-in-a-jiffy/)
-- [funny quotes about spring cleaning](https://diy.allwomenstalk.com/tips-for-spring-cleaning-your-bedroom/)
+- [losing important things](https://lifestyle.allwomenstalk.com/super-simple-ways-to-stop-losing-things/)
+- [what can you make with cornstarch](https://diy.allwomenstalk.com/ways-to-use-cornstarch-outside-the-kitchen/)
 - [oven clean with baking soda and vinegar](https://diy.allwomenstalk.com/steps-in-cleaning-your-oven-with-baking-soda-and-vinegar/)
+- [homemade dental floss](https://diy.allwomenstalk.com/uses-for-dental-floss-you-probably-never-thought-of/)
+- [amazing gadgets](https://lifestyle.allwomenstalk.com/amazing-gadgets-for-quick-cleaning/)
 - [draino shower drain](https://diy.allwomenstalk.com/alternative-ways-to-clear-a-clogged-drain-when-you-dont-have-draino/)
-- [7 Spring Plants to Grow in Your Garden ...](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
-- [7 Great Things You Can Make with Chicken ...](https://food.allwomenstalk.com/great-things-you-can-make-with-chicken/)
+- [funny quotes about spring cleaning](https://diy.allwomenstalk.com/tips-for-spring-cleaning-your-bedroom/)
+- [7 Cleaning Tricks Using Items in Your Pantry or Medicine Chest](https://food.allwomenstalk.com/cleaning-tricks-using-items-in-your-pantry-or-medicine-chest/)
+- [how to stop a cat from scratching](https://lifestyle.allwomenstalk.com/ways-to-stop-your-cat-from-scratching-your-furniture/)
+- [7 Spring Plants to Grow in Your Garden](https://gardening.allwomenstalk.com/spring-plants-to-grow-in-your-garden/)
+- [7 Great Things You Can Make with Chicken](https://food.allwomenstalk.com/great-things-you-can-make-with-chicken/)
 
 ## Site Information
 

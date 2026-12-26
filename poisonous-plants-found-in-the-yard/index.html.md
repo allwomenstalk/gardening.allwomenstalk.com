@@ -1,12 +1,12 @@
 ---
-title: "5 Poisonous Plants Found in the Yard ..."
-description: "Poison Ivy; Poison Oak; Poison Sumac; Stinging Nettle; Oleander"
+title: "5 Poisonous Plants Found in the Yard"
+description: "I’m sure you are familiar with at least some of the following 5 poisonous plants found in the yard, if not all of them."
 url: "https://gardening.allwomenstalk.com/poisonous-plants-found-in-the-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Poisonous Plants Found in the Yard ...
+# 5 Poisonous Plants Found in the Yard
 
 I’m sure you are familiar with at least some of the following 5 poisonous plants found in the yard, if not all of them. We live in an area where we are always encountering something poisonous; spiders, snakes, and plenty of plants. I’m not too excited about the thought of breaking out in a rash after a day’s work in the garden, so I try to watch closely to the plants I’m yanking up out of the ground. Take a look at the following list and check out some pictures of these plants if you get the chance so you know what to be on the lookout for.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [roseofredrock](https://www.flickr.com/photos/roseofredrock/27
 
 ## Related Posts
 
-- [10 Gorgeous Flowers You Can Send ...](https://love.allwomenstalk.com/10-gorgeous-flowers-you-can-send/)
-- [Orchid Show at the New York Botanical Garden ...](https://allwomenstalk.com/orchid-show-at-the-new-york-botanical-garden/)
+- [7 Great Gardening Books](https://gardening.allwomenstalk.com/great-gardening-books/)
+- [10 Great Garden Tips for Beginners](https://lifestyle.allwomenstalk.com/great-garden-tips-for-beginners/)
 - [greatgardendesign](https://lifestyle.allwomenstalk.com/great-garden-design-books/)
-- [riche stylo shadow garde](https://allwomenstalk.com/10-ways-to-decorate-your-garden-parties/)
-- [10 Great Garden Tips for Beginners ...](https://lifestyle.allwomenstalk.com/great-garden-tips-for-beginners/)
-- [forcing poinsettias to bloom](https://allwomenstalk.com/10-tips-on-gardening-you-should-know/)
-- [7 Great Gardening Books ...](https://gardening.allwomenstalk.com/great-gardening-books/)
-- [what to bring instead of flowers](https://allwomenstalk.com/8-things-to-buy-instead-of-flowers/)
+- [10 Gorgeous Flowers You Can Send](https://love.allwomenstalk.com/10-gorgeous-flowers-you-can-send/)
+- [Orchid Show at the New York Botanical Garden](https://allwomenstalk.com/orchid-show-at-the-new-york-botanical-garden/)
 - [10 most beautiful flowers](https://allwomenstalk.com/10-most-beautiful-flowers-you-can-grow/)
+- [forcing poinsettias to bloom](https://allwomenstalk.com/10-tips-on-gardening-you-should-know/)
+- [riche stylo shadow garde](https://allwomenstalk.com/10-ways-to-decorate-your-garden-parties/)
 - [cute garden accessories](https://allwomenstalk.com/7-pretty-garden-accessories/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Plants to Keep Away from Pets ...](https://gardening.allwomenstalk.com/5-plants-to-keep-away-from-pets/)
+- [what to bring instead of flowers](https://allwomenstalk.com/8-things-to-buy-instead-of-flowers/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Plants to Keep Away from Pets](https://gardening.allwomenstalk.com/5-plants-to-keep-away-from-pets/)
 
 ## Site Information
 

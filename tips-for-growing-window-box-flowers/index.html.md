@@ -1,12 +1,12 @@
 ---
-title: "9 Tips for Growing Window Box Flowers ..."
-description: "Choose the Right Style; Size It up; Exposure Issues; Accessorize; Choose the Flowers Carefully"
+title: "9 Tips for Growing Window Box Flowers"
+description: "One of the things I love best about springtime is the riot of flowers in flourishing gardens."
 url: "https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 9 Tips for Growing Window Box Flowers ...
+# 9 Tips for Growing Window Box Flowers
 
 One of the things I love best about springtime is the riot of flowers in flourishing gardens. There's nothing more spring-like than full blooming blossoms in a full spectrum of colors – they really can brighten your day just by looking at them. One of the problems with living in an apartment, though, is that it's hard to grow a garden. I have on-site landlords, and they have gorgeous gardens, but I've always been a little iffy about asking if I can have a plot of my own. Other apartment dwellers may have that problem as well, but there's a way around the issue – window boxes! You can grow assorted fruits and vegetables in window boxes as well, but right now, here are some tips for growing window box flowers.
 
@@ -52,18 +52,18 @@ Top Photo Credit: [loisberg12](https://www.flickr.com/photos/loisberg/1365775493
 
 ## Related Posts
 
-- [7 Things You Must Have in a Garden ...](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
-- [5 Nice Perennial Plants ...](https://gardening.allwomenstalk.com/5-nice-perennial-plants/)
-- [5 Watering Tips for the Garden ...](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
-- [do hummingbirds like rhododendrons](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-hummingbirds/)
-- [angel trumpet plant care](https://gardening.allwomenstalk.com/5-tips-on-growing-angels-trumpet/)
+- [5 Tips on Growing Bamboo](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
 - [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
-- [5 Tips on Growing Bamboo …](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
-- [5 Tips on Growing Blueberries ...](https://gardening.allwomenstalk.com/tips-on-growing-blueberries-2/)
+- [5 Watering Tips for the Garden](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
+- [5 Tips on Growing Blueberries](https://gardening.allwomenstalk.com/tips-on-growing-blueberries-2/)
 - [green onion landscaping](https://gardening.allwomenstalk.com/types-of-onions-to-grow/)
 - [what flowers do monarchs like](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-butterflies/)
-- [5 Tips on Decorating a Garden ...](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
-- [5 Plants to Grow in Pots ...](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
+- [do hummingbirds like rhododendrons](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-hummingbirds/)
+- [7 Things You Must Have in a Garden](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
+- [angel trumpet plant care](https://gardening.allwomenstalk.com/5-tips-on-growing-angels-trumpet/)
+- [5 Nice Perennial Plants](https://gardening.allwomenstalk.com/5-nice-perennial-plants/)
+- [5 Tips on Decorating a Garden](https://gardening.allwomenstalk.com/5-tips-on-decorating-a-garden/)
+- [5 Plants to Grow in Pots](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
 
 ## Site Information
 

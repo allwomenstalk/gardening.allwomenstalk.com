@@ -1,12 +1,12 @@
 ---
-title: "7 Herbs That Are Easy to Grow Indoors ..."
-description: "Basil; Thyme; Chives; Mint; Parsley"
+title: "7 Herbs That Are Easy to Grow Indoors"
+description: "I love using fresh herbs in my recipes, and was excited to learn that there are herbs that are easy to grow indoors."
 url: "https://gardening.allwomenstalk.com/herbs-that-are-easy-to-grow-indoors/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Herbs That Are Easy to Grow Indoors ...
+# 7 Herbs That Are Easy to Grow Indoors
 
 I love using fresh herbs in my recipes, and was excited to learn that there are herbs that are easy to grow indoors. Fresh herbs add so much flavor to food, and although not usually thought of as beneficial for health, they have many health promoting qualities, which is all the more reason to plant these herbs that are easy to grow indoors. Although the herbs I am going to talk about are not very demanding when it comes to care, there are a few basic tips that can help your indoor herb garden thrive. When you plant your herbs, only plant one type of herb per pot, and give them ample room to grow. If you follow these simple instructions, you should have no trouble growing these culinary herbs.
 
@@ -58,18 +58,18 @@ Herbs are wonderful plants to grow indoors. They are very fragrant and can be us
 
 ## Related Posts
 
-- [9 Awesome Herbs and What You Can do with Them ...](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
-- [fruit vegetables market](https://food.allwomenstalk.com/spring-vegetables-to-snag-at-the-farmers-market/)
-- [7 Ways to Keep Your Hands from Drying out during G...](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
+- [9 Awesome Herbs and What You Can do with Them](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
+- [7 Ways to Keep Your Hands from Drying out during Gardening](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
+- [9 Amazing Gardening Tips for Newbies](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
+- [7 Plants That Keep Pests Away](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
+- [7 Ways to Maintain Your Garden All Year](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
+- [7 anti-Aging Tricks to Keep in Mind While Gardening](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
+- [7 Techniques for Making Produce Last](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
 - [great gardening tips for spring](https://gardening.allwomenstalk.com/great-gardening-tips-for-a-gorgeous-spring-garden/)
-- [9 Amazing Gardening Tips for Newbies ...](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
-- [7 Ways to Garden on a Budget ...](https://gardening.allwomenstalk.com/ways-to-garden-on-a-budget/)
-- [7 Techniques for Making Produce Last ...](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
-- [7 Plants That Keep Pests Away ...](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
-- [7 Ways to Maintain Your Garden All Year ...](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
-- [7 anti-Aging Tricks to Keep in Mind While Gardenin...](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [fruit vegetables market](https://food.allwomenstalk.com/spring-vegetables-to-snag-at-the-farmers-market/)
+- [7 Ways to Garden on a Budget](https://gardening.allwomenstalk.com/ways-to-garden-on-a-budget/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

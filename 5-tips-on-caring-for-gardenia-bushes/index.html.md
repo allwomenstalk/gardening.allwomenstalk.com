@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Caring for Gardenia Bushes ..."
-description: "Sunlight; Fertilizer; Pruning; Humidity; Temperature"
+title: "5 Tips on Caring for Gardenia Bushes"
+description: "Gardenias are one of those flowers that few people forget."
 url: "https://gardening.allwomenstalk.com/5-tips-on-caring-for-gardenia-bushes/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Tips on Caring for Gardenia Bushes ...
+# 5 Tips on Caring for Gardenia Bushes
 
 Gardenias are one of those flowers that few people forget. They may not be as brightly colored as a Stargazer Lily, but they have a fragrance that is very memorable. These aromatic bushes are easy to care for and will reward you with a fantastic amount of blooms year after year. Here are 5 tips on caring for gardenia bushes to get you started.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [I'mMurphy'sLaw](https://www.flickr.com/photos/14478005@N03/26
 
 ## Related Posts
 
-- [planting banana trees next to house](https://gardening.allwomenstalk.com/5-tips-on-growing-banana-plants/)
-- [5 Basic Gardening Tools You Need ...](https://gardening.allwomenstalk.com/5-basic-gardening-tools-you-need/)
-- [5 Tips on Pruning Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-pruning-herbs/)
-- [best fertilizer for collard greens](https://gardening.allwomenstalk.com/5-tips-on-growing-collard-greens/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
-- [bleeding heart propagation](https://gardening.allwomenstalk.com/5-techniques-to-growing-a-bleeding-heart-vine/)
 - [how to care for a magnolia tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-magnolia-trees/)
-- [Tips on Having a Garden in Small Places ...](https://gardening.allwomenstalk.com/tips-on-having-a-garden-in-small-places/)
-- [5 Fun Things to do in a Garden ...](https://gardening.allwomenstalk.com/5-fun-things-to-do-in-a-garden/)
-- [7 Garden Plants I Can Easily Grow in a Pot ...](https://gardening.allwomenstalk.com/7-garden-plants-i-can-easily-grow-in-a-pot/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [best fertilizer for collard greens](https://gardening.allwomenstalk.com/5-tips-on-growing-collard-greens/)
+- [planting banana trees next to house](https://gardening.allwomenstalk.com/5-tips-on-growing-banana-plants/)
+- [bleeding heart propagation](https://gardening.allwomenstalk.com/5-techniques-to-growing-a-bleeding-heart-vine/)
+- [5 Fun Things to do in a Garden](https://gardening.allwomenstalk.com/5-fun-things-to-do-in-a-garden/)
+- [5 Tips on Pruning Herbs](https://gardening.allwomenstalk.com/5-tips-on-pruning-herbs/)
+- [7 Garden Plants I Can Easily Grow in a Pot](https://gardening.allwomenstalk.com/7-garden-plants-i-can-easily-grow-in-a-pot/)
+- [5 Basic Gardening Tools You Need](https://gardening.allwomenstalk.com/5-basic-gardening-tools-you-need/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [Tips on Having a Garden in Small Places](https://gardening.allwomenstalk.com/tips-on-having-a-garden-in-small-places/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

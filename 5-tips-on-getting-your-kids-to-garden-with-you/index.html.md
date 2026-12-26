@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Getting Your Kids to Garden with You ..."
-description: "Give Them Their Own Gardening Tools; Let Them Choose Some Plants; Offer Them a Section of the Garden for Their Very Own Crop"
+title: "5 Tips on Getting Your Kids to Garden with You"
+description: "I found it very easy to get my kids to help in the garden at a young age. It seems the older they get, the less they want to be out in the garden."
 url: "https://gardening.allwomenstalk.com/5-tips-on-getting-your-kids-to-garden-with-you/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 5 Tips on Getting Your Kids to Garden with You ...
+# 5 Tips on Getting Your Kids to Garden with You
 
 I found it very easy to get my kids to help in the garden at a young age. It seems the older they get, the less they want to be out in the garden. Here are 5 tips on getting your kids to garden with you.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [programwitch](https://www.flickr.com/photos/programwitch/9094
 
 ## Related Posts
 
-- [7 Ways to Encourage Your Children to Be Fit ...](https://health.allwomenstalk.com/ways-to-encourage-your-children-to-be-fit/)
-- [good influences](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
-- [7 Tips on Preventing Childhood Obesity. ...](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
-- [6 Ways to Get Kids Excited about Going Back to Sch...](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
-- [crafty ideas](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
-- [8 Tips on Dealing with an Epileptic Child ...](https://health.allwomenstalk.com/tips-on-dealing-with-an-epileptic-child/)
-- [7 Foods to Plant with the Kids ...](https://gardening.allwomenstalk.com/7-foods-to-plant-with-the-kids/)
-- [5 Ways to Get Children to Help with the Garden ...](https://gardening.allwomenstalk.com/5-ways-to-get-children-to-help-with-the-garden/)
+- [5 Ways to Get Children to Help with the Garden](https://gardening.allwomenstalk.com/5-ways-to-get-children-to-help-with-the-garden/)
+- [7 Foods to Plant with the Kids](https://gardening.allwomenstalk.com/7-foods-to-plant-with-the-kids/)
+- [7 Tips on Preventing Childhood Obesity.](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
+- [7 Ways to Encourage Your Children to Be Fit](https://health.allwomenstalk.com/ways-to-encourage-your-children-to-be-fit/)
+- [8 Tips on Dealing with an Epileptic Child](https://health.allwomenstalk.com/tips-on-dealing-with-an-epileptic-child/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
 - [fun kids food](https://lifestyle.allwomenstalk.com/fun-ways-kids-can-eat-their-food/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
-- [5 Things You Need to Start Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
-- [5 Tips on Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
+- [good influences](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
+- [6 Ways to Get Kids Excited about Going Back to School](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
+- [crafty ideas](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
+- [5 Things You Need to Start Your Garden](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
+- [5 Tips on Starting a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
 
 ## Site Information
 

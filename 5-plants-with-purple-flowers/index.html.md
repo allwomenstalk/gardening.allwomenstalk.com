@@ -1,12 +1,12 @@
 ---
-title: "5 Plants with Purple Flowers ..."
-description: "Lupine; Passion Flower; Lavender; Lilac; Wisteria"
+title: "5 Plants with Purple Flowers"
+description: "I think purple is an excellent color for flowers. Many of my favorite plants produce purple flowers, which I’ve listed below."
 url: "https://gardening.allwomenstalk.com/5-plants-with-purple-flowers/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Plants with Purple Flowers ...
+# 5 Plants with Purple Flowers
 
 I think purple is an excellent color for flowers. Many of my favorite plants produce purple flowers, which I’ve listed below. Here are 5 plants with purple flowers that have made their way to my flower garden.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [DM Weber](https://www.flickr.com/photos/weberd/4600535556/)
 
 ## Related Posts
 
-- [5 Tips on Growing a Christmas Cactus ...](https://gardening.allwomenstalk.com/5-tips-on-growing-a-christmas-cactus/)
-- [5 Tips on Trimming Trees ...](https://gardening.allwomenstalk.com/5-tips-on-trimming-trees/)
-- [tips for growing rosemary](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
-- [gardening laws](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
-- [5 Tips on Growing Garlic ...](https://gardening.allwomenstalk.com/5-tips-on-growing-garlic/)
-- [lawn care tips](https://gardening.allwomenstalk.com/8-essential-lawn-care-tips/)
+- [5 Tips on Growing Cactus](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
 - [loreal paris le stylo garde](https://gardening.allwomenstalk.com/5-things-kids-can-do-in-a-garden/)
+- [5 Tips on Growing a Christmas Cactus](https://gardening.allwomenstalk.com/5-tips-on-growing-a-christmas-cactus/)
+- [tips for growing rosemary](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
+- [5 Tips on Preventing Rose Problems](https://gardening.allwomenstalk.com/5-tips-on-preventing-rose-problems/)
+- [5 Tips on Trimming Trees](https://gardening.allwomenstalk.com/5-tips-on-trimming-trees/)
 - [5 gallon bucket tomato cage](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
-- [5 Tips on Growing Cactus ...](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
-- [5 Tips on Preventing Rose Problems ...](https://gardening.allwomenstalk.com/5-tips-on-preventing-rose-problems/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [lawn care tips](https://gardening.allwomenstalk.com/8-essential-lawn-care-tips/)
+- [5 Tips on Growing Garlic](https://gardening.allwomenstalk.com/5-tips-on-growing-garlic/)
+- [gardening laws](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
 
 ## Site Information
 

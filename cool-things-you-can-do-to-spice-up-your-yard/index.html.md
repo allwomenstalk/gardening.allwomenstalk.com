@@ -1,12 +1,12 @@
 ---
-title: "7 Cool Things You Can do to Spice up Your Yard ..."
-description: "Add Cool Lighting; Add a Plant Couch; Add Cool Planters; Make a Bed Flower Bed; Make Fence Art"
+title: "7 Cool Things You Can do to Spice up Your Yard"
+description: "Is it just me or is summertime the best time to spice up your yard a little bit?"
 url: "https://gardening.allwomenstalk.com/cool-things-you-can-do-to-spice-up-your-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Cool Things You Can do to Spice up Your Yard ...
+# 7 Cool Things You Can do to Spice up Your Yard
 
 Is it just me or is summertime the best time to spice up your yard a little bit? It's hot, plants are in bloom and everyone seems to be outside looking at your yard. Well, these are the coolest things that I've seen/done that will really spice up your yard and make your house the go to place for ideas in the neighborhood!
 
@@ -56,18 +56,18 @@ Well ladies, these are the things I think will spice up your yard! What have you
 
 ## Related Posts
 
-- [flowers work](https://lifestyle.allwomenstalk.com/simple-tricks-i-learned-from-working-at-a-flower-shop/)
-- [easy herb to grow](https://food.allwomenstalk.com/luscious-herbs-you-can-grow-right-in-your-kitchen/)
 - [paris stylo smoky shadow garde](https://gardening.allwomenstalk.com/beautiful-smelling-plants-to-have-in-your-yard/)
+- [easy herb to grow](https://food.allwomenstalk.com/luscious-herbs-you-can-grow-right-in-your-kitchen/)
+- [flowers work](https://lifestyle.allwomenstalk.com/simple-tricks-i-learned-from-working-at-a-flower-shop/)
 - [how to keep the rainforest safe when visiting it](https://lifestyle.allwomenstalk.com/ways-you-can-help-protect-the-rainforest/)
-- [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
 - [flowers that symbolize forgiveness](https://gardening.allwomenstalk.com/common-flowers-and-their-meanings/)
 - [what vegetables to put in a garden](https://gardening.allwomenstalk.com/vegetables-to-include-in-your-garden/)
 - [urban garden project](https://gardening.allwomenstalk.com/reasons-to-join-an-urban-gardening-project/)
-- [gardening and depression](https://gardening.allwomenstalk.com/ways-gardening-helps-with-depression/)
 - [agave watering](https://gardening.allwomenstalk.com/tips-for-growing-blue-agave-indoors/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [gardening and depression](https://gardening.allwomenstalk.com/ways-gardening-helps-with-depression/)
+- [what are the easiest vegetables to grow](https://food.allwomenstalk.com/garden-vegetables-you-can-grow-indoors-right-now/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Right Type of Ivy to Plant near Your Wall ..."
-description: "I’ve always thought ivy was a neat plant and there are so many varieties. Most people know and try to avoid poison ivy, but there are other types that are…"
+title: "The Right Type of Ivy to Plant near Your Wall"
+description: "I’ve always thought ivy was a neat plant and there are so many varieties."
 url: "https://gardening.allwomenstalk.com/the-right-type-of-ivy-to-plant-near-your-wall/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# The Right Type of Ivy to Plant near Your Wall ...
+# The Right Type of Ivy to Plant near Your Wall
 
 I’ve always thought ivy was a neat plant and there are so many varieties. Most people know and try to avoid poison ivy, but there are other types that are just as pretty and less irritating to the skin. Boston ivy, ground ivy, Swedish ivy, English ivy and German ivy are only four of the most popular kinds known. Some are more destructive than others, but I can let you know which might be the right type of ivy to plant near your wall.
 
@@ -22,18 +22,18 @@ Top Photo Credit: [tina_manthorpe](https://www.flickr.com/photos/84265607@N00/22
 
 ## Related Posts
 
-- [5 Cool Outdoor Accessories for Your Garden ...](https://gardening.allwomenstalk.com/5-cool-outdoor-accessories-for-your-garden/)
-- [5 Easy Ways to Improve Your Garden ...](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
-- [pumpkin growing tips](https://gardening.allwomenstalk.com/5-tips-on-growing-pumpkins/)
-- [5 Bugs You'll Find in Your Garden ...](https://gardening.allwomenstalk.com/5-bugs-youll-find-in-your-garden/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Growing Blueberries Bushes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
 - [interesting facts about hydroponics](https://gardening.allwomenstalk.com/top-5-reasons-i-like-hydroponics/)
-- [do ferns like to be root bound](https://gardening.allwomenstalk.com/5-tips-on-growing-ferns/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [5 Easy Ways to Improve Your Garden](https://gardening.allwomenstalk.com/5-easy-ways-to-improve-your-garden/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
 - [things in a garden](https://gardening.allwomenstalk.com/5-things-you-can-do-in-your-garden/)
-- [5 Cool Gardening Ideas ...](https://gardening.allwomenstalk.com/5-cool-gardening-ideas/)
-- [5 Wildflowers That Are Easy to Grow …](https://gardening.allwomenstalk.com/wildflowers-that-are-easy-to-grow/)
+- [pumpkin growing tips](https://gardening.allwomenstalk.com/5-tips-on-growing-pumpkins/)
+- [5 Tips on Growing Blueberries Bushes](https://gardening.allwomenstalk.com/5-tips-on-growing-blueberries-bushes/)
+- [5 Cool Outdoor Accessories for Your Garden](https://gardening.allwomenstalk.com/5-cool-outdoor-accessories-for-your-garden/)
+- [do ferns like to be root bound](https://gardening.allwomenstalk.com/5-tips-on-growing-ferns/)
+- [5 Bugs You'll Find in Your Garden](https://gardening.allwomenstalk.com/5-bugs-youll-find-in-your-garden/)
+- [5 Cool Gardening Ideas](https://gardening.allwomenstalk.com/5-cool-gardening-ideas/)
+- [5 Wildflowers That Are Easy to Grow](https://gardening.allwomenstalk.com/wildflowers-that-are-easy-to-grow/)
 
 ## Site Information
 

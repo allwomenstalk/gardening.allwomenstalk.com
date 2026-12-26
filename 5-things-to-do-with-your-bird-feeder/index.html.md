@@ -1,12 +1,12 @@
 ---
-title: "5 Things to do with Your Bird Feeder ..."
-description: "Squirrel-proof It; Move It to a New Location; Try Different Bird Seed; Give It a New Paint Job; Make a Bird Feeder from Objects You No Longer Use"
+title: "5 Things to do with Your Bird Feeder"
+description: "I only have a couple of different bird feeders, but I would love to have tons more."
 url: "https://gardening.allwomenstalk.com/5-things-to-do-with-your-bird-feeder/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Things to do with Your Bird Feeder ...
+# 5 Things to do with Your Bird Feeder
 
 I only have a couple of different bird feeders, but I would love to have tons more. It seems that certain birds choose one feeder over the other, even though they are both filled with the same type of seed. Here are 5 things to do with your bird feeder, just in case you are bored with the set-up you have now.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [marco_foto](https://www.flickr.com/photos/marco_pictures/3244
 
 ## Related Posts
 
-- [what to do in a sauna to pass time](https://health.allwomenstalk.com/great-things-to-do-in-a-sauna/)
-- [8 Delightful and Fun Ways to Pamper Yourself ...](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
-- [things to do on break at work](https://lifestyle.allwomenstalk.com/fun-things-to-do-on-your-lunch-break/)
-- [sportsyou](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
-- [oh, what a lovely tea party](https://lifestyle.allwomenstalk.com/tea-party-ideas/)
+- [5 Things to do with Your Christmas Tree after Christmas](https://gardening.allwomenstalk.com/5-things-to-do-with-your-christmas-tree-after-christmas/)
 - [kids gardening activities](https://gardening.allwomenstalk.com/5-fun-garden-activities-for-kids/)
-- [5 Things to do with Your Christmas Tree after Chri...](https://gardening.allwomenstalk.com/5-things-to-do-with-your-christmas-tree-after-christmas/)
-- [7 Things to do While You Are Sick ...](https://health.allwomenstalk.com/7-things-to-do-while-you-are-sick/)
+- [8 Delightful and Fun Ways to Pamper Yourself](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
+- [what to do in a sauna to pass time](https://health.allwomenstalk.com/great-things-to-do-in-a-sauna/)
+- [7 Things to do While You Are Sick](https://health.allwomenstalk.com/7-things-to-do-while-you-are-sick/)
+- [sportsyou](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
 - [10 fun things to do at home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
+- [things to do on break at work](https://lifestyle.allwomenstalk.com/fun-things-to-do-on-your-lunch-break/)
+- [oh, what a lovely tea party](https://lifestyle.allwomenstalk.com/tea-party-ideas/)
 - [party guests](https://lifestyle.allwomenstalk.com/sure-ways-to-keep-your-party-guests-happy/)
-- [5 Reasons to Make a Bird Feeder ...](https://gardening.allwomenstalk.com/5-reasons-to-make-a-bird-feeder/)
-- [5 Tips on Keeping Bugs out of the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
+- [5 Reasons to Make a Bird Feeder](https://gardening.allwomenstalk.com/5-reasons-to-make-a-bird-feeder/)
+- [5 Tips on Keeping Bugs out of the Garden](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
 
 ## Site Information
 

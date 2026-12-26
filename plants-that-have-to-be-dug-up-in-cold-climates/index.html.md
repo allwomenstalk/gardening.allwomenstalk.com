@@ -1,12 +1,12 @@
 ---
-title: "5 Plants That Have to Be Dug up in Cold Climates ..."
-description: "Dahlia; Begonia; Gladiola; Butterfly Amaryllis; Coral Drops"
+title: "5 Plants That Have to Be Dug up in Cold Climates"
+description: "Annuals only bloom for one season, while perennials return year after year with more blooms each time."
 url: "https://gardening.allwomenstalk.com/plants-that-have-to-be-dug-up-in-cold-climates/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Plants That Have to Be Dug up in Cold Climates ...
+# 5 Plants That Have to Be Dug up in Cold Climates
 
 Annuals only bloom for one season, while perennials return year after year with more blooms each time. But, did you know that some perennials will only grow and bloom for a single season in some colder climates? If you live in any of the zones where winter involves ice, snow, or freezing weather, there are certain types of plants need to be uprooted and taken indoors for the winter. Here are 5 plants that have to be dug up in cold climates, mainly zones 3 thru 7.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [jungle mama](https://www.flickr.com/photos/jungle_mama/374975
 
 ## Related Posts
 
-- [5 Tips on Starting Seeds inside ...](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
-- [5 Tips for Designing a Garden ...](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
-- [5 Tips on Making Raised Beds ...](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
-- [5 Interesting Plants for the Yard ...](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
-- [5 Reasons to Buy Seeds from Heirloom Plants ...](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
+- [5 Interesting Plants for the Yard](https://gardening.allwomenstalk.com/interesting-plants-for-the-yard/)
+- [5 Tips for Designing a Garden](https://gardening.allwomenstalk.com/5-tips-for-designing-a-garden/)
+- [5 Tips on Starting Seeds inside](https://gardening.allwomenstalk.com/5-tips-on-starting-seeds-inside/)
+- [5 Reasons to Buy Seeds from Heirloom Plants](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
+- [5 Excellent Plants for a Shade Garden](https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/)
+- [5 Tips on Making Raised Beds](https://gardening.allwomenstalk.com/tips-on-making-raised-beds/)
 - [popular flowers for hanging baskets](https://gardening.allwomenstalk.com/excellent-flower-choices-for-hanging-baskets/)
-- [5 Excellent Plants for a Shade Garden ...](https://gardening.allwomenstalk.com/excellent-plants-for-a-shade-garden/)
-- [5 April Gardening Tips ...](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
 - [greenhouse materials list](https://gardening.allwomenstalk.com/types-of-materials-used-for-greenhouses/)
-- [7 Tricks on Gardening ...](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
-- [5 Bushes to Have in Your Yard ...](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [7 Tricks on Gardening](https://gardening.allwomenstalk.com/7-tricks-on-gardening/)
+- [5 April Gardening Tips](https://gardening.allwomenstalk.com/5-april-gardening-tips/)
+- [5 Bushes to Have in Your Yard](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

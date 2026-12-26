@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Carving Pumpkins ..."
-description: "Get a Variety of Sizes; Think out of the Box; Draw out Your Design First; Try Some out of the Ordinary Tools; Have All Your Tools Ready in the Beginning"
+title: "5 Tips on Carving Pumpkins"
+description: "My kids look forward to Halloween because of all the candy, but I enjoy carving pumpkins much more than eating candy."
 url: "https://gardening.allwomenstalk.com/5-tips-on-carving-pumpkins/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 5 Tips on Carving Pumpkins ...
+# 5 Tips on Carving Pumpkins
 
 My kids look forward to Halloween because of all the candy, but I enjoy carving pumpkins much more than eating candy. I’ve never been one to stick with the traditional triangular eyes and nose, with a simple jagged mouth beneath them. I’m all about getting as creative as possible. Here are 5 tips on carving pumpkins you might find helpful this Halloween.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [zannah](https://www.flickr.com/photos/zannah/2956733270/)
 
 ## Related Posts
 
-- [Don't Screw around, do It Yourself ...](https://celebs.allwomenstalk.com/dont-screw-around-do-it-yourself/)
-- [bird feeder how to make](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-bird-feeder/)
-- [last minute dinner ideas for company](https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/)
-- [10 Tips for Setting a Lovely Table ...](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 - [baking success](https://cooking.allwomenstalk.com/helpful-hints-for-success-with-cake-baking/)
-- [bbq for beginners](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
+- [Don't Screw around, do It Yourself](https://celebs.allwomenstalk.com/dont-screw-around-do-it-yourself/)
+- [bird feeder how to make](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-bird-feeder/)
 - [caring for koi fish](https://gardening.allwomenstalk.com/5-tips-on-caring-for-koi-fish/)
 - [safe grilling tips](https://cooking.allwomenstalk.com/grilling-safety-tips/)
 - [tips on raising chickens](https://gardening.allwomenstalk.com/5-tips-on-raising-chickens/)
 - [orange things on sushi](https://cooking.allwomenstalk.com/10-things-to-know-if-youre-a-sushi-beginner/)
-- [5 Cool Pumpkin Decorating Ideas ...](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
-- [5 Spooky Pumpkin Designs ...](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
+- [last minute dinner ideas for company](https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/)
+- [bbq for beginners](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
+- [10 Tips for Setting a Lovely Table](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
+- [5 Cool Pumpkin Decorating Ideas](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
+- [5 Spooky Pumpkin Designs](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Trees ..."
-description: "Monkey Puzzle Tree; Japanese Maple; Mimosa; Redbud; Weeping Willow"
+title: "5 Cool Trees"
+description: "I’ve seen so many amazing trees over the years. I wish my yard was big enough to hold one of each!"
 url: "https://gardening.allwomenstalk.com/5-cool-trees/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# 5 Cool Trees ...
+# 5 Cool Trees
 
 I’ve seen so many amazing trees over the years. I wish my yard was big enough to hold one of each! Even though I have lots of favorites in my list of trees, here are 5 cool trees for you to read about. Maybe one of your favorites is listed below as well.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Rachael Ashe](https://www.flickr.com/photos/goddess_spiral/82
 
 ## Related Posts
 
-- [5 Tips on Growing Daisies ...](https://gardening.allwomenstalk.com/5-tips-on-growing-daisies/)
-- [5 Tools I Could Not do without in the Garden ...](https://gardening.allwomenstalk.com/5-tools-i-could-not-do-without-in-the-garden/)
+- [5 Tips on Growing Daisies](https://gardening.allwomenstalk.com/5-tips-on-growing-daisies/)
 - [5 things from plants](https://gardening.allwomenstalk.com/5-things-plants-need-to-live/)
-- [vegetable gardening magazine](https://gardening.allwomenstalk.com/5-cool-gardening-magazines/)
-- [5 Tips on Growing a Healthy Azalea Bush ...](https://gardening.allwomenstalk.com/5-tips-on-growing-a-healthy-azalea-bush/)
+- [5 Tips on Growing a Healthy Azalea Bush](https://gardening.allwomenstalk.com/5-tips-on-growing-a-healthy-azalea-bush/)
 - [activities in garden](https://gardening.allwomenstalk.com/5-activities-to-do-in-a-garden/)
-- [7 Easy Steps to Growing Tomatoes ...](https://gardening.allwomenstalk.com/7-easy-steps-to-growing-tomatoes/)
-- [5 Gardening Questions to Ask Yourself ...](https://gardening.allwomenstalk.com/5-gardening-questions-to-ask-yourself/)
-- [5 Signs It's a Good Time of the Year to Plant Citr...](https://gardening.allwomenstalk.com/5-signs-its-a-good-time-of-the-year-to-plant-citrus-trees/)
-- [5 Cool Season Vegetables ...](https://gardening.allwomenstalk.com/5-cool-season-vegetables/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [5 Gardening Questions to Ask Yourself](https://gardening.allwomenstalk.com/5-gardening-questions-to-ask-yourself/)
+- [5 Signs It's a Good Time of the Year to Plant Citrus Trees](https://gardening.allwomenstalk.com/5-signs-its-a-good-time-of-the-year-to-plant-citrus-trees/)
+- [5 Cool Season Vegetables](https://gardening.allwomenstalk.com/5-cool-season-vegetables/)
+- [7 Easy Steps to Growing Tomatoes](https://gardening.allwomenstalk.com/7-easy-steps-to-growing-tomatoes/)
+- [vegetable gardening magazine](https://gardening.allwomenstalk.com/5-cool-gardening-magazines/)
+- [5 Tools I Could Not do without in the Garden](https://gardening.allwomenstalk.com/5-tools-i-could-not-do-without-in-the-garden/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

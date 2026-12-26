@@ -1,12 +1,12 @@
 ---
-title: "5 Holiday Plants ..."
-description: "Thanksgiving Cactus; Oxalis; Poinsettias; Easter Lily; Amaryllis"
+title: "5 Holiday Plants"
+description: "The holidays are always accompanied by special foods, decorations, and sometimes songs."
 url: "https://gardening.allwomenstalk.com/5-holiday-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# 5 Holiday Plants ...
+# 5 Holiday Plants
 
 The holidays are always accompanied by special foods, decorations, and sometimes songs. The 5 holiday plants are each associated with a certain time of the year. Many are even incorporated into seasonal décor to create a more festive look. I enjoy buying or receiving these plants during the holidays, but I have trouble keeping them alive for long periods afterwards!
 
@@ -37,17 +37,17 @@ Top Photo Credit: [Mats W Lundberg](https://www.flickr.com/photos/matswlundberg/
 ## Related Posts
 
 - [blackberrytree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-blackberry-tree/)
-- [5 edible flowers](https://gardening.allwomenstalk.com/5-edible-flowers/)
-- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
-- [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
 - [attract birds to garden](https://gardening.allwomenstalk.com/5-things-to-attract-birds-to-the-garden/)
-- [5 Reasons I Love My Garden ...](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
-- [5 Gardening Ideas ...](https://gardening.allwomenstalk.com/5-gardening-ideas/)
-- [5 Plants to Grow for Medical Help ...](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
-- [5 Tips on Making a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Plants to Grow in the Winter ...](https://gardening.allwomenstalk.com/5-plants-to-grow-in-the-winter/)
+- [5 Reasons I Love My Garden](https://gardening.allwomenstalk.com/5-reasons-i-love-my-garden/)
+- [5 edible flowers](https://gardening.allwomenstalk.com/5-edible-flowers/)
+- [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Tips on Growing the Best Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Plants to Grow for Medical Help](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
+- [5 Tips on Making a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
+- [5 Gardening Ideas](https://gardening.allwomenstalk.com/5-gardening-ideas/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Plants to Grow in the Winter](https://gardening.allwomenstalk.com/5-plants-to-grow-in-the-winter/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Fabulous Plants for a Winter Garden ..."
-description: "Snowdrop; Cyclamen; Winter Pansies; Winter Jasmine; Polyanthus"
+title: "9 Fabulous Plants for a Winter Garden"
+description: "There is no shortage of plants for a winter garden. Of course, it depends very much on the severity of winters where you live."
 url: "https://gardening.allwomenstalk.com/fabulous-plants-for-a-winter-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 9 Fabulous Plants for a Winter Garden ...
+# 9 Fabulous Plants for a Winter Garden
 
 There is no shortage of plants for a winter garden. Of course, it depends very much on the severity of winters where you live. Plants that can withstand relatively mild conditions won't cope in a Canadian winter (or the conditions experienced in Jan 2014 in some Northern Hemisphere countries). However, these are some lovely plants for a winter garden …
 
@@ -68,18 +68,18 @@ Winter gardens don't have to be dull and dreary. A careful choice of plants can 
 
 ## Related Posts
 
-- [7 Plants That Keep Pests Away ...](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
-- [fruit vegetables market](https://food.allwomenstalk.com/spring-vegetables-to-snag-at-the-farmers-market/)
-- [7 Ways to Keep Your Hands from Drying out during G...](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
-- [9 Awesome Herbs and What You Can do with Them ...](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
-- [9 Amazing Gardening Tips for Newbies ...](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
 - [indoor healing plants](https://gardening.allwomenstalk.com/herbs-that-are-easy-to-grow-indoors/)
+- [9 Awesome Herbs and What You Can do with Them](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
+- [7 Ways to Keep Your Hands from Drying out during Gardening](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
+- [9 Amazing Gardening Tips for Newbies](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
+- [7 Plants That Keep Pests Away](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
+- [7 Ways to Maintain Your Garden All Year](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
+- [7 anti-Aging Tricks to Keep in Mind While Gardening](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
+- [7 Techniques for Making Produce Last](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
 - [great gardening tips for spring](https://gardening.allwomenstalk.com/great-gardening-tips-for-a-gorgeous-spring-garden/)
-- [7 Ways to Maintain Your Garden All Year ...](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
-- [7 Techniques for Making Produce Last ...](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
-- [7 anti-Aging Tricks to Keep in Mind While Gardenin...](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
-- [How to Keep Your Plants Warm during the Winter ...](https://gardening.allwomenstalk.com/how-to-keep-your-plants-warm-during-the-winter/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [fruit vegetables market](https://food.allwomenstalk.com/spring-vegetables-to-snag-at-the-farmers-market/)
+- [How to Keep Your Plants Warm during the Winter](https://gardening.allwomenstalk.com/how-to-keep-your-plants-warm-during-the-winter/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Planting Flowers ..."
-description: "Start Ahead of Time Indoors; Make Sure Seeds Are Zone Appropriate; Know if You’re Planting Annuals or Perennials; Don’t Rush Them"
+title: "5 Tips on Planting Flowers"
+description: "I may not have a green thumb like my father, but I don’t have a problem getting flowers to grow in my garden."
 url: "https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Tips on Planting Flowers ...
+# 5 Tips on Planting Flowers
 
 I may not have a green thumb like my father, but I don’t have a problem getting flowers to grow in my garden. Of course, there are a few certain rules I follow, in order to make sure my flowers have a chance to grow. 5 tips on planting flowers are listed below. I hope you find them to be useful for your garden.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Bryan Zmijewski](https://www.flickr.com/photos/bryanz/3436408
 
 ## Related Posts
 
-- [5 Tips on Trimming Trees ...](https://gardening.allwomenstalk.com/5-tips-on-trimming-trees/)
-- [5 Tips on Preventing Rose Problems ...](https://gardening.allwomenstalk.com/5-tips-on-preventing-rose-problems/)
+- [5 Reasons to Grow Your Own Vegetables](https://gardening.allwomenstalk.com/5-reasons-to-grow-your-own-vegetables/)
 - [plants with purple flowers](https://gardening.allwomenstalk.com/5-plants-with-purple-flowers/)
-- [tips for growing rosemary](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
-- [5 gallon bucket tomato cage](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
+- [5 Tips on Growing Cactus](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
 - [loreal paris le stylo garde](https://gardening.allwomenstalk.com/5-things-kids-can-do-in-a-garden/)
-- [5 Reasons to Grow Your Own Vegetables ...](https://gardening.allwomenstalk.com/5-reasons-to-grow-your-own-vegetables/)
-- [5 Tips on Growing Cactus ...](https://gardening.allwomenstalk.com/5-tips-on-growing-cactus/)
-- [5 Tips on Growing a Christmas Cactus ...](https://gardening.allwomenstalk.com/5-tips-on-growing-a-christmas-cactus/)
+- [5 Tips on Growing a Christmas Cactus](https://gardening.allwomenstalk.com/5-tips-on-growing-a-christmas-cactus/)
+- [tips for growing rosemary](https://gardening.allwomenstalk.com/5-tips-on-growing-rosemary/)
+- [5 Tips on Preventing Rose Problems](https://gardening.allwomenstalk.com/5-tips-on-preventing-rose-problems/)
+- [5 Tips on Trimming Trees](https://gardening.allwomenstalk.com/5-tips-on-trimming-trees/)
+- [5 gallon bucket tomato cage](https://gardening.allwomenstalk.com/5-plants-to-grow-in-pots/)
 - [lawn care tips](https://gardening.allwomenstalk.com/8-essential-lawn-care-tips/)
-- [5 Rules to Planting Spring Plants ...](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [5 Rules to Planting Spring Plants](https://gardening.allwomenstalk.com/5-rules-to-planting-spring-plants/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

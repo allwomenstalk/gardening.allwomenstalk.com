@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite Gardening Blogs ..."
-description: "5 Tips on Trimming Trees; 5 Cool Season Vegetables; 5 Tips on Decorating a Garden; 5 Signs It’s a Good Time of the Year to Plant Citrus Trees"
+title: "7 of My Favorite Gardening Blogs"
+description: "I thought I’d share 7 of my favorite gardening blogs that I recently wrote."
 url: "https://gardening.allwomenstalk.com/7-of-my-favorite-gardening-blogs/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 of My Favorite Gardening Blogs ...
+# 7 of My Favorite Gardening Blogs
 
 I thought I’d share 7 of my favorite gardening blogs that I recently wrote. These are chock full of information to do with not only gardening in general, but also use of herbs, some decorating tips for the garden, and a number of other fun things. You just might find something interesting that you’d like to pass on to others.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [Darkroom Daze](https://www.flickr.com/photos/brize/4082136501
 
 ## Related Posts
 
-- [gardenbloggers](https://lifestyle.allwomenstalk.com/gorgeous-gardening-blogs/)
-- [Bay Area Blogger of the Week # 35 ...](https://allwomenstalk.com/bay-area-blogger-of-the-week-35/)
 - [type 2 diabetes blogs](https://health.allwomenstalk.com/incredibly-amazing-diabetes-blogs/)
-- [My Blog, My Fri-enemy ...](https://allwomenstalk.com/my-blog-my-fri-enemy/)
-- [Bay Area Blog of the Week # 33](https://allwomenstalk.com/bay-area-blog-of-the-week-33/)
-- [dwight stroller gif](https://allwomenstalk.com/dwight-schrute-of-the-office-has-a-weblog-my/)
 - [blogger relationships](https://lifestyle.allwomenstalk.com/best-relationship-advice-blogs/)
 - [tumblrs](https://lifestyle.allwomenstalk.com/best-tumblrs-to-check-out/)
-- [8 Amazingly Charming Craft Blogs to Stalk ...](https://lifestyle.allwomenstalk.com/amazingly-charming-craft-blogs-to-stalk/)
+- [8 Amazingly Charming Craft Blogs to Stalk](https://lifestyle.allwomenstalk.com/amazingly-charming-craft-blogs-to-stalk/)
+- [Bay Area Blogger of the Week # 35](https://allwomenstalk.com/bay-area-blogger-of-the-week-35/)
+- [My Blog, My Fri-enemy](https://allwomenstalk.com/my-blog-my-fri-enemy/)
 - [Bay Area Blog of the Week # 32](https://allwomenstalk.com/bay-area-blog-of-the-week-32/)
-- [7 of My Favorite Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-of-my-favorite-paranormal-blogs/)
-- [5 Cool Gardening Blogs ...](https://gardening.allwomenstalk.com/5-cool-gardening-blogs/)
+- [Bay Area Blog of the Week # 33](https://allwomenstalk.com/bay-area-blog-of-the-week-33/)
+- [dwight stroller gif](https://allwomenstalk.com/dwight-schrute-of-the-office-has-a-weblog-my/)
+- [gardenbloggers](https://lifestyle.allwomenstalk.com/gorgeous-gardening-blogs/)
+- [7 of My Favorite Paranormal Blogs](https://paranormal.allwomenstalk.com/7-of-my-favorite-paranormal-blogs/)
+- [5 Cool Gardening Blogs](https://gardening.allwomenstalk.com/5-cool-gardening-blogs/)
 
 ## Site Information
 

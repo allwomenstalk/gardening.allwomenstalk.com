@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Annuals ..."
-description: "Black-eyed Susan Vine; Amaranthus Towers; Bells of Ireland; Catchfly Angel Rose; Eyeball Plant"
+title: "5 Cool Annuals"
+description: "Even though I tend to plant more perennials than annuals, I can still find plenty of gorgeous annuals I can’t live without each spring."
 url: "https://gardening.allwomenstalk.com/cool-annuals/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Cool Annuals ...
+# 5 Cool Annuals
 
 Even though I tend to plant more perennials than annuals, I can still find plenty of gorgeous annuals I can’t live without each spring. I have certain sections of my flower gardens where I specifically place annual plants for aesthetic purposes. Here is a list of 5 cool annuals for you to peruse. You just might come across a new plant for your garden!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [spike55151](https://www.flickr.com/photos/spike55151/14002806
 
 ## Related Posts
 
-- [5 Myths about Gardening ...](https://gardening.allwomenstalk.com/myths-about-gardening/)
+- [5 Myths about Gardening](https://gardening.allwomenstalk.com/myths-about-gardening/)
+- [what is the lowest temperature a bird of paradise tolerate](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
+- [5 Fast Growing Plants](https://gardening.allwomenstalk.com/fast-growing-plants/)
+- [5 Tips on Planting Summer Flowering Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
 - [how to create zen garden](https://gardening.allwomenstalk.com/steps-to-create-a-zen-garden/)
-- [tips on growing squash](https://gardening.allwomenstalk.com/7-tips-on-growing-squash/)
-- [what is the lowest temperature a bird of paradise ...](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
-- [5 Fast Growing Plants …](https://gardening.allwomenstalk.com/fast-growing-plants/)
-- [how to save money on landscaping](https://gardening.allwomenstalk.com/5-tips-on-saving-money-on-your-garden/)
-- [7 Tips on Creating Mulch ...](https://gardening.allwomenstalk.com/7-tips-on-creating-mulch/)
+- [5 Ways to Conserve when Watering the Garden](https://gardening.allwomenstalk.com/ways-to-conserve-when-watering-the-garden/)
 - [what to do about bully hummingbirds](https://gardening.allwomenstalk.com/ways-to-attract-hummingbirds-to-your-garden/)
-- [5 Ways to Conserve when Watering the Garden ...](https://gardening.allwomenstalk.com/ways-to-conserve-when-watering-the-garden/)
-- [5 Tips on Planting Summer Flowering Bulbs ...](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [how to save money on landscaping](https://gardening.allwomenstalk.com/5-tips-on-saving-money-on-your-garden/)
+- [7 Tips on Creating Mulch](https://gardening.allwomenstalk.com/7-tips-on-creating-mulch/)
+- [tips on growing squash](https://gardening.allwomenstalk.com/7-tips-on-growing-squash/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

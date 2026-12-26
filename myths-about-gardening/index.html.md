@@ -1,12 +1,12 @@
 ---
-title: "5 Myths about Gardening ..."
-description: "Watering the Lawn at Night is Better than Watering It in the Morning; Plant Tags Are Always Accurate when It States the Final Size of a Tree or Shrub"
+title: "5 Myths about Gardening"
+description: "Whether you are new to gardening or old-hat, there are plenty of myths out there that need to be squelched."
 url: "https://gardening.allwomenstalk.com/myths-about-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 5 Myths about Gardening ...
+# 5 Myths about Gardening
 
 Whether you are new to gardening or old-hat, there are plenty of myths out there that need to be squelched. Here are 5 myths about gardening I’ve found from reputable sources online. Feel free to comment on them or pass them on to other friends and family members who might believe these myths.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Dan.King](https://www.flickr.com/photos/dk400d/4056569601/)
 
 ## Related Posts
 
-- [5 Fast Growing Plants …](https://gardening.allwomenstalk.com/fast-growing-plants/)
+- [what is the lowest temperature a bird of paradise tolerate](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
+- [5 Fast Growing Plants](https://gardening.allwomenstalk.com/fast-growing-plants/)
+- [5 Tips on Planting Summer Flowering Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
 - [how to create zen garden](https://gardening.allwomenstalk.com/steps-to-create-a-zen-garden/)
+- [5 Ways to Conserve when Watering the Garden](https://gardening.allwomenstalk.com/ways-to-conserve-when-watering-the-garden/)
 - [what to do about bully hummingbirds](https://gardening.allwomenstalk.com/ways-to-attract-hummingbirds-to-your-garden/)
-- [what is the lowest temperature a bird of paradise ...](https://gardening.allwomenstalk.com/5-tips-on-growing-birds-of-paradise-flowers/)
 - [how to save money on landscaping](https://gardening.allwomenstalk.com/5-tips-on-saving-money-on-your-garden/)
-- [7 Tips on Creating Mulch ...](https://gardening.allwomenstalk.com/7-tips-on-creating-mulch/)
-- [5 Tips on Planting Summer Flowering Bulbs ...](https://gardening.allwomenstalk.com/tips-on-planting-summer-flowering-bulbs/)
-- [seedling in pot](https://gardening.allwomenstalk.com/5-ways-to-make-seedling-pots/)
+- [7 Tips on Creating Mulch](https://gardening.allwomenstalk.com/7-tips-on-creating-mulch/)
 - [tips on growing squash](https://gardening.allwomenstalk.com/7-tips-on-growing-squash/)
-- [5 Ways to Conserve when Watering the Garden ...](https://gardening.allwomenstalk.com/ways-to-conserve-when-watering-the-garden/)
-- [5 Basic Rules of Gardening You Should Know ...](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
-- [5 Tips on Your Backyard Garden ...](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
+- [seedling in pot](https://gardening.allwomenstalk.com/5-ways-to-make-seedling-pots/)
+- [5 Basic Rules of Gardening You Should Know](https://gardening.allwomenstalk.com/5-basic-rules-of-gardening-you-should-know/)
+- [5 Tips on Your Backyard Garden](https://gardening.allwomenstalk.com/5-tips-on-your-backyard-garden/)
 
 ## Site Information
 

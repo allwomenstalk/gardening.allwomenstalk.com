@@ -1,12 +1,12 @@
 ---
-title: "5 Facts on the Christmas Tree ..."
-description: "Lots of Oxygen is Produced by a Single Acre of Christmas Trees; The National Christmas Tree Was Lit on the Twenty-second of December in 1963"
+title: "5 Facts on the Christmas Tree"
+description: "Christmas is my favorite holiday of the year. My family is big on trivia games and making up our own versions isn’t uncommon."
 url: "https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-04"
 ---
 
-# 5 Facts on the Christmas Tree ...
+# 5 Facts on the Christmas Tree
 
 Christmas is my favorite holiday of the year. My family is big on trivia games and making up our own versions isn’t uncommon. We do have a holiday version that involves random facts about Christmas, so here are 5 facts on the Christmas tree you might find interesting. You can also keep them in mind in case you ever happen to be involved in a little Christmas trivia some time in the future!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [brianwferry](https://www.flickr.com/photos/bferry/4188024207/
 
 ## Related Posts
 
+- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
+- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
+- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
+- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
+- [facts about elizabeth taylor](https://celebs.allwomenstalk.com/10-things-you-didnt-know-about-elizabeth-taylor/)
 - [facts about lemons](https://cooking.allwomenstalk.com/7-facts-about-lemons/)
 - [beetle trivia](https://gardening.allwomenstalk.com/5-cool-facts-on-beetles/)
-- [facts about elizabeth taylor](https://celebs.allwomenstalk.com/10-things-you-didnt-know-about-elizabeth-taylor/)
-- [interesting facts about 50 cent](https://celebs.allwomenstalk.com/8-facts-on-50-cent/)
-- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
-- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
 - [5 facts about roses](https://gardening.allwomenstalk.com/5-facts-on-roses/)
 - [ladybug description](https://gardening.allwomenstalk.com/facts-on-the-ladybug/)
-- [7 Facts on Breasts ...](https://health.allwomenstalk.com/7-facts-on-breasts/)
-- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
-- [5 Ghost Facts ...](https://twilight.allwomenstalk.com/5-ghost-facts/)
-- [5 Facts on DNA ...](https://twilight.allwomenstalk.com/5-facts-on-dna/)
+- [7 Facts on Breasts](https://health.allwomenstalk.com/7-facts-on-breasts/)
+- [5 Ghost Facts](https://twilight.allwomenstalk.com/5-ghost-facts/)
+- [5 Facts on DNA](https://twilight.allwomenstalk.com/5-facts-on-dna/)
 
 ## Site Information
 

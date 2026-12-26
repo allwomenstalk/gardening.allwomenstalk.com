@@ -1,12 +1,12 @@
 ---
-title: "5 Water-loving Plants ..."
-description: "Bee Balm; Red Osier Dogwood; Marsh Marigold; Willow Tree; Bamboo"
+title: "5 Water-loving Plants"
+description: "Not all plants prefer to have dry roots every now and then."
 url: "https://gardening.allwomenstalk.com/water-loving-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Water\-loving Plants ...
+# 5 Water\-loving Plants
 
 Not all plants prefer to have dry roots every now and then. The 5 water-loving plant listed below are perfect for a soggy part of your yard where nothing seems to be able to grow well. Although there are plenty of choices of plants that enjoying sitting in moist soil, these are the 5 I’ve had the most luck with. I’d be interested to know what types of water-loving plants you’ve encountered lately.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Serlunar](https://www.flickr.com/photos/serlunar/2319215477/)
 
 ## Related Posts
 
-- [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
-- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
-- [5 Tips on Growing Ageratum ...](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
-- [5 Great Accent Plants for a Flowerbed ...](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
-- [5 Plants That Need Shade …](https://gardening.allwomenstalk.com/plants-that-need-shade/)
-- [5 Tips on Southern Gardening ...](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
-- [5 Must-have Items for Gardening ...](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Tips on Southern Gardening](https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/)
 - [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
-- [5 Annuals to Add Color to Your Garden ...](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Tips on Growing Ageratum](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
+- [5 Cool Woodland Plants](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
 - [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Plants That Need Shade](https://gardening.allwomenstalk.com/plants-that-need-shade/)
+- [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
+- [5 Must-have Items for Gardening](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Annuals to Add Color to Your Garden](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Great Accent Plants for a Flowerbed](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Smelly Plants to Grow ..."
-description: "Tulbaghia; Bradford Pear Tree; Paper White Narcissus; Purple Passion Plant; Valerian"
+title: "5 Smelly Plants to Grow"
+description: "Some plants have an unpleasant odor, but are too beautiful or useful to be omitted from a garden just because of their scent."
 url: "https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 5 Smelly Plants to Grow ...
+# 5 Smelly Plants to Grow
 
 Some plants have an unpleasant odor, but are too beautiful or useful to be omitted from a garden just because of their scent. 5 smelly plants to grow are listed below. While these may stink to one person, others might find them completely tolerable.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [ūndeniably ♥ tinå](https://www.flickr.com/photos/undeniab
 
 ## Related Posts
 
-- [5 Things to Know about Growing Sweet Potatoes ...](https://gardening.allwomenstalk.com/5-things-to-know-about-growing-sweet-potatoes/)
-- [trimming mulberry tree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-mulberry-tree/)
-- [5 Benefits of Having a Garden ...](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
-- [gardening on a budget](https://gardening.allwomenstalk.com/8-ideas-for-gardening-on-a-budget/)
-- [5 Landscaping Ideas ...](https://gardening.allwomenstalk.com/5-landscaping-ideas/)
+- [5 Gardening Tips You Have to Have](https://gardening.allwomenstalk.com/5-gardening-tips-you-have-to-have/)
 - [5 spiders](https://gardening.allwomenstalk.com/5-spiders-you-may-find-in-your-garden/)
-- [5 Gardening Tips You Have to Have ...](https://gardening.allwomenstalk.com/5-gardening-tips-you-have-to-have/)
-- [pruning mimosa tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
-- [5 Reasons to Have a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-have-a-garden/)
+- [trimming mulberry tree](https://gardening.allwomenstalk.com/5-tips-on-growing-a-mulberry-tree/)
+- [5 Things to Know about Growing Sweet Potatoes](https://gardening.allwomenstalk.com/5-things-to-know-about-growing-sweet-potatoes/)
+- [5 Landscaping Ideas](https://gardening.allwomenstalk.com/5-landscaping-ideas/)
+- [5 Reasons to Have a Garden](https://gardening.allwomenstalk.com/5-reasons-to-have-a-garden/)
 - [how to collect cypress vine seeds](https://gardening.allwomenstalk.com/5-ways-to-grow-the-cypress-vine/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [gardening on a budget](https://gardening.allwomenstalk.com/8-ideas-for-gardening-on-a-budget/)
+- [5 Benefits of Having a Garden](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
+- [pruning mimosa tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
 
 ## Site Information
 

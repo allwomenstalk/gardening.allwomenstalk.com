@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Southern Gardening ..."
-description: "Have Your Water Source Close to the Garden; Find out How Much Sun Your Plants Prefer before Planting Them"
+title: "5 Tips on Southern Gardening"
+description: "Having lived in both northern and southern locations in the US, I can vouch for the fact that gardening in these two areas is very different."
 url: "https://gardening.allwomenstalk.com/5-tips-on-southern-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Tips on Southern Gardening ...
+# 5 Tips on Southern Gardening
 
 Having lived in both northern and southern locations in the US, I can vouch for the fact that gardening in these two areas is very different. Growing seasons greatly vary, the types of plants that can tolerate the drastic temps during certain seasons are quite different, and the method used for protecting plants during the winter is very different in both locations. Since I live in the south now, I thought I’d list 5 tips on southern gardening for all you new southern gardeners out there.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [Faded Kodachrome](https://www.flickr.com/photos/benhayes/6269
 ## Related Posts
 
 - [gardening weeding](https://gardening.allwomenstalk.com/5-tips-on-weeding-the-spring-garden/)
-- [5 Annuals to Add Color to Your Garden ...](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
-- [5 Tips on Growing Ageratum ...](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
-- [5 Cool Woodland Plants ...](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
+- [5 Tips on Growing Ageratum](https://gardening.allwomenstalk.com/5-tips-on-growing-ageratum/)
+- [5 Cool Woodland Plants](https://gardening.allwomenstalk.com/5-cool-woodland-plants/)
 - [flea repelling plants safe for dogs](https://gardening.allwomenstalk.com/5-plants-that-repel-fleas/)
-- [5 Plants That Need Shade …](https://gardening.allwomenstalk.com/plants-that-need-shade/)
-- [5 Great Accent Plants for a Flowerbed ...](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
-- [best fungicide for yucca plant](https://gardening.allwomenstalk.com/tips-on-raising-a-yucca-plant/)
-- [5 Must-have Items for Gardening ...](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Plants That Need Shade](https://gardening.allwomenstalk.com/plants-that-need-shade/)
 - [gardenia care tips](https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
-- [5 Ideas for the Perfect Garden ...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
+- [5 Must-have Items for Gardening](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Annuals to Add Color to Your Garden](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Great Accent Plants for a Flowerbed](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
+- [best fungicide for yucca plant](https://gardening.allwomenstalk.com/tips-on-raising-a-yucca-plant/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [5 Ideas for the Perfect Garden](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-garden/)
 
 ## Site Information
 

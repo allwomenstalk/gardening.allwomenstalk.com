@@ -3,7 +3,7 @@ title: "How to Keep Houseplants Alive in Winter"
 description: "Adjust watering, light and humidity for houseplants in winter, spot fungus gnats, and choose pet-safe holiday plants."
 url: "https://gardening.allwomenstalk.com/ways-to-keep-your-house-plants-healthy-and-happy/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # How to Keep Houseplants Alive in Winter
@@ -141,18 +141,18 @@ A correctly identified Christmas cactus is a lower-risk choice on the ASPCA list
 
 ## Related Posts
 
-- [8 Plants That Love the Shade ...](https://gardening.allwomenstalk.com/plants-that-love-the-shade/)
-- [7 Delicious Fruits That Are Oh-so-Easy to Grow ...](https://gardening.allwomenstalk.com/fruits-that-are-easy-to-grow/)
 - [loreal la maximalist eyeshadow blinged brilliant](https://gardening.allwomenstalk.com/fab-gardening-tips-everyone-should-know/)
-- [8 Veggies That Are Easy to Grow ...](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
-- [7 Amazing Gardening Tips for Caring for Roses ...](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-caring-for-roses/)
-- [7 Indoor Plants That Are Low Maintenance for the B...](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
+- [7 Delicious Fruits That Are Oh-so-Easy to Grow](https://gardening.allwomenstalk.com/fruits-that-are-easy-to-grow/)
+- [8 Plants That Love the Shade](https://gardening.allwomenstalk.com/plants-that-love-the-shade/)
+- [8 Veggies That Are Easy to Grow](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
 - [easy fruits to grow in pots](https://gardening.allwomenstalk.com/fruits-to-grow-in-containers/)
-- [8 Routes to a Low-Maintenance Garden ...](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
+- [8 Routes to a Low-Maintenance Garden](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
+- [7 Indoor Plants That Are Low Maintenance for the Beginner Gardener](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
+- [7 Ways to Make Sure You Have an Organic Garden That You Can Be Proud of](https://gardening.allwomenstalk.com/ways-to-make-sure-you-have-an-organic-garden-that-you-can-be-proud-of/)
+- [7 Amazing Gardening Tips for Caring for Roses](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-caring-for-roses/)
 - [growing yourself back up](https://gardening.allwomenstalk.com/herbs-you-should-be-growing-yourself/)
-- [7 Ways to Make Sure You Have an Organic Garden Tha...](https://gardening.allwomenstalk.com/ways-to-make-sure-you-have-an-organic-garden-that-you-can-be-proud-of/)
-- [5 Tricks to Keeping Your Garden Healthy ...](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [5 Tricks to Keeping Your Garden Healthy](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

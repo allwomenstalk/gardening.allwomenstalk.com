@@ -1,12 +1,12 @@
 ---
-title: "What Are the Most Popular Styles of Fire Tables for Modern Outdoor Living Spaces Today …"
-description: "Most Popular Styles of Fire Tables for Modern Outdoor Living Spaces; Choosing the Right Fire Table for Your Outdoor Space; Conclusion"
+title: "What Are the Most Popular Styles of Fire Tables for Modern Outdoor Living Spaces Today"
+description: "Modern outdoor spaces often feel incomplete without a fire feature that blends comfort with style."
 url: "https://gardening.allwomenstalk.com/fire-tables-styles-modern-outdoor-living-spaces/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2025-09-06"
 ---
 
-# What Are the Most Popular Styles of Fire Tables for Modern Outdoor Living Spaces Today …
+# What Are the Most Popular Styles of Fire Tables for Modern Outdoor Living Spaces Today
 
 Modern outdoor spaces often feel incomplete without a fire feature that blends comfort with style. Fire tables have become a centerpiece for patios and backyards, offering both warmth and a functional surface for gatherings. The most popular styles today include sleek modern designs with clean lines, rustic stone finishes, and versatile [gas-powered fire tables](https://www.majesticfountains.com/collections/gas-fire-tables) that combine convenience with a contemporary look.
 

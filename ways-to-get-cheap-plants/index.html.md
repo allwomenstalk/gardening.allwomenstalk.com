@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Get Cheap Plants ..."
-description: "Grow from Seed; Cuttings; Sales; Plug Plants; Reduced Section"
+title: "7 Ways to Get Cheap Plants"
+description: "Wondering how to get cheap plants?"
 url: "https://gardening.allwomenstalk.com/ways-to-get-cheap-plants/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Ways to Get Cheap Plants ...
+# 7 Ways to Get Cheap Plants
 
 Wondering how to get cheap plants? If you've just moved into a new house, and the garden needs some attention, it can be pretty expensive stocking it with plants. Well, you can create a beautiful garden at low cost if you know where to look. There are lots of sources of cheap flowers and shrubs, so here are some excellent ways to get cheap plants …
 
@@ -40,22 +40,20 @@ If you try growing plants from seeds and end up with too many for your own use, 
 
 Once you know how to get cheap plants, you can keep your garden looking beautiful without spending lots of money. Do remember never to dig up wild plants, or take anything without asking! There are lots of ways to fill a garden at low cost, and you don't need a lot of equipment either. So gardening need not be an expensive hobby. If you're a gardener, have you found any creative ways to cram your garden with plants at low cost? If so, share your tips for finding cheap plants and flowers too!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/46513808620964527/)
-
 ## Related Posts
 
-- [8 Most Essential Gardening Tools ...](https://gardening.allwomenstalk.com/most-essential-gardening-tools/)
-- [8 Veggies That Are Easy to Grow ...](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
-- [7 Expert Tips for Fresh Flowers ...](https://gardening.allwomenstalk.com/expert-tips-for-fresh-flowers/)
-- [7 Ways to Keep Your House Plants Healthy and Happy...](https://gardening.allwomenstalk.com/ways-to-keep-your-house-plants-healthy-and-happy/)
-- [8 Routes to a Low-Maintenance Garden ...](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
+- [8 Most Essential Gardening Tools](https://gardening.allwomenstalk.com/most-essential-gardening-tools/)
+- [7 Expert Tips for Fresh Flowers](https://gardening.allwomenstalk.com/expert-tips-for-fresh-flowers/)
+- [7 Ways to Keep Your House Plants Healthy and Happy](https://gardening.allwomenstalk.com/ways-to-keep-your-house-plants-healthy-and-happy/)
 - [loreal la maximalist eyeshadow blinged brilliant](https://gardening.allwomenstalk.com/fab-gardening-tips-everyone-should-know/)
-- [7 Delicious Fruits That Are Oh-so-Easy to Grow ...](https://gardening.allwomenstalk.com/fruits-that-are-easy-to-grow/)
-- [8 Plants That Love the Shade ...](https://gardening.allwomenstalk.com/plants-that-love-the-shade/)
+- [7 Delicious Fruits That Are Oh-so-Easy to Grow](https://gardening.allwomenstalk.com/fruits-that-are-easy-to-grow/)
+- [8 Plants That Love the Shade](https://gardening.allwomenstalk.com/plants-that-love-the-shade/)
+- [8 Veggies That Are Easy to Grow](https://gardening.allwomenstalk.com/veggies-that-are-easy-to-grow/)
 - [easy fruits to grow in pots](https://gardening.allwomenstalk.com/fruits-to-grow-in-containers/)
-- [7 Indoor Plants That Are Low Maintenance for the B...](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
-- [5 Holiday Plants ...](https://gardening.allwomenstalk.com/5-holiday-plants/)
+- [8 Routes to a Low-Maintenance Garden](https://gardening.allwomenstalk.com/routes-to-a-low-maintenance-garden/)
+- [7 Indoor Plants That Are Low Maintenance for the Beginner Gardener](https://gardening.allwomenstalk.com/indoor-plants-that-are-low-maintenance-for-the-beginner-gardener/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [5 Holiday Plants](https://gardening.allwomenstalk.com/5-holiday-plants/)
 
 ## Site Information
 

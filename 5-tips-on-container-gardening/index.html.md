@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Container Gardening ..."
-description: "Make Sure the Container is Large Enough; Check the Soil’s Moisture Level Often; Have Proper Drainage; Add Compost to Old Dirt"
+title: "5 Tips on Container Gardening"
+description: "Having limited yard space doesn’t mean you have to give up the idea of having a garden."
 url: "https://gardening.allwomenstalk.com/5-tips-on-container-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Tips on Container Gardening ...
+# 5 Tips on Container Gardening
 
 Having limited yard space doesn’t mean you have to give up the idea of having a garden. There are plenty of plants that do extremely well when grown in containers. The following 5 tips on container gardening should help you to have a successful garden in all sizes of containers.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [ッ Zach Hoeken ッ](https://www.flickr.com/photos/hoeken/249
 
 ## Related Posts
 
-- [worst smelling flower in the world](https://gardening.allwomenstalk.com/5-bad-smelling-plants-to-not-grow/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [cow manure in vegetable garden](https://gardening.allwomenstalk.com/why-do-gardeners-use-cow-manure/)
-- [5 Ways to Grow the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-tomatoes/)
-- [5 Tips on Making a Patio ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-patio/)
-- [5 Tips on Caring for Fish in the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-fish-in-the-garden/)
 - [watermelon gardening tips](https://gardening.allwomenstalk.com/5-tips-on-growing-watermelon/)
+- [cow manure in vegetable garden](https://gardening.allwomenstalk.com/why-do-gardeners-use-cow-manure/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Ways to Grow the Best Tomatoes](https://gardening.allwomenstalk.com/5-ways-to-grow-the-best-tomatoes/)
+- [5 Tips on Caring for Fish in the Garden](https://gardening.allwomenstalk.com/5-tips-on-caring-for-fish-in-the-garden/)
+- [worst smelling flower in the world](https://gardening.allwomenstalk.com/5-bad-smelling-plants-to-not-grow/)
 - [prettiest plants in the world](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
-- [5 Tips on Growing Daffodils ...](https://gardening.allwomenstalk.com/5-tips-on-growing-daffodils/)
+- [5 Tips on Making a Patio](https://gardening.allwomenstalk.com/5-tips-on-making-a-patio/)
 - [gardening](https://gardening.allwomenstalk.com/5-ways-to-motivate-yourself-to-make-a-garden/)
-- [5 Tips on Gardening in the City ...](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [5 Tips on Growing Daffodils](https://gardening.allwomenstalk.com/5-tips-on-growing-daffodils/)
+- [5 Tips on Gardening in the City](https://gardening.allwomenstalk.com/5-tips-on-gardening-in-the-city/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
 
 ## Site Information
 

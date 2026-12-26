@@ -1,12 +1,12 @@
 ---
-title: "5 Basic Herbs to Grow ..."
-description: "Lemon Balm; Catnip; Oregano; Thyme; Basil"
+title: "5 Basic Herbs to Grow"
+description: "Whether you are thinking about filling a large space with savory herbs or growing only a few in a planter in the kitchen window, there are some basic…"
 url: "https://gardening.allwomenstalk.com/5-basic-herbs-to-grow/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Basic Herbs to Grow ...
+# 5 Basic Herbs to Grow
 
 Whether you are thinking about filling a large space with savory herbs or growing only a few in a planter in the kitchen window, there are some basic herbs that are useful in just about any recipe. Here are 5 basic herbs to grow for culinary purposes.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Joi](https://www.flickr.com/photos/joi/2565214027/)
 
 ## Related Posts
 
-- [green onion landscaping](https://gardening.allwomenstalk.com/types-of-onions-to-grow/)
-- [5 Watering Tips for the Garden ...](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
-- [do hummingbirds like rhododendrons](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-hummingbirds/)
-- [7 Things You Must Have in a Garden ...](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
-- [what flowers do monarchs like](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-butterflies/)
-- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
-- [5 Tips on Growing Blueberries ...](https://gardening.allwomenstalk.com/tips-on-growing-blueberries-2/)
 - [cheap gardening supplies](https://gardening.allwomenstalk.com/5-tips-on-having-a-cheap-garden/)
-- [9 Tips for Growing Window Box Flowers ...](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
-- [5 Tips on Growing Bamboo …](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [9 Tips for Growing Window Box Flowers](https://gardening.allwomenstalk.com/tips-for-growing-window-box-flowers/)
+- [5 Tips on Growing Bamboo](https://gardening.allwomenstalk.com/tips-on-growing-bamboo/)
+- [summer garden ideas](https://gardening.allwomenstalk.com/ideas-for-a-summer-garden/)
+- [5 Watering Tips for the Garden](https://gardening.allwomenstalk.com/watering-tips-for-the-garden/)
+- [5 Tips on Growing Blueberries](https://gardening.allwomenstalk.com/tips-on-growing-blueberries-2/)
+- [green onion landscaping](https://gardening.allwomenstalk.com/types-of-onions-to-grow/)
+- [what flowers do monarchs like](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-butterflies/)
+- [do hummingbirds like rhododendrons](https://gardening.allwomenstalk.com/5-flowers-that-will-attract-hummingbirds/)
+- [7 Things You Must Have in a Garden](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Trees to Plant in Your Yard ..."
-description: "Weeping Willow; Peach Tree; Mimosa Tree; Bald Cypress; Japanese Maple"
+title: "5 Cool Trees to Plant in Your Yard"
+description: "Trees are fantastic additions to a lawn. They provide shade for visitors and animals and some even produce flowers that smell excellent."
 url: "https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Cool Trees to Plant in Your Yard ...
+# 5 Cool Trees to Plant in Your Yard
 
 Trees are fantastic additions to a lawn. They provide shade for visitors and animals and some even produce flowers that smell excellent. I’ve listed 5 cool trees to plant in your yard, so that you might reap the benefits that come with having such trees. Each one has an attribute that I feel makes it stand out in the crowd.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Riverside Dreamer](https://www.flickr.com/photos/riverside_dr
 
 ## Related Posts
 
-- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
-- [5 Amazing Ideas for a Backyard Garden ...](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
+- [5 Tips on Growing the Best Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Plants to Grow for Medical Help](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
+- [5 Tips on Making a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
+- [5 Gardening Ideas](https://gardening.allwomenstalk.com/5-gardening-ideas/)
+- [5 Cool Fall Plants](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
+- [5 Tips on Growing Herbs](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
+- [5 Amazing Ideas for a Backyard Garden](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
 - [lettuce planting tips](https://gardening.allwomenstalk.com/5-tips-on-growing-lettuce/)
-- [5 Tips on Growing Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
 - [growing orange trees](https://gardening.allwomenstalk.com/5-tips-on-growing-orange-trees/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
-- [5 Plants to Grow for Medical Help ...](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
-- [5 Cool Fall Plants ...](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
-- [5 Tips on Making a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
-- [5 Gardening Ideas ...](https://gardening.allwomenstalk.com/5-gardening-ideas/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Bushes to Have in Your Yard ...](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Bushes to Have in Your Yard](https://gardening.allwomenstalk.com/5-bushes-to-have-in-your-yard/)
 
 ## Site Information
 

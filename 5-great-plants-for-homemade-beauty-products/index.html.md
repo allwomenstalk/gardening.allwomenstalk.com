@@ -1,12 +1,12 @@
 ---
-title: "5 Great Plants for Homemade Beauty Products ..."
-description: "Cucumbers; Lemon Balm; Spearmint; Roses; Luffas"
+title: "5 Great Plants for Homemade Beauty Products"
+description: "I feel that most beauty products sold in stores are rather pricey. I also don't always know what each ingredient is."
 url: "https://gardening.allwomenstalk.com/5-great-plants-for-homemade-beauty-products/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Great Plants for Homemade Beauty Products ...
+# 5 Great Plants for Homemade Beauty Products
 
 I feel that most beauty products sold in stores are rather pricey. I also don't always know what each ingredient is. Making my own beauty products at home enables me to know what type of ingredients I'm using on my skin and where each one came from. If you think you'd like to make your own skin aids then take a look at the 5 great plants for homemade beauty products I've listed below.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [jver64](https://www.flickr.com/photos/jver64/2674552957/)
 
 ## Related Posts
 
-- [A Good Shave is Hard to Find ...](https://allwomenstalk.com/a-good-shave-is-hard-to-find-3/)
-- [Natural Winter Skin Care](https://allwomenstalk.com/natural-winter-skin-care-2/)
-- [oiled foot massage](https://allwomenstalk.com/foot-massage/)
-- [boscia body wash](https://allwomenstalk.com/review-boscia/)
-- [ivory soap girl](https://lifestyle.allwomenstalk.com/giveaway-contest-ivory-soap/)
 - [how long after a tattoo can you take a bubble bath](https://lifestyle.allwomenstalk.com/wonderfully-awesome-fall-bubble-baths/)
-- [REVIEW: Jergen's Natural Glow Face ...](https://allwomenstalk.com/review-jergens-natural-glow-face/)
-- [November Featured Designer - 360 Skin Care](https://allwomenstalk.com/november-featured-designer-360-skin-care/)
-- [Have Cleanser, Will Travel ...](https://allwomenstalk.com/have-cleanser-will-travel/)
+- [boscia body wash](https://allwomenstalk.com/review-boscia/)
+- [oiled foot massage](https://allwomenstalk.com/foot-massage/)
+- [ivory soap girl](https://lifestyle.allwomenstalk.com/giveaway-contest-ivory-soap/)
+- [REVIEW: Jergen's Natural Glow Face](https://allwomenstalk.com/review-jergens-natural-glow-face/)
 - [renewance](https://allwomenstalk.com/review-renewance-anti-aging-chemical-peel/)
-- [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
-- [5 Beauty Products to Own or Try ...](https://allwomenstalk.com/5-beauty-products-to-own-or-try/)
+- [Natural Winter Skin Care](https://allwomenstalk.com/natural-winter-skin-care-2/)
+- [A Good Shave is Hard to Find](https://allwomenstalk.com/a-good-shave-is-hard-to-find-3/)
+- [Have Cleanser, Will Travel](https://allwomenstalk.com/have-cleanser-will-travel/)
+- [November Featured Designer - 360 Skin Care](https://allwomenstalk.com/november-featured-designer-360-skin-care/)
+- [7 Recipes for Natural Homemade Facials](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
+- [5 Beauty Products to Own or Try](https://allwomenstalk.com/5-beauty-products-to-own-or-try/)
 
 ## Site Information
 

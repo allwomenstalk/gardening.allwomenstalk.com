@@ -1,12 +1,12 @@
 ---
-title: "7 Oh-so-Pretty Perennials to Plant Right Now ..."
-description: "The Prettiest Peonies; Brilliant Blanket Flowers; Sweet Hollyhocks; Irrepressible Irises; Higher Maintenance Hydrangeas"
+title: "7 Oh-so-Pretty Perennials to Plant Right Now"
+description: "Since Heather and I just planted a bunch of extremely pretty perennials around our new home, I've finally been bit by the gardening bug."
 url: "https://gardening.allwomenstalk.com/pretty-perennials-to-plant-right-now/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Oh\-so\-Pretty Perennials to Plant Right Now ...
+# 7 Oh\-so\-Pretty Perennials to Plant Right Now
 
 Since Heather and I just planted a bunch of extremely pretty perennials around our new home, I've finally been bit by the gardening bug. There are so many gorgeous perennials that bloom every single year, it's impossible to list all of them. Since I'm very much a novice gardener, I'm listing all of my top favorites, but I'd love for you to share all of your opinions on pretty perennials after hearing about mine, so we can all discover new flowers to plant!
 
@@ -59,18 +59,18 @@ sunset.com_
 
 ## Related Posts
 
+- [succulent woman meaning](https://gardening.allwomenstalk.com/adorable-succulents-to-get-your-hands-on/)
 - [replanting daisies](https://gardening.allwomenstalk.com/wonderful-tips-for-growing-gerbera-daisies/)
 - [summer gardening tips](https://gardening.allwomenstalk.com/must-know-gardening-tips-for-the-summer/)
-- [paris stylo smoky shadow garde](https://gardening.allwomenstalk.com/beautiful-smelling-plants-to-have-in-your-yard/)
-- [how to keep the rainforest safe when visiting it](https://lifestyle.allwomenstalk.com/ways-you-can-help-protect-the-rainforest/)
-- [flowers work](https://lifestyle.allwomenstalk.com/simple-tricks-i-learned-from-working-at-a-flower-shop/)
-- [cool it spice](https://gardening.allwomenstalk.com/cool-things-you-can-do-to-spice-up-your-yard/)
 - [alison pest control](https://gardening.allwomenstalk.com/natural-pest-control-methods-for-your-garden/)
+- [cool it spice](https://gardening.allwomenstalk.com/cool-things-you-can-do-to-spice-up-your-yard/)
+- [paris stylo smoky shadow garde](https://gardening.allwomenstalk.com/beautiful-smelling-plants-to-have-in-your-yard/)
 - [easy herb to grow](https://food.allwomenstalk.com/luscious-herbs-you-can-grow-right-in-your-kitchen/)
-- [succulent woman meaning](https://gardening.allwomenstalk.com/adorable-succulents-to-get-your-hands-on/)
+- [flowers work](https://lifestyle.allwomenstalk.com/simple-tricks-i-learned-from-working-at-a-flower-shop/)
+- [how to keep the rainforest safe when visiting it](https://lifestyle.allwomenstalk.com/ways-you-can-help-protect-the-rainforest/)
 - [flowers that symbolize forgiveness](https://gardening.allwomenstalk.com/common-flowers-and-their-meanings/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Cool Fall Plants ...](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Cool Fall Plants](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
 
 ## Site Information
 

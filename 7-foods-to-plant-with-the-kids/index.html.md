@@ -1,12 +1,12 @@
 ---
-title: "7 Foods to Plant with the Kids ..."
-description: "Herbs; Lettuce; Potatoes; Pumpkins; Carrots"
+title: "7 Foods to Plant with the Kids"
+description: "Gardening with your kids is a great idea. Doing so presents a way for your family to do something together, and it will teach the children a lot."
 url: "https://gardening.allwomenstalk.com/7-foods-to-plant-with-the-kids/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Foods to Plant with the Kids ...
+# 7 Foods to Plant with the Kids
 
 Gardening with your kids is a great idea. Doing so presents a way for your family to do something together, and it will teach the children a lot. Without question, however, some fruits, vegetables, and other plants are more fun than others. Here’s a look at some of the foods to plant with the kids that will create some fun for everyone.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Downing Street](https://www.flickr.com/photos/downingstreet/3
 
 ## Related Posts
 
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
-- [8 Tips on Dealing with an Epileptic Child ...](https://health.allwomenstalk.com/tips-on-dealing-with-an-epileptic-child/)
-- [crafty ideas](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
-- [7 Ways to Encourage Your Children to Be Fit ...](https://health.allwomenstalk.com/ways-to-encourage-your-children-to-be-fit/)
-- [good influences](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
+- [7 Tips on Preventing Childhood Obesity.](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
+- [7 Ways to Encourage Your Children to Be Fit](https://health.allwomenstalk.com/ways-to-encourage-your-children-to-be-fit/)
+- [8 Tips on Dealing with an Epileptic Child](https://health.allwomenstalk.com/tips-on-dealing-with-an-epileptic-child/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
 - [fun kids food](https://lifestyle.allwomenstalk.com/fun-ways-kids-can-eat-their-food/)
+- [good influences](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
+- [6 Ways to Get Kids Excited about Going Back to School](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
+- [crafty ideas](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
 - [wii game for 4 year old](https://lifestyle.allwomenstalk.com/active-wii-games-for-kids/)
-- [7 Tips on Preventing Childhood Obesity. ...](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
-- [8 Tips to Help Kids Cope with Losing a Pet ...](https://lifestyle.allwomenstalk.com/tips-to-help-kids-cope-with-losing-a-pet/)
-- [6 Ways to Get Kids Excited about Going Back to Sch...](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Plants That Go with the Fall ...](https://gardening.allwomenstalk.com/5-plants-that-go-with-the-fall/)
+- [8 Tips to Help Kids Cope with Losing a Pet](https://lifestyle.allwomenstalk.com/tips-to-help-kids-cope-with-losing-a-pet/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Plants That Go with the Fall](https://gardening.allwomenstalk.com/5-plants-that-go-with-the-fall/)
 
 ## Site Information
 

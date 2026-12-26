@@ -1,12 +1,12 @@
 ---
-title: "Alternatives to Needing Dirt for Gardening ..."
-description: "Clay Granules; Gelling Powder; White Styrofoam; Sphagnum Moss; Lava Rock"
+title: "Alternatives to Needing Dirt for Gardening"
+description: "I remember the first time that I worked in a green house and found out that it wasn’t necessary to have dirt to grow plants."
 url: "https://gardening.allwomenstalk.com/alternatives-to-needing-dirt-for-gardening/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# Alternatives to Needing Dirt for Gardening ...
+# Alternatives to Needing Dirt for Gardening
 
 I remember the first time that I worked in a green house and found out that it wasn’t necessary to have dirt to grow plants. I thought this was a fascinating! I’ve always enjoyed having a garden, even when I used to live in the city. Thanks to the following alternatives to needing dirt for gardening that I’ve mentioned below, I’ve been able to have a garden no matter where I lived.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [claycraft](https://www.flickr.com/photos/claycraft/4448561700
 
 ## Related Posts
 
-- [5 Reasons to Make a Spring Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-make-a-spring-garden/)
-- [5 Tips on Caring for Jasmine Bushes ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-jasmine-bushes/)
-- [5 Tips on Growing Bromeliads ...](https://gardening.allwomenstalk.com/5-tips-on-growing-bromeliads/)
+- [Top 6 Cactus Plants to Have](https://gardening.allwomenstalk.com/top-6-cactus-plants-to-have/)
+- [5 Reasons to Make a Spring Garden](https://gardening.allwomenstalk.com/5-reasons-to-make-a-spring-garden/)
+- [5 Garden Tips from Me to You](https://gardening.allwomenstalk.com/5-garden-tips-from-me-to-you/)
 - [keep pests out of garden](https://gardening.allwomenstalk.com/5-ways-to-keep-pests-out-of-your-garden/)
+- [5 Tips on Growing Bromeliads](https://gardening.allwomenstalk.com/5-tips-on-growing-bromeliads/)
+- [5 Tips on Caring for Jasmine Bushes](https://gardening.allwomenstalk.com/5-tips-on-caring-for-jasmine-bushes/)
+- [sweet potatoes closet](https://gardening.allwomenstalk.com/5-tips-on-growing-sweet-potatoes/)
 - [relighting a pre lit christmas tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-christmas-tree/)
 - [how to talk to squirrels](https://gardening.allwomenstalk.com/5-ways-to-attract-squirrels-to-the-garden/)
-- [Top 6 Cactus Plants to Have ...](https://gardening.allwomenstalk.com/top-6-cactus-plants-to-have/)
-- [5 Garden Tips from Me to You ...](https://gardening.allwomenstalk.com/5-garden-tips-from-me-to-you/)
-- [sweet potatoes closet](https://gardening.allwomenstalk.com/5-tips-on-growing-sweet-potatoes/)
 - [coffee plant safe for cats](https://gardening.allwomenstalk.com/5-plants-safe-for-cats/)
-- [Best Plants for Patio Gardening ...](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
-- [5 Things You Need to Start Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
+- [Best Plants for Patio Gardening](https://gardening.allwomenstalk.com/best-plants-for-patio-gardening/)
+- [5 Things You Need to Start Your Garden](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
 
 ## Site Information
 

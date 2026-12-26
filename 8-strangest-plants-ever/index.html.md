@@ -1,12 +1,12 @@
 ---
-title: "8 Strangest Plants Ever ..."
-description: "Amorphophallus Titanum: the Corpse Flower; Amorphophallus: Misshapen Penis Plant; Rafflesia Arnoldii: Corpse Plant; Codariocalyx Motorius: Dancing Grass"
+title: "8 Strangest Plants Ever"
+description: "What is the first thing you think about when somebody mentions plants? Tasty fruits?"
 url: "https://gardening.allwomenstalk.com/8-strangest-plants-ever/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Strangest Plants Ever ...
+# 8 Strangest Plants Ever
 
 What is the first thing you think about when somebody mentions plants? Tasty fruits? Beautiful, great-smelling flowers? Well, we all know not all plants look or smell great but this post will show you exactly how strange, foul-smelling and odd the plants can get. Let me introduce my top 8 weirdest creations the Mother Nature has came up with:
 
@@ -48,18 +48,18 @@ Top Photo Credit: [Paul J. Morris](https://www.flickr.com/photos/aa3sd/478678039
 
 ## Related Posts
 
-- [5 Good Fragrant Plants ...](https://gardening.allwomenstalk.com/5-good-fragrant-plants/)
-- [5 Tips on Growing Snapdragons ...](https://gardening.allwomenstalk.com/tips-on-growing-snapdragons/)
-- [5 Trees Perfect for Container Gardens ...](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
-- [5 Reminders on Preparing the Garden for Spring ...](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
-- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
+- [7 Tips on Growing Watermelons](https://gardening.allwomenstalk.com/7-tips-on-growing-watermelons/)
+- [5 Good Fragrant Plants](https://gardening.allwomenstalk.com/5-good-fragrant-plants/)
 - [what are the easiest wildflowers to grow](https://gardening.allwomenstalk.com/wildflowers-that-are-easy-to-grow/)
+- [5 Tips on Growing Snapdragons](https://gardening.allwomenstalk.com/tips-on-growing-snapdragons/)
+- [hardy hedges](https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/)
+- [5 Trees Perfect for Container Gardens](https://gardening.allwomenstalk.com/trees-perfect-for-container-gardens/)
+- [5 Reminders on Preparing the Garden for Spring](https://gardening.allwomenstalk.com/5-reminders-on-preparing-the-garden-for-spring/)
 - [vegetable garden ideas](https://gardening.allwomenstalk.com/7-vegetable-garden-ideas/)
 - [thin radishes](https://gardening.allwomenstalk.com/5-tips-on-growing-radishes/)
-- [7 Tips on Growing Watermelons ...](https://gardening.allwomenstalk.com/7-tips-on-growing-watermelons/)
-- [hardy hedges](https://gardening.allwomenstalk.com/kinds-of-hardy-hedges/)
-- [5 Poisonous Plants ...](https://gardening.allwomenstalk.com/5-poisonous-plants/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [tulip tree sap](https://gardening.allwomenstalk.com/5-tips-on-growing-tulip-trees/)
+- [5 Poisonous Plants](https://gardening.allwomenstalk.com/5-poisonous-plants/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

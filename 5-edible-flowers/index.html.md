@@ -1,12 +1,12 @@
 ---
-title: "5 Edible Flowers ..."
-description: "Violet; Calendula; Bachelor’s Button; Primrose; Nasturtiums"
+title: "5 Edible Flowers"
+description: "I love being able to grow flowers that not only look good, but that are edible as well."
 url: "https://gardening.allwomenstalk.com/5-edible-flowers/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-10-06"
 ---
 
-# 5 Edible Flowers ...
+# 5 Edible Flowers
 
 I love being able to grow flowers that not only look good, but that are edible as well. I’ve listed 5 edible flowers below so you can grow some of these tasty flowers in your own garden. Many of these look great in a window box, which would also make them more accessible when you want to add a few to a dinner salad or entrée.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Marko_K](https://goo.gl/pj8uVO)
 
 ## Related Posts
 
-- [lettuce planting tips](https://gardening.allwomenstalk.com/5-tips-on-growing-lettuce/)
-- [5 Gardening Ideas ...](https://gardening.allwomenstalk.com/5-gardening-ideas/)
-- [5 Cool Fall Plants ...](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
-- [5 Tips on Making a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
-- [5 Tips on Growing Herbs ...](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
 - [cool trees to grow](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Tips on Growing the Best Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
-- [5 Amazing Ideas for a Backyard Garden ...](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
-- [5 Plants to Grow for Medical Help ...](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Tips on Growing the Best Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-the-best-tomatoes/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Plants to Grow for Medical Help](https://gardening.allwomenstalk.com/5-plants-to-grow-for-medical-help/)
+- [5 Tips on Making a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
+- [5 Gardening Ideas](https://gardening.allwomenstalk.com/5-gardening-ideas/)
+- [5 Cool Fall Plants](https://gardening.allwomenstalk.com/5-cool-fall-plants/)
+- [5 Tips on Growing Herbs](https://gardening.allwomenstalk.com/5-tips-on-growing-herbs/)
+- [5 Amazing Ideas for a Backyard Garden](https://gardening.allwomenstalk.com/5-amazing-ideas-for-a-backyard-garden/)
+- [lettuce planting tips](https://gardening.allwomenstalk.com/5-tips-on-growing-lettuce/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 

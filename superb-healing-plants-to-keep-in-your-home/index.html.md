@@ -1,12 +1,12 @@
 ---
-title: "5 Superb Healing Plants to Keep in Your Home ..."
-description: "Aloe Vera; Lemon Balm; Lavender; Chilli; Mint"
+title: "5 Superb Healing Plants to Keep in Your Home"
+description: "It’s fair to say that in this modern age of medicine we are pretty much sorted on the medicinal front."
 url: "https://gardening.allwomenstalk.com/superb-healing-plants-to-keep-in-your-home/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 5 Superb Healing Plants to Keep in Your Home ...
+# 5 Superb Healing Plants to Keep in Your Home
 
 It’s fair to say that in this modern age of medicine we are pretty much sorted on the medicinal front. There is a pill or cure for pretty much any common ailment that can be bought over the counter at a pharmacy, but that doesn’t mean that some of the old fashioned, traditional remedies aren’t still worth knowing about. It can sometimes be nice to take a more holistic approach to things. These are 5 superb **healing plants** to keep in your home!
 
@@ -42,18 +42,18 @@ We all know that [mint](https://www.healthline.com/nutrition/mint-benefits) is a
 
 ## Related Posts
 
-- [6 Ways to Detox That do Not Involve Giving Anythin...](https://health.allwomenstalk.com/ways-to-detox-that-do-not-involve-giving-anything-up/)
-- [Natural Treatments for Back Pain You're Going to L...](https://health.allwomenstalk.com/natural-treatments-for-back-pain/)
-- [Effective Ways to Keep Yourself from Being Exposed...](https://allwomenstalk.com/keep-safe-from-airborne-harmful-particles/)
-- [Homemade Coconut Oil Toothpaste ...](https://beauty.allwomenstalk.com/homemade-coconut-oil-toothpaste/)
-- [4 Alternative Therapies and Treatments for Cancer ...](https://health.allwomenstalk.com/alternative-therapies-and-treatments-for-cancer/)
-- [6 Eco-Friendly Ways to Quit Smoking ...](https://health.allwomenstalk.com/eco-friendly-ways-to-quit-smoking/)
-- [Natural Ways to Reduce Menstrual Cramps ...](https://health.allwomenstalk.com/natural-ways-to-reduce-menstrual-cramps/)
-- [Top Ways to Easily Check Your Body Temperature ...](https://allwomenstalk.com/ways-to-easily-check-body-temperature/)
-- [6 Annoying Daily Problems Cannabidiol Oil Can Help...](https://allwomenstalk.com/cannabidiol-oil-helps-with-these-problems/)
-- [How to Avoid the Doctor during COVID ...](https://allwomenstalk.com/how-to-avoid-the-doctor-during-covid/)
-- [5 Cool Trees to Plant in Your Yard ...](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [6 Ways to Detox That do Not Involve Giving Anything up](https://health.allwomenstalk.com/ways-to-detox-that-do-not-involve-giving-anything-up/)
+- [Natural Treatments for Back Pain You're Going to Love](https://health.allwomenstalk.com/natural-treatments-for-back-pain/)
+- [Natural Ways to Reduce Menstrual Cramps](https://health.allwomenstalk.com/natural-ways-to-reduce-menstrual-cramps/)
+- [Homemade Coconut Oil Toothpaste](https://beauty.allwomenstalk.com/homemade-coconut-oil-toothpaste/)
+- [4 Alternative Therapies and Treatments for Cancer](https://health.allwomenstalk.com/alternative-therapies-and-treatments-for-cancer/)
+- [6 Annoying Daily Problems Cannabidiol Oil Can Help You with](https://allwomenstalk.com/cannabidiol-oil-helps-with-these-problems/)
+- [6 Eco-Friendly Ways to Quit Smoking](https://health.allwomenstalk.com/eco-friendly-ways-to-quit-smoking/)
+- [How to Avoid the Doctor during COVID](https://allwomenstalk.com/how-to-avoid-the-doctor-during-covid/)
+- [Top Ways to Easily Check Your Body Temperature](https://allwomenstalk.com/ways-to-easily-check-body-temperature/)
+- [Effective Ways to Keep Yourself from Being Exposed to Harmful Airborne Particles](https://allwomenstalk.com/keep-safe-from-airborne-harmful-particles/)
+- [5 Cool Trees to Plant in Your Yard](https://gardening.allwomenstalk.com/5-cool-trees-to-plant-in-your-yard/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
 
 ## Site Information
 

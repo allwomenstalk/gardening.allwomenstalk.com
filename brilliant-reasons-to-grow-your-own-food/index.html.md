@@ -1,12 +1,12 @@
 ---
-title: "7 Brilliant Reasons to Grow Your Own Food ..."
-description: "You Get a Great Workout without Even Noticing It; You Can Say Goodbye to Chemicals; Fresh, Homegrown Fruits and Veggies Are Delicious!"
+title: "7 Brilliant Reasons to Grow Your Own Food"
+description: "You don’t have to be retired nor have gardening as a major hobby to know there are some most excellent reasons to grow your own food."
 url: "https://gardening.allwomenstalk.com/brilliant-reasons-to-grow-your-own-food/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Brilliant Reasons to Grow Your Own Food ...
+# 7 Brilliant Reasons to Grow Your Own Food
 
 You don’t have to be retired nor have gardening as a major hobby to know there are some most excellent reasons to grow your own food. It is becoming quite the trendy thing to do in both the UK and USA. More and more of us are waking up to the issues of highly processed foods, supermarket standards that keep prices high (did you know that supermarkets will only buy veggies within certain lengths and of uniform shapes?), lack of seasonality, food miles and agricultural methods. If you want to jump on this great craze, I hope I can convince you with some of the most compelling reasons to grow your own food. Read on my green-fingered friends.
 
@@ -44,16 +44,16 @@ I wish I had enough space to grow my own food properly. I do it on a small scale
 
 - [plants for a winter garden](https://gardening.allwomenstalk.com/fabulous-plants-for-a-winter-garden/)
 - [indoor healing plants](https://gardening.allwomenstalk.com/herbs-that-are-easy-to-grow-indoors/)
-- [7 Ways to Keep Your Hands from Drying out during G...](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
-- [9 Awesome Herbs and What You Can do with Them ...](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
-- [9 Amazing Gardening Tips for Newbies ...](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
-- [7 Plants That Keep Pests Away ...](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
+- [9 Awesome Herbs and What You Can do with Them](https://food.allwomenstalk.com/awesome-herbs-and-what-you-can-do-with-them/)
+- [7 Ways to Keep Your Hands from Drying out during Gardening](https://gardening.allwomenstalk.com/ways-to-keep-your-hands-from-drying-out-during-gardening/)
+- [9 Amazing Gardening Tips for Newbies](https://gardening.allwomenstalk.com/amazing-gardening-tips-for-newbies/)
+- [7 Plants That Keep Pests Away](https://gardening.allwomenstalk.com/plants-that-keep-pests-away/)
+- [7 Ways to Maintain Your Garden All Year](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
+- [7 anti-Aging Tricks to Keep in Mind While Gardening](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
+- [7 Techniques for Making Produce Last](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
 - [great gardening tips for spring](https://gardening.allwomenstalk.com/great-gardening-tips-for-a-gorgeous-spring-garden/)
-- [7 Techniques for Making Produce Last ...](https://food.allwomenstalk.com/techniques-for-making-produce-last/)
-- [7 anti-Aging Tricks to Keep in Mind While Gardenin...](https://gardening.allwomenstalk.com/anti-aging-tricks-to-keep-in-mind-while-gardening/)
-- [7 Ways to Maintain Your Garden All Year ...](https://gardening.allwomenstalk.com/ways-to-maintain-your-garden-all-year/)
-- [6 Herbs You Can Grow in Your Kitchen Garden ...](https://gardening.allwomenstalk.com/8-herbs-you-can-grow-in-your-kitchen-garden/)
-- [5 Reasons to Buy Seeds from Heirloom Plants ...](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
+- [6 Herbs You Can Grow in Your Kitchen Garden](https://gardening.allwomenstalk.com/8-herbs-you-can-grow-in-your-kitchen-garden/)
+- [5 Reasons to Buy Seeds from Heirloom Plants](https://gardening.allwomenstalk.com/5-reasons-to-buy-seeds-from-heirloom-plants/)
 
 ## Site Information
 

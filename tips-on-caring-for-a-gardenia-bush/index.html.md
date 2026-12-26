@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Caring for a Gardenia Bush ..."
-description: "Keep the Temperature around a Constant 70 Degrees; Place the Bush in an Area with Partial Shade; Fertilize Once a Month during Spring and Summer"
+title: "5 Tips on Caring for a Gardenia Bush"
+description: "Gardenia bushes can be planted outside or kept trimmed back for a smaller container plant that can easily be placed on a patio."
 url: "https://gardening.allwomenstalk.com/tips-on-caring-for-a-gardenia-bush/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 5 Tips on Caring for a Gardenia Bush ...
+# 5 Tips on Caring for a Gardenia Bush
 
 Gardenia bushes can be planted outside or kept trimmed back for a smaller container plant that can easily be placed on a patio. They produce the most amazingly fragrant flowers and add a bit of elegance to an area. If you’ve recently purchased one of these lovely bushes and need to know how to take care of it properly, then feel free to use the 5 tips on caring for a gardenia bush.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [I'mMurphy'sLaw](https://www.flickr.com/photos/14478005@N03/26
 
 ## Related Posts
 
-- [aesthetic home garden](https://gardening.allwomenstalk.com/5-tips-for-a-better-home-garden/)
-- [variety of coleus](https://gardening.allwomenstalk.com/types-of-coleus-for-accents-in-a-garden/)
-- [5 Tips on Planting Bulbs …](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
-- [5 Common Plant Diseases in Your Garden ...](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
-- [10 Must Have Herbs in the House ...](https://gardening.allwomenstalk.com/10-must-have-herbs-in-the-house/)
-- [caring for bleeding hearts](https://gardening.allwomenstalk.com/5-tips-on-caring-for-bleeding-hearts/)
+- [5 Must-have Items for Gardening](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
+- [5 Annuals to Add Color to Your Garden](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
+- [5 Great Accent Plants for a Flowerbed](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
 - [best fungicide for yucca plant](https://gardening.allwomenstalk.com/tips-on-raising-a-yucca-plant/)
-- [5 Great Accent Plants for a Flowerbed ...](https://gardening.allwomenstalk.com/great-accent-plants-for-a-flowerbed/)
-- [5 Annuals to Add Color to Your Garden ...](https://gardening.allwomenstalk.com/annuals-to-add-color-to-your-garden/)
-- [5 Must-have Items for Gardening ...](https://gardening.allwomenstalk.com/must-have-items-for-gardening/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Keeping the Garden Beautiful ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
+- [5 Common Plant Diseases in Your Garden](https://gardening.allwomenstalk.com/common-plant-diseases-in-your-garden/)
+- [variety of coleus](https://gardening.allwomenstalk.com/types-of-coleus-for-accents-in-a-garden/)
+- [aesthetic home garden](https://gardening.allwomenstalk.com/5-tips-for-a-better-home-garden/)
+- [10 Must Have Herbs in the House](https://gardening.allwomenstalk.com/10-must-have-herbs-in-the-house/)
+- [caring for bleeding hearts](https://gardening.allwomenstalk.com/5-tips-on-caring-for-bleeding-hearts/)
+- [5 Tips on Planting Bulbs](https://gardening.allwomenstalk.com/tips-on-planting-bulbs/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Keeping the Garden Beautiful](https://gardening.allwomenstalk.com/5-tips-on-keeping-the-garden-beautiful/)
 
 ## Site Information
 

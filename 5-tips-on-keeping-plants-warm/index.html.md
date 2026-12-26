@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Keeping Plants Warm ..."
-description: "Block out Drafts; Turn on a Small Heater; Radiate Heat to Plants via Water; Use an Old Heating Pad to Keep Soil Warm; Install Heat Lamps"
+title: "5 Tips on Keeping Plants Warm"
+description: "All my plants that can’t stand the cold weather get brought into the kitchen for the winter. I have to make sure that they stay warm."
 url: "https://gardening.allwomenstalk.com/5-tips-on-keeping-plants-warm/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Tips on Keeping Plants Warm ...
+# 5 Tips on Keeping Plants Warm
 
 All my plants that can’t stand the cold weather get brought into the kitchen for the winter. I have to make sure that they stay warm. If the temperature in the kitchen falls below a comfortable level, I know right away because the leaves start falling off of most of my plants. Here are 5 tips on keeping plants warm during the winter. Some tips are for indoor plants and others are for outdoor plants.
 
@@ -37,17 +37,17 @@ Top Photo Credit: [Chrisser](https://www.flickr.com/photos/chrisser/2516067553/)
 ## Related Posts
 
 - [vine maintenance](https://gardening.allwomenstalk.com/5-tips-on-maintaining-vines/)
-- [types of garden fertilizer](https://gardening.allwomenstalk.com/5-types-of-fertilizer-to-use-in-your-garden/)
-- [5 Tips on Caring for Your Garden during the Cold ....](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
-- [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
-- [5 Garden Tips for Cucumbers ...](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
-- [5 Tips on Giving Your Garden More Love ...](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
-- [5 of My Favorite Flowers ...](https://gardening.allwomenstalk.com/5-of-my-favorite-flowers/)
+- [5 of My Favorite Flowers](https://gardening.allwomenstalk.com/5-of-my-favorite-flowers/)
 - [does bougainvillea like coffee grounds](https://gardening.allwomenstalk.com/5-green-thumb-tips/)
-- [5 Ideas for the Perfect Koi Garden That is Healthy...](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
+- [types of garden fertilizer](https://gardening.allwomenstalk.com/5-types-of-fertilizer-to-use-in-your-garden/)
+- [5 Ideas for the Perfect Koi Garden That is Healthy](https://gardening.allwomenstalk.com/5-ideas-for-the-perfect-koi-garden-that-is-healthy/)
+- [5 Garden Tips for Cucumbers](https://gardening.allwomenstalk.com/5-garden-tips-for-cucumbers/)
+- [5 Tips on Giving Your Garden More Love](https://gardening.allwomenstalk.com/5-tips-on-giving-your-garden-more-love/)
+- [when to harvest tomatoes](https://gardening.allwomenstalk.com/5-tips-on-harvesting-tomatoes/)
+- [5 Tips on Caring for Your Garden during the Cold](https://gardening.allwomenstalk.com/5-tips-on-caring-for-your-garden-during-the-cold/)
 - [backyard gardening tips](https://gardening.allwomenstalk.com/5-tips-on-backyard-gardening/)
-- [How to Keep Your Plants Warm during the Winter ...](https://gardening.allwomenstalk.com/how-to-keep-your-plants-warm-during-the-winter/)
-- [5 Tips on Keeping Bugs out of the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
+- [How to Keep Your Plants Warm during the Winter](https://gardening.allwomenstalk.com/how-to-keep-your-plants-warm-during-the-winter/)
+- [5 Tips on Keeping Bugs out of the Garden](https://gardening.allwomenstalk.com/5-tips-on-keeping-bugs-out-of-the-garden/)
 
 ## Site Information
 

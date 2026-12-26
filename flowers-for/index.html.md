@@ -1,12 +1,12 @@
 ---
-title: "5 Flowers for 2011 ..."
-description: "Mexican Evening Primrose; Chocolate Flower; Catawba Rhododendron; Lantana; Ozark Sundrop"
+title: "5 Flowers for 2011"
+description: "I start planning my spring flower garden the moment I get a new gardening catalog in the mail."
 url: "https://gardening.allwomenstalk.com/flowers-for/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 5 Flowers for 2011 ...
+# 5 Flowers for 2011
 
 I start planning my spring flower garden the moment I get a new gardening catalog in the mail. I just got the first one last week and the pages are already dog eared with my favorites flowers clearly marked on each tattered page. If you are looking for ideas on new plants for your spring garden, here are 5 flowers for 2011 that you might enjoy.
 
@@ -36,18 +36,18 @@ Top Photo Credit: _oldmantravels_
 
 ## Related Posts
 
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [hair trends 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
-- [prada 2011 collection](https://fashion.allwomenstalk.com/hot-new-items-from-the-prada-cruise-collection/)
-- [2006 trends](https://allwomenstalk.com/trendy-year-wrap-up/)
-- [Beach Trends- Nautical ...](https://allwomenstalk.com/beach-trends-nautical/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/accessories-for-spring/)
-- [Spring Fashion Trend: Beige Leather ...](https://fashion.allwomenstalk.com/spring-fashion-trend-beige-leather/)
 - [food trends 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [hair trends 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
+- [8 Essential Jewelry Fashions for 2012](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
 - [fashion of 2007](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
-- [8 Essential Jewelry Fashions for 2012 ...](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
-- [5 Cool Flowers ...](https://gardening.allwomenstalk.com/5-cool-flowers/)
-- [5 Beautiful Plants for a Garden ...](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
+- [2006 trends](https://allwomenstalk.com/trendy-year-wrap-up/)
+- [Beach Trends- Nautical](https://allwomenstalk.com/beach-trends-nautical/)
+- [Spring Fashion Trend: Beige Leather](https://fashion.allwomenstalk.com/spring-fashion-trend-beige-leather/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/accessories-for-spring/)
+- [prada 2011 collection](https://fashion.allwomenstalk.com/hot-new-items-from-the-prada-cruise-collection/)
+- [5 Cool Flowers](https://gardening.allwomenstalk.com/5-cool-flowers/)
+- [5 Beautiful Plants for a Garden](https://gardening.allwomenstalk.com/5-beautiful-plants-for-a-garden/)
 
 ## Site Information
 

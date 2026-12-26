@@ -1,12 +1,12 @@
 ---
-title: "5 Flowers That Will Attract Hummingbirds ..."
-description: "Lilac; Rhododendron; Columbine; Hollyhock; Trumpet Vine"
+title: "5 Flowers That Will Attract Hummingbirds"
+description: "Who doesn’t enjoy seeing hummingbirds flit around their flower garden? These amazing little birds keep me entertained for hours."
 url: "https://gardening.allwomenstalk.com/5-flowers-that-will-attract-hummingbirds/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 5 Flowers That Will Attract Hummingbirds ...
+# 5 Flowers That Will Attract Hummingbirds
 
 Who doesn’t enjoy seeing hummingbirds flit around their flower garden? These amazing little birds keep me entertained for hours. I like to watch them speed through my flower garden and come to a screeching halt above one that attracts their attention. I’ve made a list below of 5 flowers that will attract hummingbirds to your garden.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [mojavegirl](https://www.flickr.com/photos/mojavegirl1216/2477
 
 ## Related Posts
 
-- [best pitch fork for mulch](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
-- [7 Things You Must Have in a Garden ...](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
+- [7 Things You Must Have in a Garden](https://gardening.allwomenstalk.com/7-things-you-must-have-in-a-garden/)
 - [angel trumpet plant care](https://gardening.allwomenstalk.com/5-tips-on-growing-angels-trumpet/)
-- [5 Fast Growing Trees ...](https://gardening.allwomenstalk.com/fast-growing-trees/)
-- [5 Nice Perennial Plants ...](https://gardening.allwomenstalk.com/5-nice-perennial-plants/)
-- [5 Ways Gardening Relieves Stress ...](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
-- [5 Tips on Caring for an Indoor Tree ...](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
-- [5 of My Favorite Plants ...](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
-- [The 5 Best Flowers for Dried Arrangements …](https://gardening.allwomenstalk.com/the-best-flowers-for-dried-arrangements/)
-- [5 Ways to Protect Emerging Plants from Damage ...](https://gardening.allwomenstalk.com/ways-to-protect-emerging-plants-from-damage/)
-- [5 Prettiest Plants to Have in Your Garden ...](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
-- [5 Tips on Planting Flowers ...](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
+- [5 Nice Perennial Plants](https://gardening.allwomenstalk.com/5-nice-perennial-plants/)
+- [The 5 Best Flowers for Dried Arrangements](https://gardening.allwomenstalk.com/the-best-flowers-for-dried-arrangements/)
+- [5 Ways to Protect Emerging Plants from Damage](https://gardening.allwomenstalk.com/ways-to-protect-emerging-plants-from-damage/)
+- [5 Fast Growing Trees](https://gardening.allwomenstalk.com/fast-growing-trees/)
+- [5 Tips on Caring for an Indoor Tree](https://gardening.allwomenstalk.com/tips-on-caring-for-an-indoor-tree/)
+- [5 Ways Gardening Relieves Stress](https://gardening.allwomenstalk.com/ways-gardening-relieves-stress/)
+- [5 of My Favorite Plants](https://gardening.allwomenstalk.com/5-of-my-favorite-plants/)
+- [best pitch fork for mulch](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
+- [5 Prettiest Plants to Have in Your Garden](https://gardening.allwomenstalk.com/5-prettiest-plants-to-have-in-your-garden/)
+- [5 Tips on Planting Flowers](https://gardening.allwomenstalk.com/5-tips-on-planting-flowers/)
 
 ## Site Information
 

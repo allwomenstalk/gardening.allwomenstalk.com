@@ -1,12 +1,12 @@
 ---
-title: "5 Facts on Roses ..."
-description: "60 Percent of the Roses Grown in the US Come from California; The Oldest Rose Exists in Germany; Roses Are Mentioned in Mythological Texts"
+title: "5 Facts on Roses"
+description: "I found these 5 facts on roses to be some pretty interesting ones, so I thought I’d share them with you."
 url: "https://gardening.allwomenstalk.com/5-facts-on-roses/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Facts on Roses ...
+# 5 Facts on Roses
 
 I found these 5 facts on roses to be some pretty interesting ones, so I thought I’d share them with you. People know how beautiful and elegant roses are, but I bet they don’t know some of the facts that are listed below! They are just a set of fun ones that you might enjoy reading and passing on to friends too.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [Haz Da Nikonian](https://www.flickr.com/photos/hazsco/2824550
 
 ## Related Posts
 
-- [facts about myth](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
-- [7 Amazing Facts about Your Sense of Smell ...](https://health.allwomenstalk.com/amazing-facts-about-your-sense-of-smell/)
-- [9 Uncommon Facts about the Human Body ...](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
-- [who is tiffany from tiffany and co](https://jewelry.allwomenstalk.com/7-interesting-facts-about-tiffany-co-you-may-not-know/)
-- [harry potter book facts you didn't know](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
-- [cool and interesting facts about diamonds](https://jewelry.allwomenstalk.com/unique-facts-about-diamonds-you-did-not-know/)
-- [7 Facts on Breasts ...](https://health.allwomenstalk.com/7-facts-on-breasts/)
 - [ladybug description](https://gardening.allwomenstalk.com/facts-on-the-ladybug/)
-- [7 Things You Didn't Know about Parasites ...](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
-- [7 Facts about Coffee ...](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
-- [5 Facts on DNA ...](https://twilight.allwomenstalk.com/5-facts-on-dna/)
-- [5 Facts on Chi ...](https://twilight.allwomenstalk.com/5-facts-on-chi/)
+- [7 Facts on Breasts](https://health.allwomenstalk.com/7-facts-on-breasts/)
+- [7 Amazing Facts about Your Sense of Smell](https://health.allwomenstalk.com/amazing-facts-about-your-sense-of-smell/)
+- [9 Uncommon Facts about the Human Body](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
+- [who is tiffany from tiffany and co](https://jewelry.allwomenstalk.com/7-interesting-facts-about-tiffany-co-you-may-not-know/)
+- [7 Things You Didn't Know about Parasites](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
+- [7 Facts about Coffee](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
+- [cool and interesting facts about diamonds](https://jewelry.allwomenstalk.com/unique-facts-about-diamonds-you-did-not-know/)
+- [harry potter book facts you didn't know](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
+- [facts about myth](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
+- [5 Facts on DNA](https://twilight.allwomenstalk.com/5-facts-on-dna/)
+- [5 Facts on Chi](https://twilight.allwomenstalk.com/5-facts-on-chi/)
 
 ## Site Information
 

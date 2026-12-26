@@ -1,12 +1,12 @@
 ---
-title: "5 of My Favorite Trees ..."
-description: "Catalpa; Bald Cypress; Weeping Willow; Redbud; Tulip Tree"
+title: "5 of My Favorite Trees"
+description: "I live in an area where there are mostly Oak and cedar trees everywhere I look. I actually like a bit more variety, when it comes to plant life."
 url: "https://gardening.allwomenstalk.com/5-of-my-favorite-trees/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 5 of My Favorite Trees ...
+# 5 of My Favorite Trees
 
 I live in an area where there are mostly Oak and cedar trees everywhere I look. I actually like a bit more variety, when it comes to plant life. If it was up to me, I’d have my home surrounded with other types of tree life. 5 of my favorite trees are listed below. I’m slowly working on getting a few of them growing in the side yard. Hopefully they will continue to grow well for me!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [16giles](https://www.flickr.com/photos/29760048@N02/334303045
 
 ## Related Posts
 
-- [5 Plants That Go with the Fall ...](https://gardening.allwomenstalk.com/5-plants-that-go-with-the-fall/)
 - [great garden goods](https://gardening.allwomenstalk.com/8-gorgeous-garden-goods/)
-- [pretty backyard gardens](https://gardening.allwomenstalk.com/5-reasons-to-have-a-backyard-garden/)
+- [5 Fun Ideas for Growing Tomatoes](https://gardening.allwomenstalk.com/5-fun-ideas-for-growing-tomatoes/)
+- [7 Interesting Ways to Keep Your Garden Insect Free](https://gardening.allwomenstalk.com/7-interesting-ways-to-keep-your-garden-insect-free/)
 - [why do people like gardening](https://gardening.allwomenstalk.com/8-reasons-i-love-gardening/)
-- [5 Fun Ideas for Growing Tomatoes ...](https://gardening.allwomenstalk.com/5-fun-ideas-for-growing-tomatoes/)
-- [cooltrees](https://gardening.allwomenstalk.com/5-cool-trees/)
-- [7 Interesting Ways to Keep Your Garden Insect Free...](https://gardening.allwomenstalk.com/7-interesting-ways-to-keep-your-garden-insect-free/)
-- [i'm relaxing](https://gardening.allwomenstalk.com/5-reasons-to-relax-in-your-garden/)
-- [5 Reasons to Smile about Your Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-smile-about-your-garden/)
 - [polar night plant](https://gardening.allwomenstalk.com/5-of-my-favorite-plants-from-a-gardening-magazine/)
-- [5 Cool Mythical Creatures ...](https://twilight.allwomenstalk.com/5-cool-mythical-creatures/)
-- [5 Greek Gods That Interest Me ...](https://twilight.allwomenstalk.com/5-greek-gods-that-interest-me/)
+- [5 Reasons to Smile about Your Garden](https://gardening.allwomenstalk.com/5-reasons-to-smile-about-your-garden/)
+- [pretty backyard gardens](https://gardening.allwomenstalk.com/5-reasons-to-have-a-backyard-garden/)
+- [i'm relaxing](https://gardening.allwomenstalk.com/5-reasons-to-relax-in-your-garden/)
+- [5 Plants That Go with the Fall](https://gardening.allwomenstalk.com/5-plants-that-go-with-the-fall/)
+- [cooltrees](https://gardening.allwomenstalk.com/5-cool-trees/)
+- [5 Cool Mythical Creatures](https://twilight.allwomenstalk.com/5-cool-mythical-creatures/)
+- [5 Greek Gods That Interest Me](https://twilight.allwomenstalk.com/5-greek-gods-that-interest-me/)
 
 ## Site Information
 

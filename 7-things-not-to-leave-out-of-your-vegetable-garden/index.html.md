@@ -1,12 +1,12 @@
 ---
-title: "7 Things Not to Leave out of Your Vegetable Garden ..."
-description: "Buttercrunch Lettuce; Easter Egg Radish; Purple Queen Beans; Burpless Cucumbers; Blue Potatoes"
+title: "7 Things Not to Leave out of Your Vegetable Garden"
+description: "I spend most of my winter looking through seed catalogs to find new plants for my vegetable garden."
 url: "https://gardening.allwomenstalk.com/7-things-not-to-leave-out-of-your-vegetable-garden/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Things Not to Leave out of Your Vegetable Garden ...
+# 7 Things Not to Leave out of Your Vegetable Garden
 
 I spend most of my winter looking through seed catalogs to find new plants for my vegetable garden. Here are 7 that I thought would make fantastic additions to my veggie collection this year. Take a look at my list of 7 things not to leave out of your vegetable garden and see what you think.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [RGerendasy](https://www.flickr.com/photos/28274997@N08/478467
 
 ## Related Posts
 
-- [5 Tips on Growing Petunias ...](https://gardening.allwomenstalk.com/5-tips-on-growing-petunias/)
-- [gardening in wisconsin](https://gardening.allwomenstalk.com/tips-on-gardening-in-wisconsin/)
-- [Top 8 Mulching Mistakes to Avoid ...](https://gardening.allwomenstalk.com/top-8-mulching-mistakes-to-avoid/)
-- [willow tree root](https://gardening.allwomenstalk.com/5-tips-on-growing-pussy-willow/)
-- [5 Tips for Getting Your Lawn Ready for Spring ...](https://gardening.allwomenstalk.com/5-tips-for-getting-your-lawn-ready-for-spring/)
-- [nuts trees](https://gardening.allwomenstalk.com/types-of-nut-trees/)
-- [5 Tips on Making Money with Your Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-money-with-your-garden/)
-- [healthy tulip bulbs](https://gardening.allwomenstalk.com/tips-on-growing-tulips/)
-- [beginning gardening tips](https://gardening.allwomenstalk.com/tips-for-beginning-gardeners/)
 - [how to stake morning glories](https://gardening.allwomenstalk.com/7-tips-on-growing-morning-glories/)
-- [5 Things You Need to Start Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Tips for Getting Your Lawn Ready for Spring](https://gardening.allwomenstalk.com/5-tips-for-getting-your-lawn-ready-for-spring/)
+- [gardening in wisconsin](https://gardening.allwomenstalk.com/tips-on-gardening-in-wisconsin/)
+- [5 Tips on Growing Petunias](https://gardening.allwomenstalk.com/5-tips-on-growing-petunias/)
+- [5 Tips on Making Money with Your Garden](https://gardening.allwomenstalk.com/5-tips-on-making-money-with-your-garden/)
+- [Top 8 Mulching Mistakes to Avoid](https://gardening.allwomenstalk.com/top-8-mulching-mistakes-to-avoid/)
+- [willow tree root](https://gardening.allwomenstalk.com/5-tips-on-growing-pussy-willow/)
+- [healthy tulip bulbs](https://gardening.allwomenstalk.com/tips-on-growing-tulips/)
+- [nuts trees](https://gardening.allwomenstalk.com/types-of-nut-trees/)
+- [beginning gardening tips](https://gardening.allwomenstalk.com/tips-for-beginning-gardeners/)
+- [5 Things You Need to Start Your Garden](https://gardening.allwomenstalk.com/5-things-you-need-to-start-your-garden/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 

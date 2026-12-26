@@ -1,12 +1,12 @@
 ---
-title: "9 Healing Plants You Can Grow in Your Garden or Home ..."
-description: "Aloe Vera; Peppermint; Oregano; Thyme; Lavender"
+title: "9 Healing Plants You Can Grow in Your Garden or Home"
+description: "One amazing thing about gardening is it gives you access to a huge variety of healing plants that you can grow right in your own yard."
 url: "https://gardening.allwomenstalk.com/healing-plants-you-can-grow-in-your-garden-or-home/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2023-01-18"
 ---
 
-# 9 Healing Plants You Can Grow in Your Garden or Home ...
+# 9 Healing Plants You Can Grow in Your Garden or Home
 
 One amazing thing about gardening is it gives you access to a huge variety of healing plants that you can grow right in your own yard. There's no need to search out pricey supplements and store bought versions of healing plants. Instead, just grow your own! Once you invest in the seeds, all they need is a little water, sun, and lots of love! These healing plants below are some of the most potent foods in nature, and they can all be found at most gardening stores year round. Start them out in small containers with a drainage hole, either indoors or out. It’s best to plant them in a window box or on a kitchen window. When they have grown at least 6 inches in height, it might be a good idea to transfer them to a bigger pot where they can produce more growth and have room to breathe. These [healing plants](https://justhouseplants.com/benefits-of-indoor-plants/) are also great for cooking, so as a bonus, they might just take your meals up a couple notches too!
 
@@ -68,18 +68,18 @@ These amazing healing plants are some of my favorites, but I’d love to know if
 
 ## Related Posts
 
+- [what blooms in the fall that causes allergies](https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/)
 - [garden investment](https://gardening.allwomenstalk.com/best-gardening-investments-to-make-that-make-a-world-of-difference/)
 - [growflowers](https://gardening.allwomenstalk.com/easy-to-grow-flowers-for-your-garden-this-summer/)
-- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
-- [what blooms in the fall that causes allergies](https://gardening.allwomenstalk.com/flowering-plants-that-might-be-aggravating-your-allergies/)
 - [creative containers](https://gardening.allwomenstalk.com/creative-ways-to-reuse-containers-for-plants-and-herbs/)
-- [classic gardens - ellerslie reviews](https://gardening.allwomenstalk.com/perfect-plants-for-a-water-garden/)
 - [best florist in honolulu](https://gardening.allwomenstalk.com/types-of-flowers-that-can-make-you-happier/)
-- [spring with flowers](https://gardening.allwomenstalk.com/popular-spring-flowers-and-what-they-mean/)
-- [healthiest vegetables for you](https://gardening.allwomenstalk.com/of-the-healthiest-vegetables-that-are-easy-enough-for-any-gardener-to-grow/)
+- [how to attract more birds to my yard](https://gardening.allwomenstalk.com/easy-ways-to-attract-birds-to-your-yard/)
 - [cool tropical fish](https://lifestyle.allwomenstalk.com/cool-tropical-fish-to-add-to-your-tank/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
-- [5 Things You Can do in Your Garden ...](https://gardening.allwomenstalk.com/5-things-you-can-do-in-your-garden/)
+- [healthiest vegetables for you](https://gardening.allwomenstalk.com/of-the-healthiest-vegetables-that-are-easy-enough-for-any-gardener-to-grow/)
+- [spring with flowers](https://gardening.allwomenstalk.com/popular-spring-flowers-and-what-they-mean/)
+- [classic gardens - ellerslie reviews](https://gardening.allwomenstalk.com/perfect-plants-for-a-water-garden/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Things You Can do in Your Garden](https://gardening.allwomenstalk.com/5-things-you-can-do-in-your-garden/)
 
 ## Site Information
 

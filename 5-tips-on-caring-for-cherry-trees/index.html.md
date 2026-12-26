@@ -1,12 +1,12 @@
 ---
-title: "5 Tips on Caring for Cherry Trees ..."
-description: "Soil; Location for Planting; Pruning; Watering; Fertilizing"
+title: "5 Tips on Caring for Cherry Trees"
+description: "I’ve always thought the pale pink blossoms on a cherry tree were beautiful."
 url: "https://gardening.allwomenstalk.com/5-tips-on-caring-for-cherry-trees/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 5 Tips on Caring for Cherry Trees ...
+# 5 Tips on Caring for Cherry Trees
 
 I’ve always thought the pale pink blossoms on a cherry tree were beautiful. One of my favorite pictures in the calendar by my desk shows cherry trees lining a narrow country lane. Whether you are interested in filling your yard with trees or simply purchasing one for the garden, here are 5 tips on caring for cherry trees that might be useful.
 
@@ -36,18 +36,18 @@ Top Photo Credit: [manyfires](https://www.flickr.com/photos/manyfires/2359824503
 
 ## Related Posts
 
-- [5 Tips on Relaxing in the Garden ...](https://gardening.allwomenstalk.com/5-tips-on-relaxing-in-the-garden/)
-- [5 Tips on Growing Corn ...](https://gardening.allwomenstalk.com/5-tips-on-growing-corn/)
-- [5 Reasons to Have an Organic Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-have-an-organic-garden/)
-- [7 Ways to Get Ready for Garden Time ...](https://gardening.allwomenstalk.com/7-ways-to-get-ready-for-garden-time/)
-- [5 Gardening Tips You Have to Have ...](https://gardening.allwomenstalk.com/5-gardening-tips-you-have-to-have/)
-- [7 Gardening Blogs You Must Read ...](https://gardening.allwomenstalk.com/7-gardening-blogs-you-must-read/)
-- [smelly plant](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
-- [5 Tips on Creating the Best Patio ...](https://gardening.allwomenstalk.com/5-tips-on-creating-the-best-patio/)
 - [creatures in the garden](https://gardening.allwomenstalk.com/5-animals-you-may-find-in-your-garden/)
-- [5 Tips on Starting a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
-- [5 Tips on Caring for Roses ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
-- [5 Tips on Caring for a Mimosa Tree ...](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
+- [5 Tips on Growing Corn](https://gardening.allwomenstalk.com/5-tips-on-growing-corn/)
+- [5 Tips on Relaxing in the Garden](https://gardening.allwomenstalk.com/5-tips-on-relaxing-in-the-garden/)
+- [7 Gardening Blogs You Must Read](https://gardening.allwomenstalk.com/7-gardening-blogs-you-must-read/)
+- [7 Ways to Get Ready for Garden Time](https://gardening.allwomenstalk.com/7-ways-to-get-ready-for-garden-time/)
+- [5 Reasons to Have an Organic Garden](https://gardening.allwomenstalk.com/5-reasons-to-have-an-organic-garden/)
+- [5 Tips on Starting a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-starting-a-vegetable-garden/)
+- [5 Tips on Creating the Best Patio](https://gardening.allwomenstalk.com/5-tips-on-creating-the-best-patio/)
+- [smelly plant](https://gardening.allwomenstalk.com/5-smelly-plants-to-grow/)
+- [5 Gardening Tips You Have to Have](https://gardening.allwomenstalk.com/5-gardening-tips-you-have-to-have/)
+- [5 Tips on Caring for Roses](https://gardening.allwomenstalk.com/5-tips-on-caring-for-roses/)
+- [5 Tips on Caring for a Mimosa Tree](https://gardening.allwomenstalk.com/5-tips-on-caring-for-a-mimosa-tree/)
 
 ## Site Information
 

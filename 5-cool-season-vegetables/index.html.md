@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Season Vegetables ..."
-description: "Beets; Rutabagas; Cabbages; Leeks; Swiss Chard"
+title: "5 Cool Season Vegetables"
+description: "There’s no reason to have to give up gardening because cooler weather is approaching. There are plenty of veggies that can be grown later in the year."
 url: "https://gardening.allwomenstalk.com/5-cool-season-vegetables/"
 category: "gardening"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 5 Cool Season Vegetables ...
+# 5 Cool Season Vegetables
 
 There’s no reason to have to give up gardening because cooler weather is approaching. There are plenty of veggies that can be grown later in the year. Here are just 5 cool season vegetables for you to choose from. If you’ve already tried growing some of these, then you know just how easy they are to raise!
 
@@ -36,18 +36,18 @@ Top Photo Credit: [musicpb](https://www.flickr.com/photos/32356625@N00/876759098
 
 ## Related Posts
 
-- [5 Tips on Growing Tomatoes ...](https://gardening.allwomenstalk.com/5-tips-on-growing-tomatoes/)
-- [7 Easy Steps to Growing Tomatoes ...](https://gardening.allwomenstalk.com/7-easy-steps-to-growing-tomatoes/)
-- [5 Plants to Grow in the Winter ...](https://gardening.allwomenstalk.com/5-plants-to-grow-in-the-winter/)
-- [5 Tips on Growing Palm Trees ...](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
-- [ficus tree root system](https://gardening.allwomenstalk.com/5-garden-tips-on-ficus-trees/)
+- [7 Easy Steps to Growing Tomatoes](https://gardening.allwomenstalk.com/7-easy-steps-to-growing-tomatoes/)
 - [vegetable gardening magazine](https://gardening.allwomenstalk.com/5-cool-gardening-magazines/)
-- [5 Poison Plants ...](https://gardening.allwomenstalk.com/5-poison-plants/)
-- [5 Tools I Could Not do without in the Garden ...](https://gardening.allwomenstalk.com/5-tools-i-could-not-do-without-in-the-garden/)
-- [5 Tricks to Keeping Your Garden Healthy ...](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
+- [5 Tools I Could Not do without in the Garden](https://gardening.allwomenstalk.com/5-tools-i-could-not-do-without-in-the-garden/)
+- [5 Tricks to Keeping Your Garden Healthy](https://gardening.allwomenstalk.com/5-tricks-to-keeping-your-garden-healthy/)
+- [5 Plants to Grow in the Winter](https://gardening.allwomenstalk.com/5-plants-to-grow-in-the-winter/)
 - [fun facts about gardens](https://gardening.allwomenstalk.com/5-amazing-gardening-facts/)
-- [5 Best Easy to Grow Plants ...](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
-- [5 Vegetables to Grow ...](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
+- [5 Poison Plants](https://gardening.allwomenstalk.com/5-poison-plants/)
+- [5 Tips on Growing Tomatoes](https://gardening.allwomenstalk.com/5-tips-on-growing-tomatoes/)
+- [ficus tree root system](https://gardening.allwomenstalk.com/5-garden-tips-on-ficus-trees/)
+- [5 Tips on Growing Palm Trees](https://gardening.allwomenstalk.com/5-tips-on-growing-palm-trees/)
+- [5 Best Easy to Grow Plants](https://gardening.allwomenstalk.com/5-best-easy-to-grow-plants/)
+- [5 Vegetables to Grow](https://gardening.allwomenstalk.com/5-vegetables-to-grow/)
 
 ## Site Information
 
